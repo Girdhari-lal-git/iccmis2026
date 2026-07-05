@@ -1,19 +1,614 @@
-import { Metadata } from "next";
-import { CommitteesHero } from "@/sections/committees/CommitteesHero";
-import { CommitteesSection } from "@/sections/committees/CommitteesSection";
+"use client";
+import { useRef } from "react";
+import { motion } from "framer-motion";
+import Image from "next/image";
+import { twMerge } from "tailwind-merge";
 
-export const metadata: Metadata = {
-  title: "Conference Committees",
-  description: "Meet the organizing committee, advisory board, and review committee members of ICISRI 2026. Distinguished academics and industry experts leading the conference organization.",
-  keywords: [
-    "Conference Committee",
-    "Organizing Committee",
-    "Advisory Board",
-    "Review Committee",
-    "ICISRI Committee",
-    "Conference Organizers",
-    "Academic Committee"
+// CommitteesHero Component
+const CommitteesHero = () => {
+  const heroRef = useRef(null);
+
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        duration: 0.5,
+        staggerChildren: 0.2
+      }
+    }
+  };
+
+  return (
+    <section
+      ref={heroRef}
+      className="relative w-full flex flex-col items-center justify-center overflow-hidden"
+      style={{
+        minHeight: "52vh",
+        background: "linear-gradient(135deg, #000b2e 0%, #001045 55%, #001a70 100%)",
+      }}
+    >
+      {/* Grid texture */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 opacity-[0.04]"
+        style={{
+          backgroundImage:
+            "linear-gradient(rgba(79,195,247,1) 1px, transparent 1px), linear-gradient(90deg, rgba(79,195,247,1) 1px, transparent 1px)",
+          backgroundSize: "44px 44px",
+        }}
+      />
+
+      {/* Glow blobs */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.12]"
+        style={{ background: "radial-gradient(circle, #4fc3f7, transparent 70%)" }}
+      />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.10]"
+        style={{ background: "radial-gradient(circle, #a78bfa, transparent 70%)" }}
+      />
+
+      {/* Top accent line */}
+      <div
+        className="absolute top-0 left-0 right-0 h-[2px]"
+        style={{ background: "linear-gradient(90deg, transparent, rgba(79,195,247,0.6), rgba(167,139,250,0.5), transparent)" }}
+      />
+
+      <div className="relative z-10 flex flex-col items-center text-center px-4 py-20 sm:py-28">
+        <motion.div
+          className="flex flex-col items-center justify-center text-center"
+          variants={containerVariants}
+          initial="hidden"
+          animate="visible"
+        >
+          {/* Conference Tag */}
+          <motion.div
+            variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
+            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
+            style={{
+              background: "linear-gradient(135deg, rgba(79,195,247,0.18), rgba(167,139,250,0.18))",
+              border: "1px solid rgba(79,195,247,0.4)",
+              color: "#7ed6f7",
+            }}
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-[#4fc3f7]" />
+            ICCMIS-2026 · 30–31 October 2026, Jaipur
+          </motion.div>
+
+          {/* Main Heading */}
+          <motion.h1
+            variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
+            className="font-bold leading-tight mb-5"
+            style={{
+              fontSize: "clamp(2.2rem, 6vw, 4.5rem)",
+              background: "linear-gradient(135deg, #ffffff 35%, #7ed6f7 65%, #c4b5fd 100%)",
+              WebkitBackgroundClip: "text",
+              WebkitTextFillColor: "transparent",
+              backgroundClip: "text",
+              letterSpacing: "-0.02em",
+              maxWidth: "64rem",
+              width: "100%",
+            }}
+          >
+            Conference Committees
+          </motion.h1>
+
+          {/* Tagline */}
+          <motion.p
+            variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
+            className="italic text-base sm:text-lg"
+            style={{ color: "rgba(255,255,255,0.5)", maxWidth: "34rem", lineHeight: 1.7 }}
+          >
+            &ldquo;Meet the distinguished experts leading ICCMIS-2026&rdquo;
+          </motion.p>
+        </motion.div>
+      </div>
+
+      {/* Bottom fade into content section */}
+      <div
+        className="absolute bottom-0 left-0 right-0 h-16 pointer-events-none"
+        style={{ background: "linear-gradient(to bottom, transparent, #ffffff)" }}
+      />
+    </section>
+  );
+};
+
+// CommitteesSection Component
+const committeeData = {
+  chiefPatrons: [
+    {
+      id: 1,
+      name: "Mr. Hari Singh Shekhawat",
+      role: "Director (Infrastructure)",
+      organization: "Poornima Group, Jaipur"
+    },
+    {
+      id: 2,
+      name: "Mr. MKM Shah",
+      role: "Director (Admin & Finance)",
+      organization: "Poornima Group, Jaipur"
+    }
   ],
+  honoraryChair: [
+    {
+      id: 3,
+      name: "Prof. Sheng-Lung Peng",
+      role: "Department of Creative Technologies and Product Design",
+      organization: "National Taipei University of Business, Taiwan"
+    },
+    {
+      id: 4,
+      name: "Dr. MN Hooda",
+      role: "Director",
+      organization: "Bharati Vidyapeeth, New Delhi"
+    }
+  ],
+  generalChair: [
+    {
+      id: 5,
+      name: "Prof.(Dr.) CARLOS M, TRAVIESO-GONZALEZ",
+      role: "Full Professor - Department of Signals & Communication (IDeTIC)",
+      organization: "University of Las Palmas de Gran Canaria, Las Palmas"
+    },
+    {
+      id: 6,
+      name: "Deepak Mathur",
+      role: "Member | Vice President",
+      organization: "IEEE MGA Board"
+    }
+  ],
+  conferenceChair: [
+    {
+      id: 7,
+      name: "Prof.(Dr.) Dinesh Goyal",
+      role: "Principal & Director",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 8,
+      name: "Prof. Rachna Garg",
+      role: "Associate Dean (Innovation) and Professor Department of Electronics and Communication Engineering",
+      organization: "Delhi Technological University, Delhi"
+    }
+  ],
+  organizingChair: [
+    {
+      id: 9,
+      name: "Prof.(Dr.) Payal Bansal",
+      role: "HOD - Applied Sciences",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 10,
+      name: "Dr. Shruti Jain",
+      role: "Associate Dean (Innovation) and Professor",
+      organization: "JP University"
+    }
+  ],
+  financeChair: [
+    {
+      id: 11,
+      name: "Dr. Ritam Dutta",
+      role: "Professor",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 12,
+      name: "Dr Richa Gupta",
+      role: "Assistant Professor, Department of CSE",
+      organization: "Jamia Hamdard"
+    }
+  ],
+  publicityCommittee: [
+    {
+      id: 13,
+      name: "Dr Madhav Sharma",
+      role: "Associate Professor",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 14,
+      name: "Prof.(Dr.) RAJEEV KUMAR",
+      role: "Professor",
+      organization: "MIT, Moradabad"
+    }
+  ],
+  publicityChair: [
+    {
+      id: 15,
+      name: "Dr. Ashish Laddha",
+      role: "Associate Professor",
+      organization: "PIET, Jaipur"
+    },
+    {
+      id: 16,
+      name: "Prof.(Dr.) RAJEEV KUMAR",
+      role: "Professor",
+      organization: "MIT, Moradabad"
+    },
+    {
+      id: 17,
+      name: "Prof.(Dr.) Igor Jurcic",
+      role: "Professor",
+      organization: "University of Mostar"
+    }
+  ],
+  logisticsHospitality: [
+    {
+      id: 18,
+      name: "Ms Anmika Soni",
+      role: "Assistant Professor",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 19,
+      name: "Laxman Singh Chauhan",
+      role: "Technical Officer",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    }
+  ],
+  accommodationTransportation: [
+    {
+      id: 20,
+      name: "Ms. Samiksha Agarwal",
+      role: "Assistant Professor",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    }
+  ],
+  technicalProgram: [
+    {
+      id: 21,
+      name: "Prof (Dr) Sugandha Singh",
+      role: "Dean-Faculty of Engineering and Technology and Prof. CSE Department",
+      organization: "Guru Gobind Singh University"
+    },
+    {
+      id: 22,
+      name: "Dr. Badri N Subudhi",
+      role: "Associate Professor",
+      organization: "IIT Jammu"
+    },
+    {
+      id: 23,
+      name: "Dr. Mahendra Kumar",
+      role: "Associate Professor",
+      organization: "NIT JALANDHAR"
+    },
+    {
+      id: 24,
+      name: "Dr. Brojo Kishor Mishra",
+      role: "Prof. & HOD, CSE",
+      organization: "NIST UNIVERSITY"
+    },
+    {
+      id: 25,
+      name: "Dr. Ashish Chaudhary",
+      role: "Assistant Professor",
+      organization: "NIT Raipur"
+    },
+    {
+      id: 26,
+      name: "Dr. O.P Verma",
+      role: "Prof & HOD, CSE",
+      organization: "DTU, DELHI"
+    },
+    {
+      id: 27,
+      name: "Dr. Rajeeb Dey",
+      role: "Associate Professor",
+      organization: "NIT Silchar"
+    },
+    {
+      id: 28,
+      name: "Dr. Nitai Paitya",
+      role: "Professor, AI-ML",
+      organization: "Amity University, Kolkata"
+    },
+    {
+      id: 29,
+      name: "Dr. Suganthi K.",
+      role: "Associate Professor",
+      organization: "SRM Institute of Science & Technology, Chennai"
+    }
+  ],
+  editorialBoard: [
+    {
+      id: 30,
+      name: "Prof.(Dr.) Dinesh Goyal",
+      role: "Principal & Director",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 31,
+      name: "Prof.(Dr.) Payal Bansal",
+      role: "HOD - Applied Sciences",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 32,
+      name: "Dr. Madhav Sharma",
+      role: "Associate Professor",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 33,
+      name: "Dr. Ashish Laddha",
+      role: "Associate Professor",
+      organization: "PIET, Jaipur"
+    },
+    {
+      id: 34,
+      name: "Dr. Ritam Dutta",
+      role: "Professor",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    }
+  ],
+  internationalSteering: [
+    {
+      id: 35,
+      name: "DR. YOGESH KUMAR SINGLA",
+      role: "Research Associate",
+      organization: "University of Idaho, USA"
+    },
+    {
+      id: 36,
+      name: "DR. DIMITRIS KANELLOPOULOS",
+      role: "Associate Professor",
+      organization: "UNIVERSITY OF PATRAS, GREECE"
+    },
+    {
+      id: 37,
+      name: "Milan Tuba",
+      role: "Professor and of Computer Science, Mathematics and Electrical Engineering.",
+      organization: "Singidunum University Belgrade, Serbia"
+    },
+    {
+      id: 38,
+      name: "MOHD HELMY ABD WAHAB",
+      role: "Senior Lecturer",
+      organization: "UNIVERSITI TUN HUSSEIN ONN, MALAYSIA"
+    },
+    {
+      id: 39,
+      name: "J. MIKE WALKER",
+      role: "Senior Lecturer",
+      organization: "Department of Mechanical Engineering, Texas A&M University, USA"
+    },
+    {
+      id: 40,
+      name: "DR. SIVASAKTHIVEL THANGAVEL",
+      role: "Senior Lecturer",
+      organization: "GCETM, OMAN"
+    }
+  ],
+  nationalSteering: [
+    {
+      id: 41,
+      name: "Dr. Karan Nathwani",
+      role: "Asst. Professor",
+      organization: "IIT Jammu, India"
+    },
+    {
+      id: 42,
+      name: "Dr. Rashmi Agarwal",
+      role: "Department of Electrical Engineering",
+      organization: "J.C. Bose University of Science & Technology, YMCA, Faridabad, India"
+    },
+    {
+      id: 43,
+      name: "Dr. Felix Orlando",
+      role: "Associate Professor",
+      organization: "IIT Rorkee, India"
+    },
+    {
+      id: 44,
+      name: "Prof. Mridula Gupta",
+      role: "Professor",
+      organization: "University of Delhi, South Campus"
+    },
+    {
+      id: 45,
+      name: "Dr. Yamuna Prasad",
+      role: "Assistant Professor",
+      organization: "IIT Jammu, India"
+    },
+    {
+      id: 46,
+      name: "Dr. Reva Mishra",
+      role: "Professor",
+      organization: "Mody University, Center for online and distance education"
+    }
+  ],
+  organizingCommittee: [
+    {
+      id: 47,
+      name: "Ms Anmika Soni",
+      role: "Assistant Professor",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 48,
+      name: "Ms. Samiksha Agarwal",
+      role: "Assistant Professor",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 49,
+      name: "Laxman Singh Chauhan",
+      role: "Technical Officer",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 50,
+      name: "Vinod Kumar Gurjar",
+      role: "Technical Assistant",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 51,
+      name: "Surendra Kumar Sharma",
+      role: "Technical Assistant",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    }
+  ],
+  localAdvisory: [
+    {
+      id: 52,
+      name: "Dr. Anil Kumar",
+      role: "Prof. and Head, Department of CSE",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 53,
+      name: "Dr. Budesh Kunwar",
+      role: "Prof. and Head, Department of AI & DS",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    },
+    {
+      id: 54,
+      name: "Dr. Sama Jain",
+      role: "Prof. and Head, Department of Applied Sciences",
+      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+    }
+  ],
+  publicationPartners: [
+    {
+      id: 55,
+      name: "AIP Conference Proceedings",
+      role: "Publishing Organisation",
+      organization: "American Institute of Physics",
+      logo: "/assets/pics/aip.jpg",
+      website: "https://aip.scitation.org/journal/apc"
+    }
+  ]
+};
+
+const CommitteesSection = () => {
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  // Animation variants
+  const cardVariants = {
+    hidden: { opacity: 0, y: 20 },
+    visible: (index: number) => ({
+      opacity: 1,
+      y: 0,
+      transition: {
+        delay: 0.02 * index,
+        duration: 0.6,
+        ease: [0.22, 1, 0.36, 1]
+      }
+    }),
+    hover: {
+      y: -5,
+      boxShadow: "0 20px 40px -10px rgba(0, 30, 128, 0.08)",
+      borderColor: "rgba(0, 30, 128, 0.1)",
+      transition: {
+        type: "spring",
+        stiffness: 300,
+        damping: 20
+      }
+    }
+  };
+
+  const CommitteeCard = ({ member, index }: { member: any, index: number }) => {
+    const cardContent = (
+      <div className="flex flex-col justify-center h-full space-y-3">
+        {member.logo && (
+          <div className="mb-2 flex justify-center h-30 relative px-2">
+            <Image
+              src={member.logo}
+              alt={`${member.name} logo`}
+              width={200}
+              height={80}
+              className="object-contain h-full w-auto"
+            />
+          </div>
+        )}
+        <h3 className="font-bold text-lg md:text-xl tracking-tight text-[#010D3E] leading-tight text-center">{member.name}</h3>
+        <p className="text-sm md:text-base text-[#001E80] font-semibold text-center">{member.role}</p>
+        <p className="text-sm md:text-base text-[#010D3E]/80 leading-relaxed font-medium text-center">{member.organization}</p>
+      </div>
+    );
+
+    return (
+      <motion.div
+        key={member.id}
+        className={twMerge(
+          "rounded-2xl border border-[#001E80]/5 shadow-sm bg-white overflow-hidden p-6 h-full min-h-[200px] flex flex-col justify-center transition-all duration-300 relative group",
+          member.website ? "cursor-pointer hover:border-[#001E80]/30" : ""
+        )}
+        variants={cardVariants}
+        initial="hidden"
+        whileInView="visible"
+        whileHover="hover"
+        viewport={{ once: true, amount: 0.2 }}
+        custom={index}
+        onClick={() => member.website && member.website !== "#" && window.open(member.website, "_blank")}
+      >
+        {cardContent}
+      </motion.div>
+    );
+  };
+
+  const CommitteeSection = ({ title, members, startIndex }: { title: string, members: any[], startIndex: number }) => (
+    <div className="mb-20 relative z-10 w-full">
+      <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#001E80]/10 w-full px-4">
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001045] to-[#001E80]">
+          {title}
+        </span>
+      </h3>
+      <div className="flex flex-wrap justify-center gap-6 max-w-full mx-auto">
+        {members.map((member, index) => (
+          <div key={member.id} className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] xl:w-[calc(25%-1.125rem)]">
+            <CommitteeCard member={member} index={startIndex + index} />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+
+  return (
+    <section
+      className="py-12 sm:py-16 md:py-24 relative overflow-hidden"
+      style={{
+        background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)",
+      }}
+    >
+      {/* Grid texture */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
+        style={{
+          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundSize: "32px 32px"
+        }}
+      />
+
+      <div className="container px-4 relative z-10">
+        <div className="mt-4 px-4 max-w-7xl mx-auto">
+          <CommitteeSection title="CHIEF PATRONS" members={committeeData.chiefPatrons} startIndex={0} />
+          <CommitteeSection title="HONORARY CHAIR" members={committeeData.honoraryChair} startIndex={2} />
+          <CommitteeSection title="GENERAL CHAIR" members={committeeData.generalChair} startIndex={4} />
+          <CommitteeSection title="CONFERENCE CHAIR" members={committeeData.conferenceChair} startIndex={6} />
+          <CommitteeSection title="ORGANIZING CHAIR" members={committeeData.organizingChair} startIndex={8} />
+          <CommitteeSection title="FINANCE CHAIR" members={committeeData.financeChair} startIndex={10} />
+          <CommitteeSection title="PUBLICITY COMMITTEE" members={committeeData.publicityCommittee} startIndex={12} />
+          <CommitteeSection title="PUBLICITY CHAIR" members={committeeData.publicityChair} startIndex={14} />
+          <CommitteeSection title="LOGISTICS & HOSPITALITY COMMITTEE" members={committeeData.logisticsHospitality} startIndex={17} />
+          <CommitteeSection title="ACCOMMODATION & TRANSPORTATION COMMITTEE" members={committeeData.accommodationTransportation} startIndex={19} />
+          <CommitteeSection title="TECHNICAL PROGRAM COMMITTEE" members={committeeData.technicalProgram} startIndex={20} />
+          <CommitteeSection title="EDITORIAL BOARD" members={committeeData.editorialBoard} startIndex={29} />
+          <CommitteeSection title="INTERNATIONAL STEERING COMMITTEE" members={committeeData.internationalSteering} startIndex={34} />
+          <CommitteeSection title="NATIONAL STEERING COMMITTEE" members={committeeData.nationalSteering} startIndex={40} />
+          <CommitteeSection title="ORGANIZING COMMITTEE" members={committeeData.organizingCommittee} startIndex={46} />
+          <CommitteeSection title="LOCAL ADVISORY COMMITTEE" members={committeeData.localAdvisory} startIndex={51} />
+        </div>
+      </div>
+    </section>
+  );
 };
 
 export default function CommitteesPage() {
