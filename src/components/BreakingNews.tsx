@@ -23,7 +23,7 @@ const newsItems: NewsItem[] = [
   },
   {
     id: 4,
-    text: "🌟 ICISRI 2026: International Conference on Innovative Solutions for Real-world IoT - May 08-09, 2026"
+    text: "🌟 ICCMIS-2026: 1st International Conference on Computational Mathematics and Intelligent Systems - October 30–31, 2026"
   },
   {
     id: 5,

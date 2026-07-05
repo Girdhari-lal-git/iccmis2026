@@ -61,7 +61,7 @@ export const SubmitPaperPopup = ({ isOpen, onClose }: SubmitPaperPopupProps) => 
                 </div>
                 <div>
                   <h2 className="text-lg sm:text-xl font-bold">Submit Your Paper</h2>
-                  <p className="text-white/90 text-xs sm:text-sm mt-0.5">Join ICISRI 2026 - Share Your Research</p>
+                  <p className="text-white/90 text-xs sm:text-sm mt-0.5">Join ICCMIS-2026 - Share Your Research</p>
                 </div>
               </div>
             </div>
@@ -117,7 +117,7 @@ export const SubmitPaperPopup = ({ isOpen, onClose }: SubmitPaperPopupProps) => 
             {/* Action Buttons - Fixed at bottom */}
             <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 p-3 sm:p-5 pt-0 flex-shrink-0">
               <a
-                href="https://cmt3.research.microsoft.com/ICISRI2026/Submission/Index"
+                href="https://cmt3.research.microsoft.com/ICCMIS2026/Submission/Index"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 bg-gradient-to-r from-[#001E80] to-[#183EC2] text-white px-4 py-2.5 sm:py-3 rounded-lg font-semibold hover:shadow-[0_6px_20px_rgba(0,30,128,0.3)] transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 text-xs sm:text-sm"

@@ -3,7 +3,7 @@
 # Google Search Console Setup Automation Script
 # Run this script after deploying your website to automate SEO setup
 
-echo "🚀 ICISRI 2026 - Google Search Console Setup Script"
+echo "🚀 ICCMIS-2026 - Google Search Console Setup Script"
 echo "=================================================="
 
 # Check if domain is provided
@@ -28,7 +28,7 @@ cat > public/google-site-verification.html << EOL
     <title>Google Site Verification</title>
 </head>
 <body>
-    <p>Google site verification for ICISRI 2026</p>
+    <p>Google site verification for ICCMIS-2026</p>
     <!-- Replace 'your-verification-code' with actual Google verification code -->
     <meta name="google-site-verification" content="your-verification-code" />
 </body>
@@ -53,7 +53,7 @@ cat > public/yandex-verification.html << EOL
     <meta name="yandex-verification" content="your-yandex-verification-code" />
 </head>
 <body>
-    <p>Yandex site verification for ICISRI 2026</p>
+    <p>Yandex site verification for ICCMIS-2026</p>
 </body>
 </html>
 EOL
@@ -71,7 +71,7 @@ echo "   Website: https://$DOMAIN"
 
 # Create SEO checklist
 cat > SEO_CHECKLIST.md << EOL
-# ICISRI 2026 - SEO Setup Checklist
+# ICCMIS-2026 - SEO Setup Checklist
 
 ## ✅ Completed Tasks
 - [x] XML Sitemap generated (\`sitemap.ts\`)
@@ -159,9 +159,9 @@ export const siteConfig = {
 - Core Web Vitals: Built into Google Search Console
 
 ## 🎯 Keywords Focus
-Primary: "ICISRI 2026", "International Conference Intelligent Systems"
-Secondary: "Semiconductors Robotics IoT", "PIET Jaipur Conference"
-Long-tail: "International Conference Intelligent Systems Semiconductors Robotics IoT 2026"
+Primary: "ICCMIS-2026", "Computational Mathematics and Intelligent Systems"
+Secondary: "Applied Sciences PIET", "PIET Jaipur Conference"
+Long-tail: "International Conference on Computational Mathematics and Intelligent Systems 2026"
 
 ## 📱 Social Media Integration
 - Open Graph tags: ✅ Configured

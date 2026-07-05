@@ -2,12 +2,12 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Call for Papers",
-  description: "Submit your research papers to ICISRI 2026. We invite original research contributions in intelligent systems, semiconductors, robotics, IoT, AI, and related fields. View submission guidelines and important dates.",
+  description: "Submit your research papers to ICCMIS-2026. We invite original research contributions in computational mathematics, scientific computing, optimization, intelligent systems, AI, and related fields. View submission guidelines and important dates.",
   keywords: [
     "Call for Papers",
     "Paper Submission",
     "Research Papers",
-    "ICISRI Submission",
+    "ICCMIS Submission",
     "Academic Papers",
     "Conference Submission",
     "Research Publication",

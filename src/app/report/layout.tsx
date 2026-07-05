@@ -2,12 +2,12 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Conference Reports & Publications",
-  description: "Access conference reports, research publications, and proceedings from ICISRI 2026. Submit your reports and explore published research in intelligent systems, semiconductors, robotics, and IoT.",
+  description: "Access conference reports, research publications, and proceedings from ICCMIS-2026. Submit your reports and explore published research in computational mathematics, optimization, and intelligent systems.",
   keywords: [
     "Conference Reports",
     "Research Publications",
     "Conference Proceedings",
-    "ICISRI Reports",
+    "ICCMIS Reports",
     "Academic Publications",
     "Research Papers",
     "Conference Documentation"

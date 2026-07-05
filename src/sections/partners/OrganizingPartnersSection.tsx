@@ -56,7 +56,7 @@ export const OrganizingPartnersSection = () => {
             </span>
           </h2>
           <p className="text-lg text-[#010D3E]/70 leading-relaxed max-w-2xl mx-auto mt-5">
-            Institutional partners who provide essential support and resources for successfully conducting ICISRI-2026.
+            Institutional partners who provide essential support and resources for successfully conducting ICCMIS-2026.
           </p>
         </div>
 

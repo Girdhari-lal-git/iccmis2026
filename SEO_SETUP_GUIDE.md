@@ -107,4 +107,4 @@ twitter: {
 }
 ```
 
-This comprehensive SEO setup will help your ICISRI 2026 conference website rank better in search results and appear properly when shared on social media.
+This comprehensive SEO setup will help your ICCMIS-2026 conference website rank better in search results and appear properly when shared on social media.

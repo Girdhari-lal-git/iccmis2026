@@ -2,13 +2,13 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Conference Committees",
-  description: "Meet the organizing committee, advisory board, and review committee members of ICISRI 2026. Distinguished academics and industry experts leading the conference organization.",
+  description: "Meet the organizing committee, advisory board, and review committee members of ICCMIS-2026. Distinguished academics and industry experts leading the conference organization.",
   keywords: [
     "Conference Committee",
     "Organizing Committee",
     "Advisory Board",
     "Review Committee",
-    "ICISRI Committee",
+    "ICCMIS Committee",
     "Conference Organizers",
     "Academic Committee"
   ],

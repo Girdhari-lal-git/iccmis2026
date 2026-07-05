@@ -1,8 +1,8 @@
 {
-  "name": "icisri-2026-conference-website",
+  "name": "iccmis-2026-conference-website",
   "version": "0.1.0",
   "private": true,
-  "description": "Official website for ICISRI 2026 - International Conference on Intelligent Systems Using Semiconductors for Robotics and IoT",
+  "description": "Official website for ICCMIS-2026 - 1st International Conference on Computational Mathematics and Intelligent Systems",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

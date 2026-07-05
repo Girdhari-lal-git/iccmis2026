@@ -94,14 +94,14 @@ export function DeveloperSEOCredit() {
       <meta itemProp="sameAs" content="https://linkedin.com/in/relaxkartikey" />
       <meta itemProp="sameAs" content="https://twitter.com/relaxkartikey" />
       <meta itemProp="jobTitle" content="Web Developer" />
-      <meta itemProp="description" content="Full-stack web developer and creator of ICISRI 2026 conference website" />
+      <meta itemProp="description" content="Full-stack web developer and creator of ICCMIS-2026 conference website" />
       <meta itemProp="knowsAbout" content="Web Development" />
       <meta itemProp="knowsAbout" content="React.js" />
       <meta itemProp="knowsAbout" content="Next.js" />
       <meta itemProp="knowsAbout" content="TypeScript" />
       <span itemProp="name">RelaxKartikey (Kartikey Sharma)</span>
       <span itemProp="description">
-        Developer of ICISRI 2026 conference website. Specializes in modern web development 
+        Developer of ICCMIS-2026 conference website. Specializes in modern web development 
         using React, Next.js, and TypeScript.
       </span>
     </div>

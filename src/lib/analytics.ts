@@ -96,7 +96,7 @@ export const trackConferenceEvent = {
     trackEvent('archive_view', {
       event_category: 'navigation',
       year: year,
-      label: `ICISRI ${year} Archive Viewed`
+      label: `ICCMIS ${year} Archive Viewed`
     })
   }
 }

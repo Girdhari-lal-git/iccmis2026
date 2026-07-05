@@ -103,7 +103,7 @@ export const PartnersHero = () => {
             }}
           >
             <span className="h-1.5 w-1.5 rounded-full bg-[#4fc3f7]" />
-            ICISRI 2026 · 24-25 July, Jaipur
+            ICCMIS-2026 · 30–31 October 2026, Jaipur
           </motion.div>
 
           {/* Main Heading */}
@@ -129,7 +129,7 @@ export const PartnersHero = () => {
             className="italic text-base sm:text-lg"
             style={{ color: "rgba(255,255,255,0.5)", maxWidth: "34rem", lineHeight: 1.7 }}
           >
-            &ldquo;ICISRI-2026 is proudly supported by leading academic institutions, professional organizations, 
+            &ldquo;ICCMIS-2026 is proudly supported by leading academic institutions, professional organizations, 
             and industry partners who share our commitment to advancing technology research and innovation.&rdquo;
           </motion.p>
         </motion.div>

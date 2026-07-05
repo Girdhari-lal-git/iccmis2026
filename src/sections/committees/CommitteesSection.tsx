@@ -486,7 +486,7 @@ export const CommitteesSection = () => {
             </span>
           </h2>
           <p className="text-lg text-[#010D3E]/70 leading-relaxed max-w-2xl mx-auto">
-            Meet the distinguished experts and organizers who are making ICISRI 2026 possible.
+            Meet the distinguished experts and organizers who are making ICCMIS 2026 possible.
           </p>
         </div> */}
 
