@@ -39,7 +39,7 @@ export const Hero = () => {
   return (
     <section
       ref={heroRef}
-      className="relative w-full min-h-screen flex flex-col justify-center lg:justify-start overflow-hidden"
+      className="relative w-full min-h-screen flex items-center justify-center overflow-hidden"
       aria-label="Hero"
     >
       {/* ── BACKGROUND: full-bleed slideshow ── */}
@@ -88,9 +88,16 @@ export const Hero = () => {
       </div>
 
       {/* ── FOREGROUND: conference content ── */}
-      <div className="relative z-10 w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 pt-28 sm:pt-32 lg:pt-36 pb-24">
+      <div className="relative z-10 w-full max-w-4xl px-4 sm:px-6 md:px-8 pt-28 pb-20 flex items-center justify-center">
         <motion.div
-          className="max-w-3xl"
+          className="w-full p-6 sm:p-10 md:p-12 rounded-3xl flex flex-col items-center text-center"
+          style={{
+            background: "rgba(255, 255, 255, 0.05)",
+            border: "1px solid rgba(255, 255, 255, 0.12)",
+            backdropFilter: "blur(20px)",
+            WebkitBackdropFilter: "blur(20px)",
+            boxShadow: "0 24px 50px rgba(0, 0, 0, 0.35)",
+          }}
           initial="hidden"
           animate="visible"
           variants={{
@@ -101,7 +108,7 @@ export const Hero = () => {
           {/* Edition badge */}
           <motion.div
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
-            className="inline-flex items-center gap-2 mb-5"
+            className="inline-flex items-center justify-center flex-wrap gap-2 mb-5"
           >
             <span
               className="px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase"
@@ -128,7 +135,7 @@ export const Hero = () => {
           {/* Conference acronym — large display type */}
           <motion.div
             variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
-            className="font-bold leading-none tracking-tight mb-4"
+            className="font-bold leading-none tracking-tight mb-4 text-center"
             style={{
               fontSize: "clamp(3rem, 8vw, 5.5rem)",
               background: "linear-gradient(135deg, #ffffff 30%, #7ed6f7 65%, #c4b5fd 100%)",
@@ -144,7 +151,7 @@ export const Hero = () => {
           {/* Full conference name — semantic h1 */}
           <motion.h1
             variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
-            className="font-semibold leading-snug mb-4"
+            className="font-semibold leading-snug mb-4 mx-auto text-center"
             style={{
               fontSize: "clamp(1rem, 2vw, 1.35rem)",
               color: "rgba(255,255,255,0.80)",
@@ -158,7 +165,7 @@ export const Hero = () => {
           {/* Tagline */}
           <motion.p
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.55 } } }}
-            className="italic text-sm sm:text-base mb-7"
+            className="italic text-sm sm:text-base mb-7 mx-auto text-center"
             style={{ color: "rgba(255,255,255,0.45)", maxWidth: "30rem", lineHeight: 1.65 }}
           >
             &ldquo;Coming together is a beginning; keeping together is progress; working together is success.&rdquo;
@@ -167,7 +174,7 @@ export const Hero = () => {
           {/* CTAs */}
           <motion.div
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.55 } } }}
-            className="flex flex-wrap gap-3 mb-8"
+            className="flex flex-wrap gap-3 justify-center mb-8"
           >
             <a
               href="/registration"
@@ -198,7 +205,7 @@ export const Hero = () => {
           {/* Stats strip */}
           <motion.div
             variants={{ hidden: { opacity: 0, y: 12 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
-            className="flex flex-wrap gap-px"
+            className="flex flex-wrap gap-px mx-auto justify-center"
             style={{
               background: "rgba(255,255,255,0.06)",
               border: "1px solid rgba(255,255,255,0.1)",
