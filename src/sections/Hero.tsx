@@ -39,7 +39,7 @@ export const Hero = () => {
   return (
     <section
       ref={heroRef}
-      className="relative w-full min-h-screen flex items-center justify-center overflow-hidden"
+      className="relative w-full min-h-[calc(100vh-74px)] lg:min-h-[calc(100vh-91px)] flex items-center justify-center overflow-hidden"
       aria-label="Hero"
     >
       {/* ── BACKGROUND: full-bleed slideshow ── */}
@@ -88,14 +88,14 @@ export const Hero = () => {
       </div>
 
       {/* ── FOREGROUND: conference content ── */}
-      <div className="relative z-10 w-full max-w-4xl px-4 sm:px-6 md:px-8 pt-28 pb-20 flex items-center justify-center">
+      <div className="relative z-10 w-full max-w-4xl px-4 sm:px-6 md:px-8 py-8 sm:py-12 md:py-16 flex items-center justify-center">
         <motion.div
           className="w-full p-6 sm:p-10 md:p-12 rounded-3xl flex flex-col items-center text-center"
           style={{
-            background: "rgba(255, 255, 255, 0.05)",
-            border: "1px solid rgba(255, 255, 255, 0.12)",
-            backdropFilter: "blur(20px)",
-            WebkitBackdropFilter: "blur(20px)",
+            background: "rgba(255, 255, 255, 0.02)",
+            border: "1px solid rgba(255, 255, 255, 0.10)",
+            backdropFilter: "blur(6px)",
+            WebkitBackdropFilter: "blur(6px)",
             boxShadow: "0 24px 50px rgba(0, 0, 0, 0.35)",
           }}
           initial="hidden"
@@ -207,12 +207,12 @@ export const Hero = () => {
             variants={{ hidden: { opacity: 0, y: 12 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
             className="flex flex-wrap gap-px mx-auto justify-center"
             style={{
-              background: "rgba(255,255,255,0.06)",
-              border: "1px solid rgba(255,255,255,0.1)",
+              background: "rgba(255,255,255,0.03)",
+              border: "1px solid rgba(255,255,255,0.08)",
               borderRadius: "0.875rem",
               overflow: "hidden",
-              backdropFilter: "blur(12px)",
-              WebkitBackdropFilter: "blur(12px)",
+              backdropFilter: "blur(6px)",
+              WebkitBackdropFilter: "blur(6px)",
               maxWidth: "fit-content",
             }}
           >

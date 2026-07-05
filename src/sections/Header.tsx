@@ -105,9 +105,9 @@ export const Header = () => {
       `}</style>
 
       <header
-        className={`sticky top-0 z-50 w-full transition-all duration-300 header-blur ${isScrolled
-          ? "bg-[#001045]/55 border-b border-white/15 shadow-[0_8px_32px_rgba(0,16,69,0.25)]"
-          : "bg-[#001E80]/35 border-b border-white/10"
+        className={`sticky top-0 z-50 w-full transition-all duration-300 ${isScrolled
+          ? "header-blur bg-[#001045]/60 border-b border-white/15 shadow-[0_8px_32px_rgba(0,16,69,0.25)]"
+          : "bg-[#001E80] border-b border-white/10"
           }`}
       >
         {/* Subtle top accent line */}
