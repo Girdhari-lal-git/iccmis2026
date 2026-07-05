@@ -55,7 +55,7 @@ const teamMembers = [
 
 export const TeamSection = () => {
   const containerRef = useRef<HTMLDivElement>(null);
-  
+
   // Animation variants
   const cardVariants = {
     hidden: { opacity: 0, y: 20 },
@@ -83,16 +83,16 @@ export const TeamSection = () => {
     <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-white w-full">
       <div className="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24">
         <div className="section-heading w-full text-center">
-          
+
           <h2 className="section-title mt-5">Committee</h2>
           <p className="section-des mt-5">
             Meet the distinguished leaders and organizers who are driving ICISRI-2026 forward.
           </p>
         </div>
-        
+
         {/* Team grid with fixed height for exactly 2 rows and scrolling */}
         <div className="mt-16 px-4 w-full mx-auto relative">
-          <div 
+          <div
             ref={containerRef}
             className="h-auto overflow-visible pr-4 pb-2"
           >
@@ -118,7 +118,7 @@ export const TeamSection = () => {
             </div>
           </div>
         </div>
-        
+
         {/* Button */}
         <div className="flex justify-center mt-12">
           <a href="/committees">

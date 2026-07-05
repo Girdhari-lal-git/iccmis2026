@@ -217,7 +217,7 @@ export default function RootLayout({
             __html: GA4_SCRIPT,
           }}
         />
-        
+
         {/* Structured Data - Event */}
         <script
           type="application/ld+json"
@@ -225,7 +225,7 @@ export default function RootLayout({
             __html: JSON.stringify(structuredData),
           }}
         />
-        
+
         {/* Structured Data - Developer Profile */}
         <script
           type="application/ld+json"
@@ -233,7 +233,7 @@ export default function RootLayout({
             __html: JSON.stringify(developerStructuredData),
           }}
         />
-        
+
         {/* Structured Data - Website */}
         <script
           type="application/ld+json"

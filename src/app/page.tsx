@@ -30,7 +30,7 @@ export default function Home() {
       <Hero />
       <IntroductionSection />
       <BentoGridSection />
-      <PartnersSection />
+      {/* <PartnersSection /> */}
       <ContactSection />
       {/* <SubmitPaperPopup isOpen={isPopupOpen} onClose={handleClosePopup} /> */}
     </div>
