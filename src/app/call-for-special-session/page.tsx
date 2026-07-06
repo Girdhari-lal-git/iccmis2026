@@ -244,13 +244,10 @@ const SpecialSessionContent = () => {
         {/* Submission Guidelines */}
         <motion.div variants={fadeUp(0.1)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }}>
           <SectionHeading label="Proposals" title="Guidelines & Organizer Benefits" />
-          <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-6xl mx-auto items-start">
 
             {/* Requirements Card */}
-            <div
-              className="rounded-2xl p-7 md:p-8 space-y-6"
-              style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
-            >
+            <div className="bg-white p-7 md:p-8 space-y-6">
               <h3 className="font-bold text-lg mb-4 text-[#0A0D3A] flex items-center gap-2">
                 <FaUserTie className="text-[#4849F8]" />
                 Organizer Requirements
@@ -272,10 +269,7 @@ const SpecialSessionContent = () => {
             </div>
 
             {/* Bank Details Card */}
-            <div
-              className="rounded-2xl p-7 md:p-8 space-y-5"
-              style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
-            >
+            <div className="bg-white p-7 md:p-8 space-y-5">
               <div className="flex items-center gap-3">
                 <FaUniversity className="w-5 h-5 text-[#4849F8]" />
                 <h3 className="font-bold text-lg text-[#0A0D3A]">RTGS / Bank Details</h3>
@@ -314,36 +308,35 @@ const SpecialSessionContent = () => {
         {/* Invited Speakers & Final Step */}
         <motion.div variants={fadeUp(0.2)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }}>
           <SectionHeading label="Invited Papers" title="Selection of Invited Speakers" />
-          <div
-            className="max-w-4xl mx-auto rounded-2xl p-7 md:p-10"
-            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
-          >
-            <div className="space-y-6">
-              <div className="flex gap-4">
-                <div className="h-8 w-8 rounded-lg flex items-center justify-center flex-shrink-0 bg-blue-50 text-blue-600 border border-blue-100">
-                  <span className="font-bold text-sm">1</span>
-                </div>
-                <p className="text-sm text-slate-600 leading-normal" style={{ alignSelf: 'center' }}>
-                  Each special session will consist of a minimum of 10 papers, including invited papers and contribution papers related to the session theme.
-                </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-5xl mx-auto">
+            
+            <div className="bg-white p-6 sm:p-8 flex flex-col gap-4">
+              <div className="h-8 w-8 rounded-lg flex items-center justify-center flex-shrink-0 bg-blue-50 text-blue-600 border border-blue-100 font-bold text-sm">
+                1
               </div>
-              <div className="flex gap-4">
-                <div className="h-8 w-8 rounded-lg flex items-center justify-center flex-shrink-0 bg-purple-50 text-purple-600 border border-purple-100">
-                  <span className="font-bold text-sm">2</span>
-                </div>
-                <p className="text-sm text-slate-600 leading-normal" style={{ alignSelf: 'center' }}>
-                  A session chair or co-chair can make an invitation for a paper. An invited paper is expected to present a significant contribution or a comprehensive review of state-of-the-art topics.
-                </p>
-              </div>
-              <div className="flex gap-4">
-                <div className="h-8 w-8 rounded-lg flex items-center justify-center flex-shrink-0 bg-blue-50 text-blue-600 border border-blue-100">
-                  <span className="font-bold text-sm">3</span>
-                </div>
-                <p className="text-sm text-slate-600 leading-normal" style={{ alignSelf: 'center' }}>
-                  All invited papers must follow the same review process as regular submissions and must conform to the Springer formatting instructions.
-                </p>
-              </div>
+              <p className="text-sm text-slate-600 leading-relaxed text-justify">
+                Each special session will consist of a minimum of 10 papers, including invited papers and contribution papers related to the session theme.
+              </p>
             </div>
+
+            <div className="bg-white p-6 sm:p-8 flex flex-col gap-4">
+              <div className="h-8 w-8 rounded-lg flex items-center justify-center flex-shrink-0 bg-purple-50 text-purple-600 border border-purple-100 font-bold text-sm">
+                2
+              </div>
+              <p className="text-sm text-slate-600 leading-relaxed text-justify">
+                A session chair or co-chair can make an invitation for a paper. An invited paper is expected to present a significant contribution or a comprehensive review of state-of-the-art topics.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 sm:p-8 flex flex-col gap-4">
+              <div className="h-8 w-8 rounded-lg flex items-center justify-center flex-shrink-0 bg-blue-50 text-blue-600 border border-blue-100 font-bold text-sm">
+                3
+              </div>
+              <p className="text-sm text-slate-600 leading-relaxed text-justify">
+                All invited papers must follow the same review process as regular submissions and must conform to the Springer formatting instructions.
+              </p>
+            </div>
+
           </div>
         </motion.div>
 

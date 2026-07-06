@@ -132,10 +132,10 @@ const ContactInfoSection = () => (
     />
 
     <div className="container px-4 relative z-10 mx-auto max-w-7xl">
-      <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5">
         {/* Location Card */}
         <motion.div
-          className="group relative bg-white rounded-3xl border border-[#4849F8]/10 p-8 text-center transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.12)] hover:-translate-y-2 overflow-hidden"
+          className="group relative bg-white p-8 text-center transition-all duration-300 hover:bg-slate-50/60 overflow-hidden"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -167,7 +167,7 @@ const ContactInfoSection = () => (
 
         {/* Email Card */}
         <motion.div
-          className="group relative bg-white rounded-3xl border border-[#4849F8]/10 p-8 text-center transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.12)] hover:-translate-y-2 overflow-hidden"
+          className="group relative bg-white p-8 text-center transition-all duration-300 hover:bg-slate-50/60 overflow-hidden"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -201,7 +201,7 @@ const ContactInfoSection = () => (
 
         {/* Phone Card */}
         <motion.div
-          className="group relative bg-white rounded-3xl border border-[#4849F8]/10 p-8 text-center transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.12)] hover:-translate-y-2 overflow-hidden"
+          className="group relative bg-white p-8 text-center transition-all duration-300 hover:bg-slate-50/60 overflow-hidden"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -277,24 +277,26 @@ const MapSection = () => (
         </p>
       </div>
 
-      <motion.div
-        className="mt-8 rounded-3xl overflow-hidden shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] border-4 border-[#4849F8]/5 max-w-6xl mx-auto"
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.8 }}
-      >
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.1234567890123!2d75.8!3d26.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db4c0e0e0e0e0%3A0x1234567890abcdef!2sPoornima%20Institute%20of%20Engineering%20%26%20Technology!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
-          width="100%"
-          height="450"
-          style={{ border: 0 }}
-          allowFullScreen
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-          className="w-full"
-        />
-      </motion.div>
+      <div className="grid grid-cols-1 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-6xl mx-auto">
+        <motion.div
+          className="bg-white p-1 flex justify-center w-full overflow-hidden"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+        >
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.1234567890123!2d75.8!3d26.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db4c0e0e0e0e0%3A0x1234567890abcdef!2sPoornima%20Institute%20of%20Engineering%20%26%20Technology!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+            width="100%"
+            height="450"
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            className="w-full"
+          />
+        </motion.div>
+      </div>
     </div>
   </section>
 );
@@ -350,11 +352,13 @@ const FAQSection = () => (
         </p>
       </div>
 
-      <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5">
         {faqs.map((faq, index) => (
           <motion.div
             key={index}
-            className="group bg-white rounded-3xl border border-[#4849F8]/5 p-8 transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] hover:-translate-y-2 hover:border-[#4849F8]/15"
+            className={`group bg-white p-8 transition-all duration-300 hover:bg-slate-50/60 flex flex-col justify-start ${
+              index === faqs.length - 1 && faqs.length % 2 !== 0 ? "lg:col-span-2" : ""
+            }`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.1 }}

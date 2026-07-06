@@ -208,7 +208,7 @@ const SpeakersSection = () => {
         </div>
 
         <div className="px-4">
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden max-w-7xl mx-auto shadow-xl shadow-brand-neon/5">
             {speakers.map((speaker, index) => (
               <motion.div
                 key={speaker.id}
@@ -217,7 +217,7 @@ const SpeakersSection = () => {
                 whileInView="visible"
                 viewport={{ once: true, amount: 0.1 }}
                 custom={index}
-                className="group p-6 rounded-2xl border border-[#4849F8]/5 bg-white transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] hover:-translate-y-2 hover:border-[#4849F8]/15 flex flex-col h-full items-center text-center"
+                className="group p-6 bg-white transition-all duration-300 hover:bg-slate-50/60 flex flex-col h-full items-center text-center"
               >
                 {/* Speaker Image */}
                 <div className="w-28 h-28 mb-5 rounded-full overflow-hidden shadow-md border-4 border-[#4849F8]/5 group-hover:border-[#4849F8]/20 transition-colors duration-300 relative flex-shrink-0">

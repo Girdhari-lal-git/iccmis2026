@@ -262,58 +262,65 @@ const AboutIntro = () => {
           </div>
         </motion.div>
 
-        {/* Objectives Section */}
-        <motion.div
-          className="max-w-4xl mx-auto rounded-2xl p-7 md:p-10 space-y-6"
-          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
-          variants={fadeInUpVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
-        >
-          <h3 className="font-bold text-xl md:text-2xl mb-4" style={{ color: "#0A0D3A" }}>
-            Conference Objectives
-          </h3>
-          <ul className="space-y-4">
-            {objectives.map((obj, i) => (
-              <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
-                <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#ABC4FF]" />
-                {obj}
-              </li>
-            ))}
-          </ul>
-        </motion.div>
+        {/* Objectives Section - Bento grid border design */}
+        <div className="max-w-4xl mx-auto border border-brand-neon/15 rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 shadow-xl shadow-brand-neon/5">
+          <motion.div
+            className="p-8 sm:p-10 bg-white"
+            variants={fadeInUpVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+          >
+            <h3 className="font-bold text-xl md:text-2xl mb-6" style={{ color: "#0A0D3A" }}>
+              Conference Objectives
+            </h3>
+            <ul className="space-y-4">
+              {objectives.slice(0, 3).map((obj, i) => (
+                <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                  <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#ABC4FF]" />
+                  {obj}
+                </li>
+              ))}
+            </ul>
+          </motion.div>
+          <motion.div
+            className="p-8 sm:p-10 bg-white"
+            variants={fadeInUpVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+          >
+            <h3 className="font-bold text-xl md:text-2xl mb-6 md:invisible" style={{ color: "#0A0D3A" }}>
+              Objectives Continued
+            </h3>
+            <ul className="space-y-4 md:mt-2">
+              {objectives.slice(3).map((obj, i) => (
+                <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                  <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#ABC4FF]" />
+                  {obj}
+                </li>
+              ))}
+            </ul>
+          </motion.div>
+        </div>
 
-        {/* Stats Section */}
+        {/* Stats Section - Grid border design */}
         <div className="mt-10">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto px-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden max-w-6xl mx-auto shadow-xl shadow-brand-neon/5">
             {stats.map((stat, index) => (
               <motion.div
                 key={stat.id}
-                className="flex flex-col items-center justify-center p-8 text-center rounded-3xl transition-all duration-200"
-                style={{
-                  background: "#ffffff",
-                  border: "1px solid rgba(72,73,248,0.09)",
-                  boxShadow: "0 4px 24px rgba(72,73,248,0.08)",
-                }}
+                className="flex flex-col items-center justify-center p-8 text-center bg-white transition-all duration-300 hover:bg-slate-50/60"
                 variants={cardVariants}
                 initial="hidden"
                 whileInView="visible"
                 whileHover="hover"
                 viewport={{ once: true, amount: 0.2 }}
                 custom={index}
-                onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(171,196,255,0.5)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(171,196,255,0.15)";
-                }}
-                onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.09)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(72,73,248,0.08)";
-                }}
               >
                 <div
                   className="text-5xl md:text-6xl font-bold mb-3"
-                  style={{ color: index % 2 === 0 ? "#ABC4FF" : "#DDF344" }}
+                  style={{ color: index % 2 === 0 ? "#ABC4FF" : "#4849F8" }}
                 >
                   {stat.number}
                 </div>
@@ -441,12 +448,11 @@ const AboutPIET = () => {
           </div>
         </motion.div>
 
-        {/* Highlights, Vision, Mission Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
+        {/* Highlights, Vision, Mission Grid - Grid border design */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden max-w-7xl mx-auto shadow-xl shadow-brand-neon/5 animate-fade-in">
           {/* Highlights Card */}
           <motion.div
-            className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+            className="p-8 sm:p-10 space-y-6 bg-white"
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
@@ -468,8 +474,7 @@ const AboutPIET = () => {
 
           {/* Vision & Mission Card */}
           <motion.div
-            className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+            className="p-8 sm:p-10 space-y-6 bg-white"
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
@@ -598,12 +603,11 @@ const AboutAppliedSciencesDepartment = () => {
           </div>
         </motion.div>
 
-        {/* Research Areas, Vision, Mission Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
+        {/* Research Areas, Vision, Mission Grid - Grid border design */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden max-w-7xl mx-auto shadow-xl shadow-brand-neon/5 animate-fade-in">
           {/* Research Areas Card */}
           <motion.div
-            className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+            className="p-8 sm:p-10 space-y-6 bg-white"
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
@@ -625,8 +629,7 @@ const AboutAppliedSciencesDepartment = () => {
 
           {/* Vision & Mission Card */}
           <motion.div
-            className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+            className="p-8 sm:p-10 space-y-6 bg-white"
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
@@ -788,11 +791,11 @@ const HostCitySection = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5">
             {reasons.map((r, i) => (
               <motion.div
                 key={i}
-                className="bg-white rounded-2xl p-6 border border-[#4849F8]/5 hover:border-[#4849F8]/15 hover:shadow-lg transition-all duration-300"
+                className="bg-white p-6 transition-all duration-300 hover:bg-slate-50/60"
                 variants={fadeInUpVariants}
                 initial="hidden"
                 whileInView="visible"
@@ -820,11 +823,11 @@ const HostCitySection = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5">
             {attractions.map((a, i) => (
               <motion.div
                 key={i}
-                className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm relative overflow-hidden"
+                className="bg-white p-6 relative overflow-hidden transition-all duration-300 hover:bg-slate-50/60"
                 variants={fadeInUpVariants}
                 initial="hidden"
                 whileInView="visible"

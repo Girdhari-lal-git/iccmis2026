@@ -537,13 +537,12 @@ const CommitteesSection = () => {
       <motion.div
         key={member.id}
         className={twMerge(
-          "rounded-2xl border border-[#4849F8]/5 shadow-sm bg-white overflow-hidden p-6 h-full min-h-[200px] flex flex-col justify-center transition-all duration-300 relative group",
-          member.website ? "cursor-pointer hover:border-[#4849F8]/30" : ""
+          "bg-white overflow-hidden p-6 min-h-[200px] flex flex-col justify-center transition-all duration-300 relative group hover:bg-slate-50/60",
+          member.website ? "cursor-pointer" : ""
         )}
         variants={cardVariants}
         initial="hidden"
         whileInView="visible"
-        whileHover="hover"
         viewport={{ once: true, amount: 0.2 }}
         custom={index}
         onClick={() => member.website && member.website !== "#" && window.open(member.website, "_blank")}
@@ -553,22 +552,31 @@ const CommitteesSection = () => {
     );
   };
 
-  const CommitteeSection = ({ title, members, startIndex }: { title: string, members: any[], startIndex: number }) => (
-    <div className="mb-20 relative z-10 w-full">
-      <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#4849F8]/10 w-full px-4">
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0A0D3A] to-[#4849F8]">
-          {title}
-        </span>
-      </h3>
-      <div className="flex flex-wrap justify-center gap-6 max-w-full mx-auto">
-        {members.map((member, index) => (
-          <div key={member.id} className="w-full sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] xl:w-[calc(25%-1.125rem)]">
-            <CommitteeCard member={member} index={startIndex + index} />
-          </div>
-        ))}
+  const CommitteeSection = ({ title, members, startIndex }: { title: string, members: any[], startIndex: number }) => {
+    const gridColsClass = 
+      members.length === 1 
+        ? "grid-cols-1 max-w-md" 
+        : members.length === 2 
+        ? "grid-cols-1 sm:grid-cols-2 max-w-2xl" 
+        : members.length === 3 
+        ? "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 max-w-4xl" 
+        : "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 max-w-full";
+
+    return (
+      <div className="mb-20 relative z-10 w-full">
+        <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#4849F8]/10 w-full px-4">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0A0D3A] to-[#4849F8]">
+            {title}
+          </span>
+        </h3>
+        <div className={`grid ${gridColsClass} gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden mx-auto shadow-xl shadow-brand-neon/5`}>
+          {members.map((member, index) => (
+            <CommitteeCard key={member.id} member={member} index={startIndex + index} />
+          ))}
+        </div>
       </div>
-    </div>
-  );
+    );
+  };
 
   return (
     <section

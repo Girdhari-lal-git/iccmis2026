@@ -287,11 +287,11 @@ const CallForPaperContent = () => {
             desc="Broad themes covering computational mathematics, modeling, optimization, and intelligent applications."
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
             {tracksData.map((track, idx) => (
               <div 
                 key={idx}
-                className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm flex flex-col hover:shadow-md transition-shadow"
+                className="bg-white p-6 sm:p-8 flex flex-col hover:bg-slate-50/60 transition-all duration-300"
               >
                 <h3 className="font-bold text-lg text-[#0A0D3A] mb-4 border-b pb-3 flex items-center gap-2">
                   <span className="h-4 w-1 bg-[#ABC4FF] rounded-full inline-block" />
@@ -314,12 +314,9 @@ const CallForPaperContent = () => {
         <motion.div variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
           <SectionHeading label="Information" title="Guidelines & Important Dates" />
 
-          <div className="grid lg:grid-cols-12 gap-8 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
             {/* Guidelines Card (Left) */}
-            <div
-              className="lg:col-span-7 rounded-2xl p-7 md:p-8 space-y-6"
-              style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
-            >
+            <div className="lg:col-span-7 bg-white p-7 md:p-8 space-y-6">
               <h3 className="font-bold text-lg mb-4 text-[#0A0D3A]">Submission Process</h3>
               <ol className="space-y-5">
                 {submissionSteps.map((step, i) => (
@@ -355,10 +352,7 @@ const CallForPaperContent = () => {
             </div>
 
             {/* Dates (Right) */}
-            <div
-              className="lg:col-span-5 rounded-2xl p-7 md:p-8 flex flex-col gap-6"
-              style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
-            >
+            <div className="lg:col-span-5 bg-white p-7 md:p-8 flex flex-col gap-6">
               <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
                 <FaCalendarAlt className="text-[#4849F8]" />
                 Important Dates
@@ -405,9 +399,9 @@ const CallForPaperContent = () => {
         <motion.div variants={fadeUp(0.1)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
           <SectionHeading label="Policies" title="Review Policy & AI Guidelines" />
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
             {/* Peer Review Card */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm space-y-4">
+            <div className="bg-white p-6 sm:p-8 space-y-4">
               <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
                 <FaFileAlt className="text-[#4849F8]" />
                 Peer Review Policy
@@ -429,7 +423,7 @@ const CallForPaperContent = () => {
             </div>
 
             {/* AI Policy Card */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm space-y-4">
+            <div className="bg-white p-6 sm:p-8 space-y-4">
               <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
                 <FaExclamationTriangle className="text-amber-500" />
                 AI-Generated Content Policy
@@ -453,9 +447,9 @@ const CallForPaperContent = () => {
         <motion.div variants={fadeUp(0.1)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
           <SectionHeading label="Standards" title="Publication, Indexing & Ethics" />
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
             {/* Publication */}
-            <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm space-y-3">
+            <div className="bg-white p-6 space-y-3">
               <h4 className="font-bold text-base text-[#0A0D3A]">Springer Publication</h4>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
                 Accepted and presented papers will be proposed for publication in Springer Lecture Notes in Computer Science (LNNS or CCIS) series, subject to Springer approval, quality peer-review, and template compliance.
@@ -463,7 +457,7 @@ const CallForPaperContent = () => {
             </div>
 
             {/* Indexing */}
-            <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm space-y-3">
+            <div className="bg-white p-6 space-y-3">
               <h4 className="font-bold text-base text-[#0A0D3A]">Indexing & Abstracting</h4>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
                 The proceedings are expected to be indexed in leading databases including <strong>Scopus, EI Compendex, DBLP, INSPEC, SCImago, and Google Scholar</strong>, subject to Springer indexing policies.
@@ -471,7 +465,7 @@ const CallForPaperContent = () => {
             </div>
 
             {/* Ethics */}
-            <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm space-y-3">
+            <div className="bg-white p-6 space-y-3">
               <h4 className="font-bold text-base text-[#0A0D3A]">Publication Ethics</h4>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
                 The conference strictly prohibits plagiarism, duplicate submissions, fabrication of results, improper authorship, and ethical misconduct. Plagiarism detection tools will evaluate all submissions.
@@ -482,9 +476,9 @@ const CallForPaperContent = () => {
 
         {/* ── Section 6: Stats & Awards ── */}
         <motion.div variants={fadeUp(0.1)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto animate-fade-in">
             {/* Expected Stats */}
-            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm space-y-6">
+            <div className="bg-white p-6 sm:p-8 space-y-6">
               <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
                 <FaChartBar className="text-[#4849F8]" />
                 Expected Conference Statistics
@@ -507,7 +501,7 @@ const CallForPaperContent = () => {
             </div>
 
             {/* Best Paper Awards */}
-            <div className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white rounded-2xl p-6 sm:p-8 shadow-md flex flex-col justify-center space-y-5">
+            <div className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white p-6 sm:p-8 flex flex-col justify-center space-y-5">
               <h3 className="font-bold text-xl flex items-center gap-2">
                 <FaAward className="text-[#ABC4FF] w-6 h-6" />
                 Best Paper Awards
