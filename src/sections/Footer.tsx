@@ -13,7 +13,7 @@ const navLinks = [
   { label: "Contact", href: "/contact" },
 ];
 
-const websiteLinks = [
+const websiteLinks: { label: string; href: string; external?: boolean }[] = [
   { label: "Sitemap", href: "/sitemap.xml" },
   { label: "Report", href: "/report" },
   // { label: "Developer", href: "https://github.com/relaxkartikey", external: true },
