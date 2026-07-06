@@ -118,12 +118,12 @@ const CommitteesHero = () => {
 
 // CommitteesSection Component
 const committeeData = {
-  chiefPatrons: [
+  honoraryPatrons: [
     {
       id: 1,
       name: "Mr. Hari Singh Shekhawat",
       role: "Director (Infrastructure)",
-      organization: "Poornima Group, Jaipur"
+      organization: "Poornima Group, Jaipur India"
     },
     {
       id: 2,
@@ -132,356 +132,356 @@ const committeeData = {
       organization: "Poornima Group, Jaipur"
     }
   ],
-  honoraryChair: [
+  patron: [
     {
       id: 3,
-      name: "Prof. Sheng-Lung Peng",
-      role: "Department of Creative Technologies and Product Design",
-      organization: "National Taipei University of Business, Taiwan"
-    },
-    {
-      id: 4,
-      name: "Dr. MN Hooda",
-      role: "Director",
-      organization: "Bharati Vidyapeeth, New Delhi"
-    }
-  ],
-  generalChair: [
-    {
-      id: 5,
-      name: "Prof.(Dr.) CARLOS M, TRAVIESO-GONZALEZ",
-      role: "Full Professor - Department of Signals & Communication (IDeTIC)",
-      organization: "University of Las Palmas de Gran Canaria, Las Palmas"
-    },
-    {
-      id: 6,
-      name: "Deepak Mathur",
-      role: "Member | Vice President",
-      organization: "IEEE MGA Board"
+      name: "Prof (Dr.) Dinesh Goyal",
+      role: "Director & Principal",
+      organization: "PIET"
     }
   ],
   conferenceChair: [
     {
+      id: 4,
+      name: "Prof. (Dr.) Rekha Nair",
+      role: "Professor, Department of Applied Mathematics",
+      organization: "Poornima Institute of Engineering & Technology, India"
+    }
+  ],
+  conveners: [
+    {
+      id: 5,
+      name: "Dr Ashwini Kumar",
+      role: "Associate Professor, Department of Computer Science",
+      organization: "Poornima Institute of Engineering & Technology"
+    },
+    {
+      id: 6,
+      name: "Dr Mahak Bhatia",
+      role: "Associate Professor, Department of Mathematics",
+      organization: "Poornima Institute of Engineering & Technology"
+    }
+  ],
+  organizingChairs: [
+    {
       id: 7,
-      name: "Prof.(Dr.) Dinesh Goyal",
-      role: "Principal & Director",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Dr. Deepen Banoriya",
+      role: "Associate Professor, Department of Applied Sciences",
+      organization: "Poornima Institute of Engineering & Technology"
     },
     {
       id: 8,
-      name: "Prof. Rachna Garg",
-      role: "Associate Dean (Innovation) and Professor Department of Electronics and Communication Engineering",
-      organization: "Delhi Technological University, Delhi"
+      name: "Dr. Rituraj Singh Rathore",
+      role: "Associate Professor, Department of Applied Sciences",
+      organization: "Poornima Institute of Engineering & Technology"
     }
   ],
-  organizingChair: [
+  technicalProgramChairs: [
     {
       id: 9,
-      name: "Prof.(Dr.) Payal Bansal",
-      role: "HOD - Applied Sciences",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Prof. O.P. Sikhwal",
+      role: "Professor, Department of Mathematics",
+      organization: "Poornima Institute of Engineering & Technology"
     },
     {
       id: 10,
-      name: "Dr. Shruti Jain",
-      role: "Associate Dean (Innovation) and Professor",
-      organization: "JP University"
-    }
-  ],
-  financeChair: [
+      name: "Prof. Priya Mathur",
+      role: "Professor, Department of Mathematics",
+      organization: "Poornima Institute of Engineering & Technology"
+    },
     {
       id: 11,
-      name: "Dr. Ritam Dutta",
-      role: "Professor",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Dr Aisha Rafi",
+      role: "Associate Professor, Department of Mathematics",
+      organization: "Poornima Institute of Engineering & Technology"
     },
     {
       id: 12,
-      name: "Dr Richa Gupta",
-      role: "Assistant Professor, Department of CSE",
-      organization: "Jamia Hamdard"
-    }
-  ],
-  publicityCommittee: [
+      name: "Mr Ashok Kumar",
+      role: "Assistant Professor, Department of Mathematics",
+      organization: "Poornima Institute of Engineering & Technology"
+    },
     {
       id: 13,
-      name: "Dr Madhav Sharma",
-      role: "Associate Professor",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Dr Pooja Rani",
+      role: "Assistant Professor, Department of Mathematics",
+      organization: "Poornima Institute of Engineering & Technology"
     },
     {
       id: 14,
-      name: "Prof.(Dr.) RAJEEV KUMAR",
-      role: "Professor",
-      organization: "MIT, Moradabad"
+      name: "Ms. Rimjhim Jain",
+      role: "Assistant Professor, Department of Mathematics",
+      organization: "Poornima Institute of Engineering & Technology"
     }
   ],
-  publicityChair: [
+  publicationChairs: [
     {
       id: 15,
-      name: "Dr. Ashish Laddha",
-      role: "Associate Professor",
-      organization: "PIET, Jaipur"
+      name: "Dr. Rekha Rani Agarwal",
+      role: "Professor, Department of Applied Sciences",
+      organization: "Poornima Institute of Engineering & Technology"
     },
     {
       id: 16,
-      name: "Prof.(Dr.) RAJEEV KUMAR",
-      role: "Professor",
-      organization: "MIT, Moradabad"
-    },
-    {
-      id: 17,
-      name: "Prof.(Dr.) Igor Jurcic",
-      role: "Professor",
-      organization: "University of Mostar"
+      name: "Dr. Nupur Jain",
+      role: "Associate Professor, Department of Applied Sciences",
+      organization: "Poornima Institute of Engineering & Technology"
     }
   ],
-  logisticsHospitality: [
-    {
-      id: 18,
-      name: "Ms Anmika Soni",
-      role: "Assistant Professor",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
-    },
-    {
-      id: 19,
-      name: "Laxman Singh Chauhan",
-      role: "Technical Officer",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
-    }
+  publicityChairs: [
+    { id: 17, name: "Prof. Krati Bhoomia" },
+    { id: 18, name: "Dr. Neetu Sharma" },
+    { id: 19, name: "Dr. Pooja Rani" },
+    { id: 20, name: "Dr. Nitin Mukesh Mathur" },
+    { id: 21, name: "Ms. Charul Bapna" },
+    { id: 22, name: "Ms Dhwani Gangwal" },
+    { id: 23, name: "Mr Himanshu Giria" },
+    { id: 24, name: "Mr Shiv Prakash" },
+    { id: 25, name: "Mr Vishnu Prakash" }
   ],
-  accommodationTransportation: [
-    {
-      id: 20,
-      name: "Ms. Samiksha Agarwal",
-      role: "Assistant Professor",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
-    }
+  financeChairs: [
+    { id: 26, name: "Dr Nitin Mathur" },
+    { id: 27, name: "Mr Vishal Rohella" },
+    { id: 28, name: "Dr. Neetu Sharma" }
   ],
-  technicalProgram: [
-    {
-      id: 21,
-      name: "Prof (Dr) Sugandha Singh",
-      role: "Dean-Faculty of Engineering and Technology and Prof. CSE Department",
-      organization: "Guru Gobind Singh University"
-    },
-    {
-      id: 22,
-      name: "Dr. Badri N Subudhi",
-      role: "Associate Professor",
-      organization: "IIT Jammu"
-    },
-    {
-      id: 23,
-      name: "Dr. Mahendra Kumar",
-      role: "Associate Professor",
-      organization: "NIT JALANDHAR"
-    },
-    {
-      id: 24,
-      name: "Dr. Brojo Kishor Mishra",
-      role: "Prof. & HOD, CSE",
-      organization: "NIST UNIVERSITY"
-    },
-    {
-      id: 25,
-      name: "Dr. Ashish Chaudhary",
-      role: "Assistant Professor",
-      organization: "NIT Raipur"
-    },
-    {
-      id: 26,
-      name: "Dr. O.P Verma",
-      role: "Prof & HOD, CSE",
-      organization: "DTU, DELHI"
-    },
-    {
-      id: 27,
-      name: "Dr. Rajeeb Dey",
-      role: "Associate Professor",
-      organization: "NIT Silchar"
-    },
-    {
-      id: 28,
-      name: "Dr. Nitai Paitya",
-      role: "Professor, AI-ML",
-      organization: "Amity University, Kolkata"
-    },
+  internationalAdvisory: [
     {
       id: 29,
-      name: "Dr. Suganthi K.",
-      role: "Associate Professor",
-      organization: "SRM Institute of Science & Technology, Chennai"
-    }
-  ],
-  editorialBoard: [
+      name: "Makinde, O. D.",
+      organization: "Stellenbosch University, Stellenbosch, South Africa"
+    },
     {
       id: 30,
-      name: "Prof.(Dr.) Dinesh Goyal",
-      role: "Principal & Director",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Opeyemi Oyedeji, Mojeed",
+      organization: "King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
     },
     {
       id: 31,
-      name: "Prof.(Dr.) Payal Bansal",
-      role: "HOD - Applied Sciences",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Prof. (Dr.) Brij B. Gupta",
+      organization: "Asia University, Taiwan"
     },
     {
       id: 32,
-      name: "Dr. Madhav Sharma",
-      role: "Associate Professor",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Prof. (Dr.) K. S. Nisar",
+      organization: "Prince Sattam Bin Abdulaziz University, Saudi Arabia"
     },
     {
       id: 33,
-      name: "Dr. Ashish Laddha",
-      role: "Associate Professor",
-      organization: "PIET, Jaipur"
+      name: "Prof. (Dr.) Dumitru Baleanu",
+      organization: "Cankaya University, Ankara, Turkey"
     },
     {
       id: 34,
-      name: "Dr. Ritam Dutta",
-      role: "Professor",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
-    }
-  ],
-  internationalSteering: [
+      name: "Prof. (Dr.) Amer Ibrahim Al-Omari",
+      organization: "Al al-Bayt University, Jordan"
+    },
     {
       id: 35,
-      name: "DR. YOGESH KUMAR SINGLA",
-      role: "Research Associate",
-      organization: "University of Idaho, USA"
+      name: "Prof. (Dr.) A.M. Elsawah",
+      organization: "Beijing Normal University-Hong Kong Baptist University United International College, Zhuhai, China"
     },
     {
       id: 36,
-      name: "DR. DIMITRIS KANELLOPOULOS",
-      role: "Associate Professor",
-      organization: "UNIVERSITY OF PATRAS, GREECE"
+      name: "Prof. (Dr.) Ong Seng Huat",
+      organization: "UCSI University, Malaysia"
     },
     {
       id: 37,
-      name: "Milan Tuba",
-      role: "Professor and of Computer Science, Mathematics and Electrical Engineering.",
-      organization: "Singidunum University Belgrade, Serbia"
+      name: "Prof. (Dr.) Sathiyaraj Thambiayya",
+      organization: "UCSI University, Kuala Lumpur, Malaysia"
     },
     {
       id: 38,
-      name: "MOHD HELMY ABD WAHAB",
-      role: "Senior Lecturer",
-      organization: "UNIVERSITI TUN HUSSEIN ONN, MALAYSIA"
+      name: "Prof. (Dr.) Ismail Naci Cangul",
+      organization: "Uludag University, Turkey"
     },
     {
       id: 39,
-      name: "J. MIKE WALKER",
-      role: "Senior Lecturer",
-      organization: "Department of Mechanical Engineering, Texas A&M University, USA"
+      name: "Prof. (Dr.) Vichian Laohakosol",
+      organization: "Kasetsart University, Bangkok, Thailand"
     },
     {
       id: 40,
-      name: "DR. SIVASAKTHIVEL THANGAVEL",
-      role: "Senior Lecturer",
-      organization: "GCETM, OMAN"
-    }
-  ],
-  nationalSteering: [
+      name: "Dr. Carlos M. Travieso-Gonzalez",
+      organization: "University of Las Palmas de Gran Canaria, Spain, Europe"
+    },
     {
       id: 41,
-      name: "Dr. Karan Nathwani",
-      role: "Asst. Professor",
-      organization: "IIT Jammu, India"
+      name: "Prof Roman Danel",
+      organization: "Institute of Technology and Business, Czech Republic, Europe"
     },
     {
       id: 42,
-      name: "Dr. Rashmi Agarwal",
-      role: "Department of Electrical Engineering",
-      organization: "J.C. Bose University of Science & Technology, YMCA, Faridabad, India"
+      name: "Prof. Mike Hinchey",
+      organization: "Chair UK and Ireland Section IEEE, UK, Ireland, Europe"
     },
     {
       id: 43,
-      name: "Dr. Felix Orlando",
-      role: "Associate Professor",
-      organization: "IIT Rorkee, India"
+      name: "Dr. Ankit Agrawal",
+      organization: "Northwestern University, USA, North America"
     },
     {
       id: 44,
-      name: "Prof. Mridula Gupta",
-      role: "Professor",
-      organization: "University of Delhi, South Campus"
+      name: "Prof. Valentina E. Balas",
+      organization: "University of Arad, Romania, Europe"
     },
     {
       id: 45,
-      name: "Dr. Yamuna Prasad",
-      role: "Assistant Professor",
-      organization: "IIT Jammu, India"
-    },
-    {
-      id: 46,
-      name: "Dr. Reva Mishra",
-      role: "Professor",
-      organization: "Mody University, Center for online and distance education"
+      name: "Dr. Sheng-Lung Peng",
+      organization: "National Tsing Hua University, Taiwan, Asia"
     }
   ],
-  organizingCommittee: [
+  nationalAdvisory: [
+    {
+      id: 46,
+      name: "Prof (Dr.) Somitra Sanadhya",
+      organization: "Wadhwani School of AI and Intelligent Systems, IIT Kanpur, India"
+    },
     {
       id: 47,
-      name: "Ms Anmika Soni",
-      role: "Assistant Professor",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Dr. Abhishek Mukherji",
+      role: "Field CTO & AVP / Head of AI Research",
+      organization: "Centerific, USA"
     },
     {
       id: 48,
-      name: "Ms. Samiksha Agarwal",
-      role: "Assistant Professor",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Prof. (Dr.) Dhanesh Patel",
+      organization: "Maharaja Sayajirao University of Baroda, Gujarat, India"
     },
     {
       id: 49,
-      name: "Laxman Singh Chauhan",
-      role: "Technical Officer",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Prof. (Dr.) S. Ponnusamy",
+      organization: "IIT, Chennai, India"
     },
     {
       id: 50,
-      name: "Vinod Kumar Gurjar",
-      role: "Technical Assistant",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Prof. (Dr.) Gajendra Kumar Vishwakarma",
+      organization: "IIT, Dhanbad, India"
     },
     {
       id: 51,
-      name: "Surendra Kumar Sharma",
-      role: "Technical Assistant",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
-    }
-  ],
-  localAdvisory: [
+      name: "Prof. (Dr.) Swadesh Kumar Sahoo",
+      organization: "IIT, Indore, India"
+    },
     {
       id: 52,
-      name: "Dr. Anil Kumar",
-      role: "Prof. and Head, Department of CSE",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Dr. J. C. Bansal",
+      organization: "South Asian University, New Delhi, India"
     },
     {
       id: 53,
-      name: "Dr. Budesh Kunwar",
-      role: "Prof. and Head, Department of AI & DS",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
+      name: "Prof. (Dr.) Kuldeep Singh Charak",
+      organization: "University of Jammu, Jammu"
     },
     {
       id: 54,
-      name: "Dr. Sama Jain",
-      role: "Prof. and Head, Department of Applied Sciences",
-      organization: "Poornima Institute of Engineering & Technology, Jaipur"
-    }
-  ],
-  publicationPartners: [
+      name: "Prof. D.S. Hooda",
+      organization: "Former PVC, Kurukshetra, GJ University of Science, Hisar"
+    },
     {
       id: 55,
-      name: "AIP Conference Proceedings",
-      role: "Publishing Organisation",
-      organization: "American Institute of Physics",
-      logo: "/assets/pics/aip.jpg",
-      website: "https://aip.scitation.org/journal/apc"
+      name: "Dr. K. K. Gupta",
+      organization: "Shri Ram Murti Smarak College of Engineering & Technology, Bareilly"
+    },
+    {
+      id: 56,
+      name: "Prof. (Dr.) C.B. Gupta",
+      organization: "Former Professor, BITS, Pilani and The North Cap University, Gurugram, India"
+    },
+    {
+      id: 57,
+      name: "Prof. (Dr.) Anil Goyal",
+      organization: "Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (M. P.) India"
+    },
+    {
+      id: 58,
+      name: "Prof. (Dr.) D. K. Jain",
+      organization: "Madhav Institute of Technology & Science (MITS), Gwalior (M. P.) India"
+    },
+    {
+      id: 59,
+      name: "Dr. Sandeep Tiwari",
+      organization: "Vikram University, Ujjain (M.P.)"
+    },
+    {
+      id: 60,
+      name: "Prof. (Dr.) Binwal",
+      organization: "Mody University of Science and Technology, Lakshamangarh, Sikar (Raj.) India"
+    },
+    {
+      id: 61,
+      name: "Dr. Ritu Agarwal",
+      organization: "MNIT, Jaipur, (Raj.) India"
+    },
+    {
+      id: 62,
+      name: "Dr. S. D. Purohit",
+      organization: "RTU Kota (Raj.) India"
+    },
+    {
+      id: 63,
+      name: "Prof. (Dr.) V. K. Gupta",
+      organization: "Govt. Madhav Science College, Ujjain (M. P.) India"
+    },
+    {
+      id: 64,
+      name: "Prof. (Dr.) R. K. Sharma",
+      organization: "Govt. P. G. College, Shujalpur (M. P.) India"
+    },
+    {
+      id: 65,
+      name: "Dr. Mamta Singh",
+      organization: "Bundelkhand University, Jhansi, India"
+    },
+    {
+      id: 66,
+      name: "Dr. Ravi Gor",
+      organization: "Gujarat University, Ahmedabad"
+    },
+    {
+      id: 67,
+      name: "Prof. (Dr.) K. Srinivasa Rao",
+      organization: "SCSVMV University, Kanchipuram, Tamilnadu"
+    },
+    {
+      id: 68,
+      name: "Dr. Kailash M. Patil",
+      organization: "Dharmsinh Desai University, Nadiad, Gujarat"
+    },
+    {
+      id: 69,
+      name: "Dr. Ramakant Bhardwaj",
+      organization: "AMITY University, Kolkata (W.B.)"
+    },
+    {
+      id: 70,
+      name: "Dr. Vipin Kumar",
+      organization: "BKBIET, Pilani"
+    },
+    {
+      id: 71,
+      name: "Prof. (Dr.) A. K. Malik",
+      organization: "Rajarshi Tandon Open University, Prayagraj, (U. P.) India"
+    },
+    {
+      id: 72,
+      name: "Dr. R. K. Gujetiya",
+      organization: "Swami Vivekanand Govt. P. G. College, Neemuch (M. P.)"
+    },
+    {
+      id: 73,
+      name: "Dr. V. C. Jain",
+      organization: "Govt. Engineering College, Ajmer (Raj.)"
+    },
+    {
+      id: 74,
+      name: "Dr. R. P. Sharma",
+      organization: "Govt. Engineering College, Ajmer (Raj.)"
+    },
+    {
+      id: 75,
+      name: "Dr Sarita Poonia",
+      organization: "Jaipur Engineering College and Research Centre (JECRC)"
     }
   ]
 };
@@ -528,8 +528,12 @@ const CommitteesSection = () => {
           </div>
         )}
         <h3 className="font-bold text-lg md:text-xl tracking-tight text-[#090B26] leading-tight text-center">{member.name}</h3>
-        <p className="text-sm md:text-base text-[#4849F8] font-semibold text-center">{member.role}</p>
-        <p className="text-sm md:text-base text-[#090B26]/80 leading-relaxed font-medium text-center">{member.organization}</p>
+        {member.role && (
+          <p className="text-sm md:text-base text-[#4849F8] font-semibold text-center">{member.role}</p>
+        )}
+        {member.organization && (
+          <p className="text-sm md:text-base text-[#090B26]/80 leading-relaxed font-medium text-center">{member.organization}</p>
+        )}
       </div>
     );
 
@@ -597,22 +601,17 @@ const CommitteesSection = () => {
 
       <div className="container px-4 relative z-10">
         <div className="mt-4 px-4 max-w-7xl mx-auto">
-          <CommitteeSection title="CHIEF PATRONS" members={committeeData.chiefPatrons} startIndex={0} />
-          <CommitteeSection title="HONORARY CHAIR" members={committeeData.honoraryChair} startIndex={2} />
-          <CommitteeSection title="GENERAL CHAIR" members={committeeData.generalChair} startIndex={4} />
-          <CommitteeSection title="CONFERENCE CHAIR" members={committeeData.conferenceChair} startIndex={6} />
-          <CommitteeSection title="ORGANIZING CHAIR" members={committeeData.organizingChair} startIndex={8} />
-          <CommitteeSection title="FINANCE CHAIR" members={committeeData.financeChair} startIndex={10} />
-          <CommitteeSection title="PUBLICITY COMMITTEE" members={committeeData.publicityCommittee} startIndex={12} />
-          <CommitteeSection title="PUBLICITY CHAIR" members={committeeData.publicityChair} startIndex={14} />
-          <CommitteeSection title="LOGISTICS & HOSPITALITY COMMITTEE" members={committeeData.logisticsHospitality} startIndex={17} />
-          <CommitteeSection title="ACCOMMODATION & TRANSPORTATION COMMITTEE" members={committeeData.accommodationTransportation} startIndex={19} />
-          <CommitteeSection title="TECHNICAL PROGRAM COMMITTEE" members={committeeData.technicalProgram} startIndex={20} />
-          <CommitteeSection title="EDITORIAL BOARD" members={committeeData.editorialBoard} startIndex={29} />
-          <CommitteeSection title="INTERNATIONAL STEERING COMMITTEE" members={committeeData.internationalSteering} startIndex={34} />
-          <CommitteeSection title="NATIONAL STEERING COMMITTEE" members={committeeData.nationalSteering} startIndex={40} />
-          <CommitteeSection title="ORGANIZING COMMITTEE" members={committeeData.organizingCommittee} startIndex={46} />
-          <CommitteeSection title="LOCAL ADVISORY COMMITTEE" members={committeeData.localAdvisory} startIndex={51} />
+          <CommitteeSection title="HONORARY PATRONS" members={committeeData.honoraryPatrons} startIndex={0} />
+          <CommitteeSection title="PATRON" members={committeeData.patron} startIndex={2} />
+          <CommitteeSection title="CONFERENCE CHAIR" members={committeeData.conferenceChair} startIndex={3} />
+          <CommitteeSection title="CONVENERS" members={committeeData.conveners} startIndex={4} />
+          <CommitteeSection title="ORGANIZING CHAIRS" members={committeeData.organizingChairs} startIndex={6} />
+          <CommitteeSection title="TECHNICAL PROGRAM CHAIRS" members={committeeData.technicalProgramChairs} startIndex={8} />
+          <CommitteeSection title="PUBLICATION CHAIRS" members={committeeData.publicationChairs} startIndex={14} />
+          <CommitteeSection title="PUBLICITY CHAIRS" members={committeeData.publicityChairs} startIndex={16} />
+          <CommitteeSection title="FINANCE CHAIRS" members={committeeData.financeChairs} startIndex={25} />
+          <CommitteeSection title="INTERNATIONAL ADVISORY COMMITTEE" members={committeeData.internationalAdvisory} startIndex={28} />
+          <CommitteeSection title="NATIONAL ADVISORY COMMITTEE" members={committeeData.nationalAdvisory} startIndex={45} />
         </div>
       </div>
     </section>
