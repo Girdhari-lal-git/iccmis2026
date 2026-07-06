@@ -24,7 +24,7 @@ const SpeakersHero = () => {
       className="relative w-full flex flex-col items-center justify-center overflow-hidden animate-fade-in"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #070924 0%, #0A0D3A 55%, #001a70 100%)",
+        background: "linear-gradient(135deg, #4849F8 0%, #7688fa 50%, #ABC4FF 100%)",
       }}
     >
       {/* Grid texture */}

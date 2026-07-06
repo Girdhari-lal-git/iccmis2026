@@ -39,7 +39,7 @@ const socialLinks = [
 
 export const Footer = () => {
   return (
-    <footer className="relative w-full overflow-hidden" style={{ background: "linear-gradient(180deg, #0A0D3A 0%, #070924 100%)" }}>
+    <footer className="relative w-full overflow-hidden" style={{ background: "linear-gradient(180deg, #0b0f19 0%, #05070c 100%)" }}>
       {/* Top gradient separator matching navbar */}
       <div className="h-[2px] w-full" style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.6), transparent)" }} />
 

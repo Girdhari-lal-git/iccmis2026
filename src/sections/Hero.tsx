@@ -41,38 +41,58 @@ export const Hero = () => {
       ref={heroRef}
       className="relative w-full min-h-[calc(100vh-74px)] lg:min-h-[calc(100vh-91px)] flex items-center justify-center overflow-hidden py-12 lg:py-16"
       aria-label="Hero"
-      style={{
-        background: "linear-gradient(135deg, #070924 0%, #0A0D3A 55%, #001a70 100%)",
-      }}
     >
-      {/* ── BACKGROUND: grid and blobs ── */}
+      {/* ── BACKGROUND: full-bleed slideshow with neutral dark overlay ── */}
       <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 z-0 opacity-[0.05]"
-        style={{
-          backgroundImage:
-            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
-          backgroundSize: "44px 44px",
-        }}
-      />
-      <div
-        aria-hidden
-        className="pointer-events-none absolute top-10 left-10 h-72 w-72 rounded-full opacity-[0.12] blur-3xl"
-        style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }}
-      />
-      <div
-        aria-hidden
-        className="pointer-events-none absolute bottom-10 right-10 h-64 w-64 rounded-full opacity-[0.08] blur-3xl"
-        style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }}
-      />
+        className="absolute inset-0 z-0"
+        onMouseEnter={() => setPaused(true)}
+        onMouseLeave={() => setPaused(false)}
+      >
+        <AnimatePresence mode="sync">
+          <motion.div
+            key={current}
+            className="absolute inset-0"
+            initial={{ opacity: 0, scale: 1.06 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.97 }}
+            transition={{ duration: 1.1, ease: "easeInOut" }}
+          >
+            <Image
+              src={carouselImages[current].src}
+              alt={carouselImages[current].alt}
+              fill
+              priority={current === 0}
+              className="object-cover object-center"
+              sizes="100vw"
+            />
+          </motion.div>
+        </AnimatePresence>
 
-      {/* ── BENTO GRID CONTAINER ── */}
+        {/* Multi-layer dark overlay for legibility (neutral charcoal/black instead of dark blue) */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(to top, rgba(11,15,25,0.96) 0%, rgba(11,15,25,0.75) 35%, rgba(0,0,0,0.35) 65%, rgba(0,0,0,0.20) 100%)",
+          }}
+        />
+        {/* Side vignette */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "radial-gradient(ellipse at center, transparent 50%, rgba(5,7,12,0.6) 100%)",
+          }}
+        />
+      </div>
+
+      {/* ── BENTO GRID CONTAINER OVERLAY ── */}
       <div className="relative z-10 w-full max-w-6xl px-4 sm:px-6 md:px-8 flex flex-col items-center">
         <div className="w-full grid grid-cols-12 gap-[1px] bg-brand-neon/20 border border-brand-neon/20 rounded-3xl overflow-hidden backdrop-blur-md shadow-2xl">
           
           {/* Left Block (Text Content, CTAs) */}
           <motion.div
-            className="col-span-12 lg:col-span-7 p-6 sm:p-10 md:p-12 flex flex-col justify-center bg-brand-dark/50"
+            className="col-span-12 lg:col-span-8 p-6 sm:p-10 md:p-12 flex flex-col justify-center bg-brand-dark/40"
             initial="hidden"
             animate="visible"
             variants={{
@@ -88,17 +108,12 @@ export const Hero = () => {
               <span
                 className="px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase"
                 style={{
-                  background: "linear-gradient(135deg, rgba(171,196,255,0.4), rgba(221,243,68,0.4))",
+                  background: "linear-gradient(135deg, rgba(171,196,255,0.3), rgba(221,243,68,0.3))",
                   border: "1px solid rgba(171,196,255,0.4)",
                   color: "#ABC4FF",
                 }}
               >
                 1st Edition · 30–31 October 2026
-              </span>
-              <span
-                className="px-3 py-1.5 rounded-full text-xs font-semibold tracking-[0.15em] uppercase bg-white/10 border border-white/10 text-white/70"
-              >
-                Jaipur, India
               </span>
             </motion.div>
 
@@ -171,72 +186,22 @@ export const Hero = () => {
             </motion.div>
           </motion.div>
 
-          {/* Right Block (Slideshow Card) */}
-          <div
-            className="col-span-12 lg:col-span-5 relative min-h-[320px] lg:min-h-full overflow-hidden bg-brand-dark/30"
-            onMouseEnter={() => setPaused(true)}
-            onMouseLeave={() => setPaused(false)}
-          >
-            <AnimatePresence mode="sync">
-              <motion.div
-                key={current}
-                className="absolute inset-0"
-                initial={{ opacity: 0, scale: 1.06 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.97 }}
-                transition={{ duration: 1.1, ease: "easeInOut" }}
-              >
-                <Image
-                  src={carouselImages[current].src}
-                  alt={carouselImages[current].alt}
-                  fill
-                  priority={current === 0}
-                  className="object-cover object-center"
-                  sizes="(max-width: 1200px) 100vw, 40vw"
-                />
-              </motion.div>
-            </AnimatePresence>
-
-            {/* Dark gradient overlay inside card */}
-            <div
-              className="absolute inset-0 z-10 pointer-events-none"
-              style={{
-                background: "linear-gradient(to top, rgba(7,9,36,0.85) 0%, rgba(7,9,36,0.2) 50%, rgba(7,9,36,0.6) 100%)",
-              }}
-            />
-
-            {/* Caption badge */}
-            <div
-              className="absolute top-4 left-4 z-20 flex items-center gap-2 px-3 py-1.5 rounded-lg"
-              style={{
-                background: "rgba(7,9,36,0.7)",
-                backdropFilter: "blur(6px)",
-                border: "1px solid rgba(255,255,255,0.1)",
-              }}
-            >
-              <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#DDF344" }} />
-              <span className="text-[10px] font-semibold text-white/90 uppercase tracking-wider">
-                {carouselImages[current].alt}
-              </span>
+          {/* Right Block (Location / Venue glassmorphic card) */}
+          <div className="col-span-12 lg:col-span-4 p-6 sm:p-10 md:p-12 flex flex-col justify-between bg-brand-dark/25">
+            <div>
+              <span className="text-[10px] font-bold text-[#DDF344] uppercase tracking-[0.2em] block mb-2">Venue & Mode</span>
+              <h3 className="text-xl font-bold text-white mb-4">Poornima Institute of Engineering & Technology</h3>
+              <p className="text-sm text-white/70 leading-relaxed mb-6">
+                ISI-2, RIICO Institutional Area, Sitapura, Jaipur, Rajasthan, India.
+              </p>
             </div>
-
-            {/* Slideshow controls inside card */}
-            <div className="absolute bottom-4 right-4 z-20 flex items-center gap-1.5">
-              {carouselImages.map((_, i) => (
-                <button
-                  key={i}
-                  onClick={() => setCurrent(i)}
-                  aria-label={`Go to slide ${i + 1}`}
-                  className="transition-all duration-300 rounded-full"
-                  style={{
-                    width: i === current ? 18 : 6,
-                    height: 6,
-                    background: i === current
-                      ? "linear-gradient(90deg,#ABC4FF,#DDF344)"
-                      : "rgba(255,255,255,0.35)",
-                  }}
-                />
-              ))}
+            
+            <div className="pt-4 border-t border-white/10">
+              <span className="text-[10px] text-white/40 uppercase tracking-widest block mb-2">Conference Mode</span>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs text-white/80">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#DDF344]" />
+                Hybrid (Physical + Virtual)
+              </div>
             </div>
           </div>
 
@@ -244,7 +209,7 @@ export const Hero = () => {
           {stats.map((s) => (
             <div
               key={s.label}
-              className="col-span-6 lg:col-span-3 flex flex-col items-center justify-center p-6 bg-brand-dark/60 group transition-all duration-300 hover:bg-white/5"
+              className="col-span-6 lg:col-span-3 flex flex-col items-center justify-center p-6 bg-brand-dark/50 group transition-all duration-300 hover:bg-white/5"
             >
               <span className="font-extrabold text-2xl tracking-tight transition-transform duration-300 group-hover:scale-105" style={{ color: "#ABC4FF" }}>
                 {s.value}

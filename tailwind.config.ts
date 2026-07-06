@@ -21,7 +21,7 @@ const config: Config = {
           lime: "#DDF344",
           icy: "#FDFEFF",
           cream: "#FDFDF6",
-          dark: "#090B26",
+          dark: "#0b0f19",
         },
       },
       container: {
