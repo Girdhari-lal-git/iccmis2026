@@ -126,45 +126,128 @@ interface Speaker {
   image: string;
 }
 
-const designationPool = [
-  "Distinguished Professor of Applied Mathematics",
-  "Professor of Computational Mathematics",
-  "Director, Intelligent Systems Research Center",
-  "Principal Scientist, AI & Optimization",
-  "Senior Research Fellow",
-];
-
-const institutionPool = [
-  "Indian Institute of Technology (IIT)",
-  "Renowned Technical University",
-  "National Institute of Technology (NIT)",
-  "Global Institute of Computational Sciences",
-  "State Research Laboratory",
-];
-
-const countryPool = [
-  "INDIA",
-  "USA",
-  "GERMANY",
-  "UK",
-  "JAPAN",
-  "CANADA",
-  "SINGAPORE",
-  "AUSTRALIA"
-];
-
-// Generate 15 placeholder speakers
-const speakers: Speaker[] = Array.from({ length: 15 }, (_, i) => {
-  const index = i + 1;
-  return {
-    id: `speaker-${index}`,
-    name: `Keynote Speaker ${index}`,
-    designation: designationPool[i % designationPool.length],
-    institution: institutionPool[i % institutionPool.length],
-    country: countryPool[i % countryPool.length],
+const speakers: Speaker[] = [
+  {
+    id: "speaker-1",
+    name: "Prof. Keynote Speaker–1",
+    designation: "Professor, Department of Computational Mathematics",
+    institution: "Global University",
+    country: "USA",
     image: defaultPhoto,
-  };
-});
+  },
+  {
+    id: "speaker-2",
+    name: "Prof. Keynote Speaker–2",
+    designation: "Professor, School of Artificial Intelligence",
+    institution: "International Research University",
+    country: "United Kingdom",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-3",
+    name: "Prof. Keynote Speaker–3",
+    designation: "Director, Center for Intelligent Systems",
+    institution: "European Institute of Technology",
+    country: "Germany",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-4",
+    name: "Prof. Keynote Speaker–4",
+    designation: "Professor, Department of Applied Mathematics and Computing",
+    institution: "National University",
+    country: "Australia",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-5",
+    name: "Prof. Keynote Speaker–5",
+    designation: "Professor, School of Data Science and Analytics",
+    institution: "Global Technology University",
+    country: "Singapore",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-6",
+    name: "Prof. Keynote Speaker–6",
+    designation: "Director, Advanced Computational Research Centre",
+    institution: "International Science University",
+    country: "Japan",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-7",
+    name: "Prof. Keynote Speaker–7",
+    designation: "Professor, Department of Mathematics",
+    institution: "Premier Institute of Technology",
+    country: "India",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-8",
+    name: "Prof. Keynote Speaker–8",
+    designation: "Professor, Department of Computer Science and Engineering",
+    institution: "Leading Research Institute",
+    country: "India",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-9",
+    name: "Prof. Keynote Speaker–9",
+    designation: "Professor, School of Artificial Intelligence and Machine Learning",
+    institution: "National Institute of Excellence",
+    country: "India",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-10",
+    name: "Prof. Keynote Speaker–10",
+    designation: "Professor, Department of Scientific Computing",
+    institution: "Institute of Advanced Studies",
+    country: "India",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-11",
+    name: "Prof. Keynote Speaker–11",
+    designation: "Professor, Department of Optimization and Operations Research",
+    institution: "International University",
+    country: "Canada",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-12",
+    name: "Prof. Keynote Speaker–12",
+    designation: "Professor, Department of Computational Intelligence",
+    institution: "European Research University",
+    country: "France",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-13",
+    name: "Prof. Keynote Speaker–13",
+    designation: "Professor, School of Data Analytics and Intelligent Systems",
+    institution: "International Technology University",
+    country: "Netherlands",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-14",
+    name: "Prof. Keynote Speaker–14",
+    designation: "Professor, Department of Applied Mathematics",
+    institution: "Global Science Institute",
+    country: "Italy",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-15",
+    name: "Prof. Keynote Speaker–15",
+    designation: "Director, Centre for Artificial Intelligence and Computational Sciences",
+    institution: "International Research Academy",
+    country: "South Korea",
+    image: defaultPhoto,
+  },
+];
 
 const SpeakersSection = () => {
   const itemVariants = {
