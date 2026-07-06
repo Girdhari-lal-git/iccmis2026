@@ -88,11 +88,11 @@ export const Hero = () => {
 
       {/* ── BENTO GRID CONTAINER OVERLAY ── */}
       <div className="relative z-10 w-full max-w-6xl px-4 sm:px-6 md:px-8 flex flex-col items-center">
-        <div className="w-full grid grid-cols-12 gap-[1px] bg-brand-neon/20 border border-brand-neon/20 rounded-3xl overflow-hidden backdrop-blur-md shadow-2xl">
-          
+        <div className="w-full grid grid-cols-12 gap-[1px] bg-brand-light/15 border border-brand-light/25 rounded-3xl overflow-hidden backdrop-blur-sm shadow-2xl">
+
           {/* Left Block (Text Content, CTAs) */}
           <motion.div
-            className="col-span-12 lg:col-span-8 p-6 sm:p-10 md:p-12 flex flex-col justify-center bg-brand-dark/40"
+            className="col-span-12 lg:col-span-8 p-6 sm:p-10 md:p-12 flex flex-col justify-center bg-brand-dark/30"
             initial="hidden"
             animate="visible"
             variants={{
@@ -187,7 +187,7 @@ export const Hero = () => {
           </motion.div>
 
           {/* Right Block (Location / Venue glassmorphic card) */}
-          <div className="col-span-12 lg:col-span-4 p-6 sm:p-10 md:p-12 flex flex-col justify-between bg-brand-dark/25">
+          <div className="col-span-12 lg:col-span-4 p-6 sm:p-10 md:p-12 flex flex-col justify-between bg-brand-dark/15">
             <div>
               <span className="text-[10px] font-bold text-[#DDF344] uppercase tracking-[0.2em] block mb-2">Venue & Mode</span>
               <h3 className="text-xl font-bold text-white mb-4">Poornima Institute of Engineering & Technology</h3>
@@ -195,7 +195,7 @@ export const Hero = () => {
                 ISI-2, RIICO Institutional Area, Sitapura, Jaipur, Rajasthan, India.
               </p>
             </div>
-            
+
             <div className="pt-4 border-t border-white/10">
               <span className="text-[10px] text-white/40 uppercase tracking-widest block mb-2">Conference Mode</span>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs text-white/80">
@@ -209,7 +209,7 @@ export const Hero = () => {
           {stats.map((s) => (
             <div
               key={s.label}
-              className="col-span-6 lg:col-span-3 flex flex-col items-center justify-center p-6 bg-brand-dark/50 group transition-all duration-300 hover:bg-white/5"
+              className="col-span-6 lg:col-span-3 flex flex-col items-center justify-center p-6 bg-brand-dark/35 group transition-all duration-300 hover:bg-white/5"
             >
               <span className="font-extrabold text-2xl tracking-tight transition-transform duration-300 group-hover:scale-105" style={{ color: "#ABC4FF" }}>
                 {s.value}
@@ -219,7 +219,7 @@ export const Hero = () => {
               </span>
             </div>
           ))}
-          
+
         </div>
       </div>
 
