@@ -4,14 +4,14 @@ import { motion } from "framer-motion";
 export const MapSection = () => (
   <section
     className="py-16 md:py-24 relative overflow-hidden"
-    style={{ background: "linear-gradient(180deg, #eaefff 0%, #f4f7ff 50%, #ffffff 100%)" }}
+    style={{ background: "linear-gradient(180deg, #FDFDF6 0%, #FDFDF6 50%, #ffffff 100%)" }}
   >
     {/* Grid texture */}
     <div
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
       style={{
-        backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+        backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
         backgroundSize: "32px 32px"
       }}
     />
@@ -19,17 +19,17 @@ export const MapSection = () => (
     <div className="container px-4 relative z-10">
       <div className="max-w-4xl mx-auto text-center mb-16 px-4">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001E80] to-[#001045]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
             Find Us
           </span>
         </h2>
-        <p className="text-lg text-[#010D3E]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+        <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
           PIET is conveniently located in the RIICO Institutional Area, Sitapura, making it easily accessible from all parts of Jaipur.
         </p>
       </div>
 
       <motion.div
-        className="mt-8 rounded-3xl overflow-hidden shadow-[0_20px_40px_-10px_rgba(0,30,128,0.08)] border-4 border-[#001E80]/5 max-w-6xl mx-auto"
+        className="mt-8 rounded-3xl overflow-hidden shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] border-4 border-[#4849F8]/5 max-w-6xl mx-auto"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}

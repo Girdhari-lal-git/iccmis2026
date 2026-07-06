@@ -30,7 +30,7 @@ export function DeveloperAttribution({ className = '', variant = 'footer' }: Dev
           href="https://github.com/relaxkartikey"
           target="_blank"
           rel="noopener noreferrer"
-          className="font-semibold text-[#001E80] hover:text-blue-700 transition-colors duration-200"
+          className="font-semibold text-[#4849F8] hover:text-blue-700 transition-colors duration-200"
           title="Visit RelaxKartikey's GitHub Profile"
         >
           RelaxKartikey (Kartikey Sharma)
@@ -42,7 +42,7 @@ export function DeveloperAttribution({ className = '', variant = 'footer' }: Dev
               href="https://github.com/relaxkartikey"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-600 hover:text-[#001E80] transition-colors duration-200"
+              className="text-gray-600 hover:text-[#4849F8] transition-colors duration-200"
               title="GitHub"
               aria-label="Visit RelaxKartikey's GitHub Profile"
             >
@@ -52,7 +52,7 @@ export function DeveloperAttribution({ className = '', variant = 'footer' }: Dev
               href="https://linkedin.com/in/relaxkartikey"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-600 hover:text-[#001E80] transition-colors duration-200"
+              className="text-gray-600 hover:text-[#4849F8] transition-colors duration-200"
               title="LinkedIn"
               aria-label="Visit RelaxKartikey's LinkedIn Profile"
             >
@@ -62,7 +62,7 @@ export function DeveloperAttribution({ className = '', variant = 'footer' }: Dev
               href="https://twitter.com/relaxkartikey"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-600 hover:text-[#001E80] transition-colors duration-200"
+              className="text-gray-600 hover:text-[#4849F8] transition-colors duration-200"
               title="Twitter"
               aria-label="Follow RelaxKartikey on Twitter"
             >

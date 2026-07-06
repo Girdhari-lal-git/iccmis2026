@@ -26,7 +26,7 @@ const PartnersHero = () => {
       className="relative w-full flex flex-col items-center justify-center overflow-hidden"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #000b2e 0%, #001045 55%, #001a70 100%)",
+        background: "linear-gradient(135deg, #070924 0%, #0A0D3A 55%, #001a70 100%)",
       }}
     >
       {/* Grid texture */}
@@ -35,7 +35,7 @@ const PartnersHero = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(79,195,247,1) 1px, transparent 1px), linear-gradient(90deg, rgba(79,195,247,1) 1px, transparent 1px)",
+            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -44,18 +44,18 @@ const PartnersHero = () => {
       <div
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.12]"
-        style={{ background: "radial-gradient(circle, #4fc3f7, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }}
       />
       <div
         aria-hidden
         className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.10]"
-        style={{ background: "radial-gradient(circle, #a78bfa, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }}
       />
 
       {/* Top accent line */}
       <div
         className="absolute top-0 left-0 right-0 h-[2px]"
-        style={{ background: "linear-gradient(90deg, transparent, rgba(79,195,247,0.6), rgba(167,139,250,0.5), transparent)" }}
+        style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.5), transparent)" }}
       />
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 py-20 sm:py-28">
@@ -70,12 +70,12 @@ const PartnersHero = () => {
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(79,195,247,0.18), rgba(167,139,250,0.18))",
-              border: "1px solid rgba(79,195,247,0.4)",
-              color: "#7ed6f7",
+              background: "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))",
+              border: "1px solid rgba(171,196,255,0.4)",
+              color: "#ABC4FF",
             }}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#4fc3f7]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
             ICCMIS-2026 · 30–31 October 2026, Jaipur
           </motion.div>
 
@@ -85,7 +85,7 @@ const PartnersHero = () => {
             className="font-bold leading-tight mb-5"
             style={{
               fontSize: "clamp(2.2rem, 6vw, 4.5rem)",
-              background: "linear-gradient(135deg, #ffffff 35%, #7ed6f7 65%, #c4b5fd 100%)",
+              background: "linear-gradient(135deg, #ffffff 35%, #ABC4FF 65%, #DDF344 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -169,7 +169,7 @@ const TechnicalPartnersSection = () => {
     <section 
       className="py-16 md:py-24 relative overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)",
+        background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)",
       }}
     >
       {/* Grid texture */}
@@ -177,7 +177,7 @@ const TechnicalPartnersSection = () => {
         aria-hidden="true" 
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
@@ -185,11 +185,11 @@ const TechnicalPartnersSection = () => {
       <div className="container relative z-10 mx-auto max-w-7xl">
         <div className="max-w-4xl mx-auto text-center mb-16 px-4">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001E80] to-[#001045]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
               Technical Partners
             </span>
           </h2>
-          <p className="text-lg text-[#010D3E]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+          <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
             Leading professional organizations that provide technical expertise and support for advancing research standards in our field.
           </p>
         </div>
@@ -198,7 +198,7 @@ const TechnicalPartnersSection = () => {
           {technicalPartners.map((partner, index) => (
             <motion.div
               key={partner.id}
-              className="group bg-white rounded-3xl border border-[#001E80]/5 overflow-hidden transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(0,30,128,0.08)] hover:-translate-y-2 hover:border-[#001E80]/15"
+              className="group bg-white rounded-3xl border border-[#4849F8]/5 overflow-hidden transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] hover:-translate-y-2 hover:border-[#4849F8]/15"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -209,7 +209,7 @@ const TechnicalPartnersSection = () => {
                 <div className="md:w-80 flex-shrink-0 p-8 flex items-center justify-center bg-gradient-to-br from-[#F8FAFF] to-[#E6ECFF]">
                   <div className="relative">
                     <div className={twMerge(
-                      "rounded-2xl overflow-hidden border-4 border-[#001E80]/5 shadow-md bg-white p-2 flex items-center justify-center transition-colors duration-300 group-hover:border-[#001E80]/20",
+                      "rounded-2xl overflow-hidden border-4 border-[#4849F8]/5 shadow-md bg-white p-2 flex items-center justify-center transition-colors duration-300 group-hover:border-[#4849F8]/20",
                       index === 1 ? "w-72 h-40" : "w-32 h-32"
                     )}>
                       <Image
@@ -220,7 +220,7 @@ const TechnicalPartnersSection = () => {
                         className="w-full h-full object-contain"
                       />
                     </div>
-                    <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#001E80] rounded-full flex items-center justify-center z-10">
+                    <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#4849F8] rounded-full flex items-center justify-center z-10">
                       <FaUniversity className="w-4 h-4 text-white" />
                     </div>
                   </div>
@@ -230,11 +230,11 @@ const TechnicalPartnersSection = () => {
                 <div className="flex-1 p-8">
                   <div className="flex items-start justify-between mb-4">
                     <div>
-                      <h3 className="text-2xl font-bold text-[#010D3E] mb-2">{partner.name}</h3>
-                      <p className="text-base text-[#001E80] font-medium">{partner.bio}</p>
+                      <h3 className="text-2xl font-bold text-[#090B26] mb-2">{partner.name}</h3>
+                      <p className="text-base text-[#4849F8] font-medium">{partner.bio}</p>
                     </div>
                   </div>
-                  <p className="text-base text-[#010D3E]/80 leading-relaxed mb-6">
+                  <p className="text-base text-[#090B26]/80 leading-relaxed mb-6">
                     {partner.description}
                   </p>
                   {partner.website && partner.website !== "#" && (
@@ -242,7 +242,7 @@ const TechnicalPartnersSection = () => {
                       href={partner.website}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center text-[#001E80] hover:text-[#010D3E] font-medium transition-colors group"
+                      className="inline-flex items-center text-[#4849F8] hover:text-[#090B26] font-medium transition-colors group"
                       whileHover={{ x: 5 }}
                     >
                       Visit Website
@@ -301,7 +301,7 @@ const PublicationPartnersSection = () => {
     <section 
       className="py-16 md:py-24 relative overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #eaefff 0%, #f4f7ff 50%, #ffffff 100%)",
+        background: "linear-gradient(180deg, #FDFDF6 0%, #FDFDF6 50%, #ffffff 100%)",
       }}
     >
       {/* Grid texture */}
@@ -309,7 +309,7 @@ const PublicationPartnersSection = () => {
         aria-hidden="true" 
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
@@ -317,11 +317,11 @@ const PublicationPartnersSection = () => {
       <div className="container relative z-10 mx-auto max-w-7xl">
         <div className="max-w-4xl mx-auto text-center mb-16 px-4">          
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001E80] to-[#001045]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
               Publication Partners
             </span>
           </h2>
-          <p className="text-lg text-[#010D3E]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+          <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
             Renowned publishers committed to disseminating high-quality research and ensuring wide accessibility of scholarly work.
           </p>
         </div>
@@ -330,7 +330,7 @@ const PublicationPartnersSection = () => {
           {publicationPartners.map((partner, index) => (
             <motion.div
               key={partner.id}
-              className="group bg-white rounded-3xl border border-[#001E80]/5 overflow-hidden transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(0,30,128,0.08)] hover:-translate-y-2 hover:border-[#001E80]/15"
+              className="group bg-white rounded-3xl border border-[#4849F8]/5 overflow-hidden transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] hover:-translate-y-2 hover:border-[#4849F8]/15"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -340,7 +340,7 @@ const PublicationPartnersSection = () => {
                 {/* Left: Image */}
                 <div className="md:w-64 flex-shrink-0 p-8 flex items-center justify-center bg-gradient-to-br from-[#F8FAFF] to-[#E6ECFF]">
                   <div className="relative">
-                    <div className="w-32 h-32 rounded-2xl overflow-hidden border-4 border-[#001E80]/5 shadow-md bg-white p-4 transition-colors duration-300 group-hover:border-[#001E80]/20">
+                    <div className="w-32 h-32 rounded-2xl overflow-hidden border-4 border-[#4849F8]/5 shadow-md bg-white p-4 transition-colors duration-300 group-hover:border-[#4849F8]/20">
                       <Image
                         src={partner.logo}
                         alt={`${partner.name} logo`}
@@ -349,7 +349,7 @@ const PublicationPartnersSection = () => {
                         className="w-full h-full object-contain"
                       />
                     </div>
-                    <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#001E80] rounded-full flex items-center justify-center">
+                    <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#4849F8] rounded-full flex items-center justify-center">
                       <FaBook className="w-4 h-4 text-white" />
                     </div>
                   </div>
@@ -359,11 +359,11 @@ const PublicationPartnersSection = () => {
                 <div className="flex-1 p-8">
                   <div className="flex items-start justify-between mb-4">
                     <div>
-                      <h3 className="text-2xl font-bold text-[#010D3E] mb-2">{partner.name}</h3>
-                      <p className="text-base text-[#001E80] font-medium">{partner.bio}</p>
+                      <h3 className="text-2xl font-bold text-[#090B26] mb-2">{partner.name}</h3>
+                      <p className="text-base text-[#4849F8] font-medium">{partner.bio}</p>
                     </div>
                   </div>
-                  <p className="text-base text-[#010D3E]/80 leading-relaxed">
+                  <p className="text-base text-[#090B26]/80 leading-relaxed">
                     {partner.description}
                   </p>
                 </div>

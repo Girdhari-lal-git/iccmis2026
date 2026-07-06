@@ -47,8 +47,8 @@ export const GuidelinesSection = () => (
             <div className="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6" style={{ backgroundColor: `${guideline.color}15` }}>
               <guideline.icon className="w-8 h-8" style={{ color: guideline.color }} />
             </div>
-            <h3 className="text-xl font-bold text-[#010D3E] mb-4">{guideline.title}</h3>
-            <p className="text-base text-[#010D3E]/80 leading-relaxed">{guideline.description}</p>
+            <h3 className="text-xl font-bold text-[#090B26] mb-4">{guideline.title}</h3>
+            <p className="text-base text-[#090B26]/80 leading-relaxed">{guideline.description}</p>
           </motion.div>
         ))}
       </div>

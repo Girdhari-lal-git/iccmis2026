@@ -49,7 +49,7 @@ export const RegistrationFees = () => {
   ];
 
   return (
-    <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-gradient-to-b from-white to-[#EAEDF2]">
+    <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-gradient-to-b from-white to-[#FDFDF6]">
       <div className="container px-4 max-w-6xl mx-auto">
         <motion.div
           className="max-w-6xl mx-auto"
@@ -63,10 +63,10 @@ export const RegistrationFees = () => {
             className="text-center mb-12"
             variants={itemVariants}
           >
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#010D3E] mb-4">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#090B26] mb-4">
               Registration Fees
             </h2>
-            <p className="text-[#010D3E]/80 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
+            <p className="text-[#090B26]/80 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
               Below are the registration fees details for ICCMIS-2026. Authors can pay the corresponding fees in the official bank account listed in the next section.
             </p>
           </motion.div>
@@ -77,7 +77,7 @@ export const RegistrationFees = () => {
             variants={itemVariants}
           >
             {/* Table Header */}
-            <div className="bg-gradient-to-r from-[#001E80] to-[#183EC2] text-white p-4 sm:p-6">
+            <div className="bg-gradient-to-r from-[#4849F8] to-[#183EC2] text-white p-4 sm:p-6">
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
                 <div className="font-semibold text-base sm:text-lg">CATEGORY</div>
                 <div className="font-semibold text-base sm:text-lg text-center md:text-left">Early Bird (Till 15 Sept 2026)</div>
@@ -92,13 +92,13 @@ export const RegistrationFees = () => {
                   key={index}
                   className="grid grid-cols-1 md:grid-cols-3 gap-4 p-4 sm:p-6 hover:bg-[#F8FAFF] transition-colors"
                 >
-                  <div className="font-semibold text-[#010D3E]">
+                  <div className="font-semibold text-[#090B26]">
                     {row.category}
                   </div>
-                  <div className="text-[#001E80] font-semibold text-center md:text-left">
+                  <div className="text-[#4849F8] font-semibold text-center md:text-left">
                     {row.earlyBird}
                   </div>
-                  <div className="text-[#001E80] font-semibold text-center md:text-left">
+                  <div className="text-[#4849F8] font-semibold text-center md:text-left">
                     {row.regular}
                   </div>
                 </div>

@@ -121,14 +121,14 @@ export const metadata: Metadata = {
     },
   },
   other: {
-    'theme-color': '#001E80',
+    'theme-color': '#4849F8',
     'color-scheme': 'light',
     'mobile-web-app-capable': 'yes',
     'apple-mobile-web-app-capable': 'yes',
     'apple-mobile-web-app-status-bar-style': 'default',
     'apple-mobile-web-app-title': 'ICCMIS-2026',
     'application-name': 'ICCMIS-2026',
-    'msapplication-TileColor': '#001E80',
+    'msapplication-TileColor': '#4849F8',
     'msapplication-config': '/favicon/browserconfig.xml',
     'geo.region': 'IN-RJ',
     'geo.placename': 'Jaipur',
@@ -242,7 +242,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={twMerge(dmSans.className, "antialiased bg-[#EAEEFE]")}>
+      <body className={twMerge(dmSans.className, "antialiased bg-brand-cream")}>
         <Header />
         {children}
         <Footer />

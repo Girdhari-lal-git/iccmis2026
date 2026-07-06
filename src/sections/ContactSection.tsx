@@ -14,7 +14,7 @@ const contactItems = [
     ),
     label: "Email",
     lines: ["iccmis2026@poornima.org"],
-    accent: "#4fc3f7",
+    accent: "#ABC4FF",
   },
   {
     icon: (
@@ -24,7 +24,7 @@ const contactItems = [
     ),
     label: "Phone",
     lines: ["+91-9785487195", "+91-7908498707", "+91-9887838292"],
-    accent: "#a78bfa",
+    accent: "#DDF344",
   },
   {
     icon: (
@@ -39,7 +39,7 @@ const contactItems = [
       "ISI-2, RIICO Institutional Area, Sitapura,",
       "Jaipur-302022, Rajasthan, INDIA",
     ],
-    accent: "#4fc3f7",
+    accent: "#ABC4FF",
   },
 ];
 
@@ -56,14 +56,14 @@ export const ContactSection = () => {
   return (
     <section
       className="relative w-full overflow-hidden py-8 md:py-10"
-      style={{ background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)" }}
     >
       {/* ── Grid background ── */}
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
@@ -94,23 +94,23 @@ export const ContactSection = () => {
           <span
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(0,30,128,0.06), rgba(79,195,247,0.08))",
-              border: "1px solid rgba(0,30,128,0.18)",
-              color: "#001E80",
+              background: "linear-gradient(135deg, rgba(72,73,248,0.06), rgba(171,196,255,0.08))",
+              border: "1px solid rgba(72,73,248,0.18)",
+              color: "#4849F8",
             }}
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-[#4fc3f7] animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#ABC4FF] animate-pulse" />
             Get In Touch
           </span>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001E80] to-[#001045]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
               Contact Us
             </span>
           </h2>
           <p
             className="mt-4 mx-auto text-base sm:text-lg leading-relaxed"
-            style={{ color: "#010D3E", opacity: 0.65, maxWidth: "36rem" }}
+            style={{ color: "#090B26", opacity: 0.65, maxWidth: "36rem" }}
           >
             Have questions or need more information? Reach out to our team directly.
           </p>
@@ -118,7 +118,7 @@ export const ContactSection = () => {
           {/* Gradient divider */}
           <div
             className="mx-auto mt-6 h-px w-24"
-            style={{ background: "linear-gradient(90deg, #4fc3f7, #a78bfa)" }}
+            style={{ background: "linear-gradient(90deg, #ABC4FF, #DDF344)" }}
           />
         </motion.div>
 
@@ -139,16 +139,16 @@ export const ContactSection = () => {
                 className="group flex items-start gap-4 p-5 rounded-2xl transition-all duration-200"
                 style={{
                   background: "#ffffff",
-                  border: "1px solid rgba(0,30,128,0.10)",
-                  boxShadow: "0 2px 16px rgba(0,30,128,0.07)",
+                  border: "1px solid rgba(72,73,248,0.10)",
+                  boxShadow: "0 2px 16px rgba(72,73,248,0.07)",
                 }}
                 onMouseEnter={(e) => {
                   (e.currentTarget as HTMLElement).style.border = `1px solid ${item.accent}50`;
                   (e.currentTarget as HTMLElement).style.boxShadow = `0 4px 20px ${item.accent}20`;
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(0,30,128,0.10)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(0,30,128,0.07)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.10)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(72,73,248,0.07)";
                 }}
               >
                 {/* Icon bubble */}
@@ -171,7 +171,7 @@ export const ContactSection = () => {
                     {item.label}
                   </h3>
                   {item.lines.map((line, j) => (
-                    <p key={j} className="text-sm leading-relaxed" style={{ color: "#010D3E", opacity: 0.65 }}>
+                    <p key={j} className="text-sm leading-relaxed" style={{ color: "#090B26", opacity: 0.65 }}>
                       {line}
                     </p>
                   ))}
@@ -191,9 +191,9 @@ export const ContactSection = () => {
                 href="/contact"
                 className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
                 style={{
-                  background: "#4fc3f7",
+                  background: "#ABC4FF",
                   color: "white",
-                  boxShadow: "0 4px 18px rgba(79,195,247,0.25)",
+                  boxShadow: "0 4px 18px rgba(171,196,255,0.25)",
                 }}
               >
                 Contact Page
@@ -207,17 +207,17 @@ export const ContactSection = () => {
                 className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
                 style={{
                   background: "#ffffff",
-                  border: "1px solid rgba(0,30,128,0.15)",
-                  color: "#001045",
-                  boxShadow: "0 2px 10px rgba(0,30,128,0.05)",
+                  border: "1px solid rgba(72,73,248,0.15)",
+                  color: "#0A0D3A",
+                  boxShadow: "0 2px 10px rgba(72,73,248,0.05)",
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.background = "#f8faff";
-                  e.currentTarget.style.borderColor = "rgba(79,195,247,0.3)";
+                  e.currentTarget.style.borderColor = "rgba(171,196,255,0.3)";
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.background = "#ffffff";
-                  e.currentTarget.style.borderColor = "rgba(0,30,128,0.15)";
+                  e.currentTarget.style.borderColor = "rgba(72,73,248,0.15)";
                 }}
               >
                 About Us
@@ -239,12 +239,12 @@ export const ContactSection = () => {
               className="flex items-center gap-2 mb-3 px-4 py-2 rounded-xl w-fit"
               style={{
                 background: "#ffffff",
-                border: "1px solid rgba(0,30,128,0.10)",
-                boxShadow: "0 2px 10px rgba(0,30,128,0.05)",
+                border: "1px solid rgba(72,73,248,0.10)",
+                boxShadow: "0 2px 10px rgba(72,73,248,0.05)",
               }}
             >
-              <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#4fc3f7" }} />
-              <span className="text-xs font-medium" style={{ color: "#001045", opacity: 0.8 }}>
+              <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#ABC4FF" }} />
+              <span className="text-xs font-medium" style={{ color: "#0A0D3A", opacity: 0.8 }}>
                 Poornima Institute · Jaipur, Rajasthan
               </span>
             </div> */}
@@ -253,14 +253,14 @@ export const ContactSection = () => {
             <div
               className="relative rounded-2xl overflow-hidden h-[420px] lg:h-full min-h-[380px]"
               style={{
-                border: "1px solid rgba(0,30,128,0.15)",
-                boxShadow: "0 10px 30px rgba(0,10,45,0.1)",
+                border: "1px solid rgba(72,73,248,0.15)",
+                boxShadow: "0 10px 30px rgba(7,9,36,0.1)",
               }}
             >
               {/* Gradient overlay top */}
               <div
                 className="absolute top-0 inset-x-0 h-4 pointer-events-none z-10"
-                style={{ background: "linear-gradient(to bottom, rgba(0,30,128,0.05), transparent)" }}
+                style={{ background: "linear-gradient(to bottom, rgba(72,73,248,0.05), transparent)" }}
               />
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3560.1234567890123!2d75.850381!3d26.767779!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db7b7b7b7b7b7%3A0x1234567890abcdef!2sPoornima%20Institute%20of%20Engineering%20and%20Technology!5e0!3m2!1sen!2sin!4v1634567890123!5m2!1sen!2sin"

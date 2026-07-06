@@ -53,7 +53,7 @@ const ReportHero = () => {
       ref={heroRef}
       className="min-h-[60vh] flex items-center overflow-x-clip relative animate-fade-in"
       style={{ 
-        background: "linear-gradient(180deg, white 0%, #F5F6F9 50%, #EAEDF2 100%)",
+        background: "linear-gradient(180deg, white 0%, #F5F6F9 50%, #FDFDF6 100%)",
       }}
     >
       {/* Floating decorative elements */}
@@ -93,7 +93,7 @@ const ReportHero = () => {
         >
           {/* Conference Tag */}
           <motion.div 
-            className="px-4 py-1.5 bg-[#001E80] text-white text-sm rounded-full mb-4 md:mb-6"
+            className="px-4 py-1.5 bg-[#4849F8] text-white text-sm rounded-full mb-4 md:mb-6"
             variants={itemVariants}
           >
             Help Us Improve
@@ -101,15 +101,15 @@ const ReportHero = () => {
           
           {/* Main Heading */}
           <motion.h1 
-            className="text-[#010D3E] text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight max-w-5xl leading-tight px-4"
+            className="text-[#090B26] text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight max-w-5xl leading-tight px-4"
             variants={itemVariants}
           >
-            Report an <span className="text-[#001E80]">Issue</span>
+            Report an <span className="text-[#4849F8]">Issue</span>
           </motion.h1>
           
           {/* Description */}
           <motion.div 
-            className="mt-4 md:mt-6 max-w-4xl text-[#010D3E]/80 text-lg sm:text-xl md:text-2xl font-medium px-4 text-center"
+            className="mt-4 md:mt-6 max-w-4xl text-[#090B26]/80 text-lg sm:text-xl md:text-2xl font-medium px-4 text-center"
             variants={itemVariants}
           >
             Help us make ICCMIS-2026 better by reporting issues, providing feedback, or suggesting improvements. 
@@ -129,8 +129,8 @@ const ReportCategoriesSection = () => (
         <div className="flex justify-center">
           <div className="tag">Issue Categories</div>
         </div>
-        <h2 className="section-title mt-5 text-3xl md:text-4xl font-bold text-[#010D3E] text-center">What would you like to report?</h2>
-        <p className="section-des mt-5 text-base text-[#010D3E]/70 max-w-2xl mx-auto text-center">
+        <h2 className="section-title mt-5 text-3xl md:text-4xl font-bold text-[#090B26] text-center">What would you like to report?</h2>
+        <p className="section-des mt-5 text-base text-[#090B26]/70 max-w-2xl mx-auto text-center">
           Choose the most appropriate category for your issue to help us process and address it efficiently.
         </p>
       </div>
@@ -177,13 +177,13 @@ const ReportCategoriesSection = () => (
             <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6" style={{ backgroundColor: `${category.color}15` }}>
               <category.icon className="w-8 h-8" style={{ color: category.color }} />
             </div>
-            <h3 className="text-xl font-bold text-[#010D3E] mb-4">{category.title}</h3>
-            <p className="text-base text-[#010D3E]/80 mb-6">{category.description}</p>
+            <h3 className="text-xl font-bold text-[#090B26] mb-4">{category.title}</h3>
+            <p className="text-base text-[#090B26]/80 mb-6">{category.description}</p>
             <div className="space-y-3">
-              <p className="text-sm font-medium text-[#001E80]">Examples:</p>
+              <p className="text-sm font-medium text-[#4849F8]">Examples:</p>
               <ul className="space-y-2">
                 {category.examples.map((example, exampleIndex) => (
-                  <li key={exampleIndex} className="flex items-center text-sm text-[#010D3E]/70">
+                  <li key={exampleIndex} className="flex items-center text-sm text-[#090B26]/70">
                     <div className="w-1.5 h-1.5 rounded-full mr-3 flex-shrink-0" style={{ backgroundColor: category.color }}></div>
                     {example}
                   </li>
@@ -199,7 +199,7 @@ const ReportCategoriesSection = () => (
 
 // ReportFormSection Component
 const ReportFormSection = () => (
-  <section className="py-24 bg-gradient-to-b from-white to-[#EAEDF2]">
+  <section className="py-24 bg-gradient-to-b from-white to-[#FDFDF6]">
     <div className="container mx-auto px-4">
       <motion.div
         className="mt-16 max-w-4xl mx-auto"
@@ -209,15 +209,15 @@ const ReportFormSection = () => (
         transition={{ duration: 0.6 }}
       >
         <div className="bg-white rounded-3xl border border-[#F1F1F1] shadow-[0_7px_14px_#EAEAEA] p-12 text-center">
-          <div className="w-20 h-20 bg-gradient-to-br from-[#001E80] to-[#183EC2] rounded-3xl flex items-center justify-center mx-auto mb-8">
+          <div className="w-20 h-20 bg-gradient-to-br from-[#4849F8] to-[#183EC2] rounded-3xl flex items-center justify-center mx-auto mb-8">
             <FaClipboardList className="w-10 h-10 text-white" />
           </div>
           <div className="border-t border-[#F1F1F1] pt-8">
-            <h4 className="text-lg font-semibold text-[#010D3E] mb-6">Need to Report Something Now?</h4>
+            <h4 className="text-lg font-semibold text-[#090B26] mb-6">Need to Report Something Now?</h4>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <motion.a
                 href="mailto:iccmis2026@poornima.org"
-                className="bg-gradient-to-r from-[#001E80] to-[#183EC2] text-white px-8 py-4 rounded-xl font-medium hover:shadow-lg transition-all duration-300 flex items-center justify-center"
+                className="bg-gradient-to-r from-[#4849F8] to-[#183EC2] text-white px-8 py-4 rounded-xl font-medium hover:shadow-lg transition-all duration-300 flex items-center justify-center"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -226,7 +226,7 @@ const ReportFormSection = () => (
               </motion.a>
               <motion.a
                 href="/contact"
-                className="bg-white text-[#001E80] border-2 border-[#001E80] px-8 py-4 rounded-xl font-medium hover:bg-[#F8FAFF] transition-all duration-300 flex items-center justify-center"
+                className="bg-white text-[#4849F8] border-2 border-[#4849F8] px-8 py-4 rounded-xl font-medium hover:bg-[#F8FAFF] transition-all duration-300 flex items-center justify-center"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -248,8 +248,8 @@ const GuidelinesSection = () => (
         <div className="flex justify-center">
           <div className="tag">Best Practices</div>
         </div>
-        <h2 className="section-title mt-5 text-3xl md:text-4xl font-bold text-[#010D3E] text-center">Reporting Guidelines</h2>
-        <p className="section-des mt-5 text-base text-[#010D3E]/70 max-w-2xl mx-auto text-center">
+        <h2 className="section-title mt-5 text-3xl md:text-4xl font-bold text-[#090B26] text-center">Reporting Guidelines</h2>
+        <p className="section-des mt-5 text-base text-[#090B26]/70 max-w-2xl mx-auto text-center">
           Follow these guidelines to help us understand and resolve your issue as quickly as possible.
         </p>
       </div>
@@ -286,8 +286,8 @@ const GuidelinesSection = () => (
             <div className="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6" style={{ backgroundColor: `${guideline.color}15` }}>
               <guideline.icon className="w-8 h-8" style={{ color: guideline.color }} />
             </div>
-            <h3 className="text-xl font-bold text-[#010D3E] mb-4">{guideline.title}</h3>
-            <p className="text-base text-[#010D3E]/80 leading-relaxed">{guideline.description}</p>
+            <h3 className="text-xl font-bold text-[#090B26] mb-4">{guideline.title}</h3>
+            <p className="text-base text-[#090B26]/80 leading-relaxed">{guideline.description}</p>
           </motion.div>
         ))}
       </div>

@@ -20,12 +20,12 @@ export default function ComingSoon() {
               ease: "linear"
             }}
           >
-            <FaReact className="w-24 h-24 text-[#001E80] mx-auto" />
+            <FaReact className="w-24 h-24 text-[#4849F8] mx-auto" />
           </motion.div>
 
           {/* Coming Soon Text */}
           <motion.h1 
-            className="text-4xl md:text-5xl font-bold text-[#010D3E] mb-4"
+            className="text-4xl md:text-5xl font-bold text-[#090B26] mb-4"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
@@ -34,7 +34,7 @@ export default function ComingSoon() {
           </motion.h1>
 
           <motion.p 
-            className="text-[#010D3E]/70 text-lg mb-8"
+            className="text-[#090B26]/70 text-lg mb-8"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5 }}
@@ -45,7 +45,7 @@ export default function ComingSoon() {
           {/* Back to Home Button */}
           <motion.a
             href="/"
-            className="bg-gradient-to-r from-[#001E80] to-[#183EC2] text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition-all inline-block"
+            className="bg-gradient-to-r from-[#4849F8] to-[#183EC2] text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition-all inline-block"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.7 }}

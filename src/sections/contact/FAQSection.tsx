@@ -28,14 +28,14 @@ const faqs = [
 export const FAQSection = () => (
   <section
     className="py-16 md:py-24 relative overflow-hidden"
-    style={{ background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)" }}
+    style={{ background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)" }}
   >
     {/* Grid texture */}
     <div
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
       style={{
-        backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+        backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
         backgroundSize: "32px 32px"
       }}
     />
@@ -43,11 +43,11 @@ export const FAQSection = () => (
     <div className="container px-4 relative z-10 max-w-6xl mx-auto">
       <div className="max-w-4xl mx-auto text-center mb-16 px-4">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001E80] to-[#001045]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
             Frequently Asked Questions
           </span>
         </h2>
-        <p className="text-base sm:text-lg text-[#010D3E]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+        <p className="text-base sm:text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
           Find quick answers to common questions about ICCMIS-2026. Can&apos;t find what you&apos;re looking for? Contact us directly.
         </p>
       </div>
@@ -56,19 +56,19 @@ export const FAQSection = () => (
         {faqs.map((faq, index) => (
           <motion.div
             key={index}
-            className="group bg-white rounded-3xl border border-[#001E80]/5 p-8 transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(0,30,128,0.08)] hover:-translate-y-2 hover:border-[#001E80]/15"
+            className="group bg-white rounded-3xl border border-[#4849F8]/5 p-8 transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] hover:-translate-y-2 hover:border-[#4849F8]/15"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.1 }}
             transition={{ delay: (index % 3) * 0.1, duration: 0.6 }}
           >
             <div className="flex items-start mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-[#001E80] to-[#183EC2] rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+              <div className="w-10 h-10 bg-gradient-to-br from-[#4849F8] to-[#183EC2] rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
                 <FaQuestionCircle className="w-5 h-5 text-white" />
               </div>
-              <h3 className="text-lg font-bold text-[#010D3E]">{faq.question}</h3>
+              <h3 className="text-lg font-bold text-[#090B26]">{faq.question}</h3>
             </div>
-            <p className="text-sm sm:text-base text-[#010D3E]/80 leading-relaxed ml-14">{faq.answer}</p>
+            <p className="text-sm sm:text-base text-[#090B26]/80 leading-relaxed ml-14">{faq.answer}</p>
           </motion.div>
         ))}
       </div>

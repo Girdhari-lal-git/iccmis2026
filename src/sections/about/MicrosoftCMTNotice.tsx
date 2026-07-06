@@ -9,7 +9,7 @@
 
 // export const MicrosoftCMTNotice = () => {
 //   return (
-//     <section className="py-16 bg-gradient-to-b from-[#EAEDF2] to-white">
+//     <section className="py-16 bg-gradient-to-b from-[#FDFDF6] to-white">
 //       <div className="container">
 //         <motion.div
 //           className="max-w-5xl mx-auto px-4"
@@ -22,7 +22,7 @@
 //             <div className="flex items-start gap-4">
 //               <div className="flex-shrink-0 mt-1">
 //                 <svg 
-//                   className="w-6 h-6 text-[#001E80]" 
+//                   className="w-6 h-6 text-[#4849F8]" 
 //                   fill="currentColor" 
 //                   viewBox="0 0 24 24"
 //                 >
@@ -30,10 +30,10 @@
 //                 </svg>
 //               </div>
 //               <div className="flex-1">
-//                 <h3 className="font-bold text-xl text-[#010D3E] mb-3">
+//                 <h3 className="font-bold text-xl text-[#090B26] mb-3">
 //                   Acknowledgment
 //                 </h3>
-//                 <p className="text-[#010D3E]/80 leading-relaxed text-base">
+//                 <p className="text-[#090B26]/80 leading-relaxed text-base">
 //                   The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
 //                 </p>
 //               </div>

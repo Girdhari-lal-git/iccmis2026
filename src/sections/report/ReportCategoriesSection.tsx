@@ -57,13 +57,13 @@ export const ReportCategoriesSection = () => (
             <div className="w-16 h-16 rounded-2xl flex items-center justify-center mb-6" style={{ backgroundColor: `${category.color}15` }}>
               <category.icon className="w-8 h-8" style={{ color: category.color }} />
             </div>
-            <h3 className="text-xl font-bold text-[#010D3E] mb-4">{category.title}</h3>
-            <p className="text-base text-[#010D3E]/80 mb-6">{category.description}</p>
+            <h3 className="text-xl font-bold text-[#090B26] mb-4">{category.title}</h3>
+            <p className="text-base text-[#090B26]/80 mb-6">{category.description}</p>
             <div className="space-y-3">
-              <p className="text-sm font-medium text-[#001E80]">Examples:</p>
+              <p className="text-sm font-medium text-[#4849F8]">Examples:</p>
               <ul className="space-y-2">
                 {category.examples.map((example, exampleIndex) => (
-                  <li key={exampleIndex} className="flex items-center text-sm text-[#010D3E]/70">
+                  <li key={exampleIndex} className="flex items-center text-sm text-[#090B26]/70">
                     <div className="w-1.5 h-1.5 rounded-full mr-3 flex-shrink-0" style={{ backgroundColor: category.color }}></div>
                     {example}
                   </li>

@@ -394,8 +394,8 @@ export const CommitteesSection = () => {
     }),
     hover: {
       y: -5,
-      boxShadow: "0 20px 40px -10px rgba(0, 30, 128, 0.08)",
-      borderColor: "rgba(0, 30, 128, 0.1)",
+      boxShadow: "0 20px 40px -10px rgba(72,73,248, 0.08)",
+      borderColor: "rgba(72,73,248, 0.1)",
       transition: {
         type: "spring",
         stiffness: 300,
@@ -418,9 +418,9 @@ export const CommitteesSection = () => {
             />
           </div>
         )}
-        <h3 className="font-bold text-lg md:text-xl tracking-tight text-[#010D3E] leading-tight text-center">{member.name}</h3>
-        <p className="text-sm md:text-base text-[#001E80] font-semibold text-center">{member.role}</p>
-        <p className="text-sm md:text-base text-[#010D3E]/80 leading-relaxed font-medium text-center">{member.organization}</p>
+        <h3 className="font-bold text-lg md:text-xl tracking-tight text-[#090B26] leading-tight text-center">{member.name}</h3>
+        <p className="text-sm md:text-base text-[#4849F8] font-semibold text-center">{member.role}</p>
+        <p className="text-sm md:text-base text-[#090B26]/80 leading-relaxed font-medium text-center">{member.organization}</p>
       </div>
     );
 
@@ -428,8 +428,8 @@ export const CommitteesSection = () => {
       <motion.div
         key={member.id}
         className={twMerge(
-          "rounded-2xl border border-[#001E80]/5 shadow-sm bg-white overflow-hidden p-6 h-full min-h-[200px] flex flex-col justify-center transition-all duration-300 relative group",
-          member.website ? "cursor-pointer hover:border-[#001E80]/30" : ""
+          "rounded-2xl border border-[#4849F8]/5 shadow-sm bg-white overflow-hidden p-6 h-full min-h-[200px] flex flex-col justify-center transition-all duration-300 relative group",
+          member.website ? "cursor-pointer hover:border-[#4849F8]/30" : ""
         )}
         variants={cardVariants}
         initial="hidden"
@@ -446,8 +446,8 @@ export const CommitteesSection = () => {
 
   const CommitteeSection = ({ title, members, startIndex }: { title: string, members: any[], startIndex: number }) => (
     <div className="mb-20 relative z-10 w-full">
-      <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#001E80]/10 w-full px-4">
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001045] to-[#001E80]">
+      <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#4849F8]/10 w-full px-4">
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0A0D3A] to-[#4849F8]">
           {title}
         </span>
       </h3>
@@ -465,7 +465,7 @@ export const CommitteesSection = () => {
     <section
       className="py-12 sm:py-16 md:py-24 relative overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)",
+        background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)",
       }}
     >
       {/* Grid texture */}
@@ -473,7 +473,7 @@ export const CommitteesSection = () => {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
@@ -481,11 +481,11 @@ export const CommitteesSection = () => {
       <div className="container px-4 relative z-10">
         {/* <div className="max-w-4xl mx-auto text-center mb-16 px-4">
           <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001E80] to-[#001045]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
               Members of Conference
             </span>
           </h2>
-          <p className="text-lg text-[#010D3E]/70 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto">
             Meet the distinguished experts and organizers who are making ICCMIS 2026 possible.
           </p>
         </div> */}

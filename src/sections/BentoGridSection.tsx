@@ -6,8 +6,8 @@ import { GiArtificialIntelligence } from "react-icons/gi";
 import { FaRobot, FaCalculator, FaNetworkWired } from "react-icons/fa";
 
 // Alternate teal / purple accent per card
-const TEAL = "#4fc3f7";
-const PURPLE = "#a78bfa";
+const TEAL = "#ABC4FF";
+const PURPLE = "#DDF344";
 
 const features = [
   {
@@ -53,7 +53,7 @@ export function BentoGridSection() {
   return (
     <section
       className="relative w-full py-10 overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #eaefff 0%, #f4f7ff 40%, #ffffff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #FDFDF6 0%, #FDFDF6 40%, #ffffff 100%)" }}
     >
       {/* Faint navy grid */}
       <div
@@ -61,7 +61,7 @@ export function BentoGridSection() {
         className="pointer-events-none absolute inset-0 opacity-[0.05]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(0,30,128,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(0,30,128,0.5) 1px, transparent 1px)",
+            "linear-gradient(rgba(72,73,248,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.5) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -90,9 +90,9 @@ export function BentoGridSection() {
           <span
             className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-4"
             style={{
-              background: "linear-gradient(135deg, rgba(0,30,128,0.07), rgba(79,195,247,0.1))",
-              border: "1px solid rgba(0,30,128,0.18)",
-              color: "#001E80",
+              background: "linear-gradient(135deg, rgba(72,73,248,0.07), rgba(171,196,255,0.1))",
+              border: "1px solid rgba(72,73,248,0.18)",
+              color: "#4849F8",
             }}
           >
             Conference Tracks
@@ -102,7 +102,7 @@ export function BentoGridSection() {
             className="font-bold leading-tight mt-3"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
-              background: "linear-gradient(135deg, #001045 30%, #0038c8 70%, #4fc3f7 100%)",
+              background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -114,14 +114,14 @@ export function BentoGridSection() {
 
           <p
             className="mt-4 mx-auto text-base sm:text-lg"
-            style={{ color: "#010D3E", opacity: 0.6, maxWidth: "38rem", lineHeight: 1.75 }}
+            style={{ color: "#090B26", opacity: 0.6, maxWidth: "38rem", lineHeight: 1.75 }}
           >
             Explore the key research areas and tracks covered at the 1st International Conference on Computational Mathematics and Intelligent Systems.
           </p>
 
           <div
             className="mx-auto mt-5 h-px w-20"
-            style={{ background: "linear-gradient(90deg, #4fc3f7, #a78bfa)" }}
+            style={{ background: "linear-gradient(90deg, #ABC4FF, #DDF344)" }}
           />
         </motion.div>
 
@@ -138,16 +138,16 @@ export function BentoGridSection() {
               whileHover={{ y: -5, transition: { type: "spring", stiffness: 300, damping: 22 } }}
               className="group relative flex flex-col gap-4 p-6 rounded-2xl bg-white transition-all duration-200"
               style={{
-                border: "1px solid rgba(0,30,128,0.09)",
-                boxShadow: "0 2px 18px rgba(0,30,128,0.07)",
+                border: "1px solid rgba(72,73,248,0.09)",
+                boxShadow: "0 2px 18px rgba(72,73,248,0.07)",
               }}
               onMouseEnter={(e) => {
                 (e.currentTarget as HTMLElement).style.border = `1px solid ${f.accent}55`;
                 (e.currentTarget as HTMLElement).style.boxShadow = `0 6px 28px ${f.accent}22`;
               }}
               onMouseLeave={(e) => {
-                (e.currentTarget as HTMLElement).style.border = "1px solid rgba(0,30,128,0.09)";
-                (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 18px rgba(0,30,128,0.07)";
+                (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.09)";
+                (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 18px rgba(72,73,248,0.07)";
               }}
             >
               {/* Subtle top accent line */}
@@ -170,7 +170,7 @@ export function BentoGridSection() {
                 </div>
                 <h3
                   className="font-bold text-base leading-snug"
-                  style={{ color: "#001045" }}
+                  style={{ color: "#0A0D3A" }}
                 >
                   {f.title}
                 </h3>
@@ -179,7 +179,7 @@ export function BentoGridSection() {
               {/* Description */}
               <p
                 className="text-sm leading-relaxed flex-grow text-justify"
-                style={{ color: "#010D3E", opacity: 0.65 }}
+                style={{ color: "#090B26", opacity: 0.65 }}
               >
                 {f.description}
               </p>
@@ -213,9 +213,9 @@ export function BentoGridSection() {
             href="/callforpaper"
             className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] hover:shadow-lg active:scale-95"
             style={{
-              background: "#4fc3f7",
+              background: "#ABC4FF",
               color: "white",
-              boxShadow: "0 4px 18px rgba(79,195,247,0.25)",
+              boxShadow: "0 4px 18px rgba(171,196,255,0.25)",
             }}
           >
             View Call for Papers

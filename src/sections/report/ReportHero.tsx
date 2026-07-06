@@ -52,7 +52,7 @@ export const ReportHero = () => {
       ref={heroRef}
       className="min-h-[60vh] flex items-center overflow-x-clip relative"
       style={{ 
-        background: "linear-gradient(180deg, white 0%, #F5F6F9 50%, #EAEDF2 100%)",
+        background: "linear-gradient(180deg, white 0%, #F5F6F9 50%, #FDFDF6 100%)",
       }}
     >
       {/* Floating decorative elements */}
@@ -92,7 +92,7 @@ export const ReportHero = () => {
         >
           {/* Conference Tag */}
           <motion.div 
-            className="px-4 py-1.5 bg-[#001E80] text-white text-sm rounded-full mb-4 md:mb-6"
+            className="px-4 py-1.5 bg-[#4849F8] text-white text-sm rounded-full mb-4 md:mb-6"
             variants={itemVariants}
           >
             Help Us Improve
@@ -100,15 +100,15 @@ export const ReportHero = () => {
           
           {/* Main Heading */}
           <motion.h1 
-            className="text-[#010D3E] text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight max-w-5xl leading-tight px-4"
+            className="text-[#090B26] text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight max-w-5xl leading-tight px-4"
             variants={itemVariants}
           >
-            Report an <span className="text-[#001E80]">Issue</span>
+            Report an <span className="text-[#4849F8]">Issue</span>
           </motion.h1>
           
           {/* Description */}
           <motion.div 
-            className="mt-4 md:mt-6 max-w-4xl text-[#010D3E]/80 text-lg sm:text-xl md:text-2xl font-medium px-4 text-center"
+            className="mt-4 md:mt-6 max-w-4xl text-[#090B26]/80 text-lg sm:text-xl md:text-2xl font-medium px-4 text-center"
             variants={itemVariants}
           >
             Help us make ICCMIS-2026 better by reporting issues, providing feedback, or suggesting improvements. 

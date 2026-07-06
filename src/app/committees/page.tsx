@@ -25,7 +25,7 @@ const CommitteesHero = () => {
       className="relative w-full flex flex-col items-center justify-center overflow-hidden"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #000b2e 0%, #001045 55%, #001a70 100%)",
+        background: "linear-gradient(135deg, #070924 0%, #0A0D3A 55%, #001a70 100%)",
       }}
     >
       {/* Grid texture */}
@@ -34,7 +34,7 @@ const CommitteesHero = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(79,195,247,1) 1px, transparent 1px), linear-gradient(90deg, rgba(79,195,247,1) 1px, transparent 1px)",
+            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -43,18 +43,18 @@ const CommitteesHero = () => {
       <div
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.12]"
-        style={{ background: "radial-gradient(circle, #4fc3f7, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }}
       />
       <div
         aria-hidden
         className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.10]"
-        style={{ background: "radial-gradient(circle, #a78bfa, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }}
       />
 
       {/* Top accent line */}
       <div
         className="absolute top-0 left-0 right-0 h-[2px]"
-        style={{ background: "linear-gradient(90deg, transparent, rgba(79,195,247,0.6), rgba(167,139,250,0.5), transparent)" }}
+        style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.5), transparent)" }}
       />
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 py-20 sm:py-28">
@@ -69,12 +69,12 @@ const CommitteesHero = () => {
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(79,195,247,0.18), rgba(167,139,250,0.18))",
-              border: "1px solid rgba(79,195,247,0.4)",
-              color: "#7ed6f7",
+              background: "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))",
+              border: "1px solid rgba(171,196,255,0.4)",
+              color: "#ABC4FF",
             }}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#4fc3f7]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
             ICCMIS-2026 · 30–31 October 2026, Jaipur
           </motion.div>
 
@@ -84,7 +84,7 @@ const CommitteesHero = () => {
             className="font-bold leading-tight mb-5"
             style={{
               fontSize: "clamp(2.2rem, 6vw, 4.5rem)",
-              background: "linear-gradient(135deg, #ffffff 35%, #7ed6f7 65%, #c4b5fd 100%)",
+              background: "linear-gradient(135deg, #ffffff 35%, #ABC4FF 65%, #DDF344 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -503,8 +503,8 @@ const CommitteesSection = () => {
     }),
     hover: {
       y: -5,
-      boxShadow: "0 20px 40px -10px rgba(0, 30, 128, 0.08)",
-      borderColor: "rgba(0, 30, 128, 0.1)",
+      boxShadow: "0 20px 40px -10px rgba(72,73,248, 0.08)",
+      borderColor: "rgba(72,73,248, 0.1)",
       transition: {
         type: "spring",
         stiffness: 300,
@@ -527,9 +527,9 @@ const CommitteesSection = () => {
             />
           </div>
         )}
-        <h3 className="font-bold text-lg md:text-xl tracking-tight text-[#010D3E] leading-tight text-center">{member.name}</h3>
-        <p className="text-sm md:text-base text-[#001E80] font-semibold text-center">{member.role}</p>
-        <p className="text-sm md:text-base text-[#010D3E]/80 leading-relaxed font-medium text-center">{member.organization}</p>
+        <h3 className="font-bold text-lg md:text-xl tracking-tight text-[#090B26] leading-tight text-center">{member.name}</h3>
+        <p className="text-sm md:text-base text-[#4849F8] font-semibold text-center">{member.role}</p>
+        <p className="text-sm md:text-base text-[#090B26]/80 leading-relaxed font-medium text-center">{member.organization}</p>
       </div>
     );
 
@@ -537,8 +537,8 @@ const CommitteesSection = () => {
       <motion.div
         key={member.id}
         className={twMerge(
-          "rounded-2xl border border-[#001E80]/5 shadow-sm bg-white overflow-hidden p-6 h-full min-h-[200px] flex flex-col justify-center transition-all duration-300 relative group",
-          member.website ? "cursor-pointer hover:border-[#001E80]/30" : ""
+          "rounded-2xl border border-[#4849F8]/5 shadow-sm bg-white overflow-hidden p-6 h-full min-h-[200px] flex flex-col justify-center transition-all duration-300 relative group",
+          member.website ? "cursor-pointer hover:border-[#4849F8]/30" : ""
         )}
         variants={cardVariants}
         initial="hidden"
@@ -555,8 +555,8 @@ const CommitteesSection = () => {
 
   const CommitteeSection = ({ title, members, startIndex }: { title: string, members: any[], startIndex: number }) => (
     <div className="mb-20 relative z-10 w-full">
-      <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#001E80]/10 w-full px-4">
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001045] to-[#001E80]">
+      <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#4849F8]/10 w-full px-4">
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0A0D3A] to-[#4849F8]">
           {title}
         </span>
       </h3>
@@ -574,7 +574,7 @@ const CommitteesSection = () => {
     <section
       className="py-12 sm:py-16 md:py-24 relative overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)",
+        background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)",
       }}
     >
       {/* Grid texture */}
@@ -582,7 +582,7 @@ const CommitteesSection = () => {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />

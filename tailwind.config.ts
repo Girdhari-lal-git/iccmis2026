@@ -14,6 +14,16 @@ const config: Config = {
       lg: "1200px",
     },
     extend: {
+      colors: {
+        brand: {
+          neon: "#4849F8",
+          light: "#ABC4FF",
+          lime: "#DDF344",
+          icy: "#FDFEFF",
+          cream: "#FDFDF6",
+          dark: "#090B26",
+        },
+      },
       container: {
         center: true,
         padding: {

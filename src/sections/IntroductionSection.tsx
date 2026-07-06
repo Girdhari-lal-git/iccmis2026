@@ -13,7 +13,7 @@ const featureCards = [
     description:
       "Advancing research in numerical methods, scientific computing, optimization, and mathematical modelling.",
     icon: "cog",
-    color: "#4fc3f7",
+    color: "#ABC4FF",
   },
   {
     id: 2,
@@ -21,7 +21,7 @@ const featureCards = [
     description:
       "Exploring developments in artificial intelligence, machine learning, data science, and emerging computational tech.",
     icon: "star",
-    color: "#a78bfa",
+    color: "#DDF344",
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const featureCards = [
     description:
       "Uniting mathematicians, computer scientists, and industry experts to address complex multidisciplinary problems.",
     icon: "spring",
-    color: "#4fc3f7",
+    color: "#ABC4FF",
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ const featureCards = [
     description:
       "Accepted and presented papers will be proposed for publication in Springer Conference Proceedings Series.",
     icon: "tube",
-    color: "#a78bfa",
+    color: "#DDF344",
   },
 ];
 
@@ -66,7 +66,7 @@ export const IntroductionSection = () => {
     <section
       ref={containerRef}
       className="relative w-full py-10 overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 60%, #eaefff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 60%, #FDFDF6 100%)" }}
     >
       {/* Subtle grid texture */}
       <div
@@ -74,7 +74,7 @@ export const IntroductionSection = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.06]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(0,30,128,0.4) 1px, transparent 1px), linear-gradient(90deg, rgba(0,30,128,0.4) 1px, transparent 1px)",
+            "linear-gradient(rgba(72,73,248,0.4) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.4) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -105,9 +105,9 @@ export const IntroductionSection = () => {
           <span
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(0,30,128,0.06), rgba(79,195,247,0.08))",
-              border: "1px solid rgba(0,30,128,0.18)",
-              color: "#001E80",
+              background: "linear-gradient(135deg, rgba(72,73,248,0.06), rgba(171,196,255,0.08))",
+              border: "1px solid rgba(72,73,248,0.18)",
+              color: "#4849F8",
             }}
           >
             About the Conference
@@ -117,7 +117,7 @@ export const IntroductionSection = () => {
             className="font-bold leading-tight mt-3"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
-              background: "linear-gradient(135deg, #001045 30%, #0038c8 70%, #4fc3f7 100%)",
+              background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -129,7 +129,7 @@ export const IntroductionSection = () => {
 
           <p
             className="mt-3 mx-auto text-base sm:text-lg"
-            style={{ color: "#010D3E", opacity: 0.65, maxWidth: "42rem", lineHeight: 1.7 }}
+            style={{ color: "#090B26", opacity: 0.65, maxWidth: "42rem", lineHeight: 1.7 }}
           >
             1st International Conference on Computational Mathematics and Intelligent Systems (Hybrid Mode)
           </p>
@@ -137,7 +137,7 @@ export const IntroductionSection = () => {
           {/* Gradient rule */}
           <div
             className="mx-auto mt-6 h-px w-24"
-            style={{ background: "linear-gradient(90deg, #4fc3f7, #a78bfa)" }}
+            style={{ background: "linear-gradient(90deg, #ABC4FF, #DDF344)" }}
           />
         </motion.div>
 
@@ -155,14 +155,14 @@ export const IntroductionSection = () => {
               className="font-semibold mb-5 leading-snug"
               style={{
                 fontSize: "clamp(1.2rem, 2.2vw, 1.55rem)",
-                color: "#001045",
+                color: "#0A0D3A",
                 letterSpacing: "0.01em",
               }}
             >
               Welcome to ICCMIS-2026
             </h3>
 
-            <div className="text-sm leading-relaxed mb-8 space-y-4 text-justify" style={{ color: "#010D3E", opacity: 0.72 }}>
+            <div className="text-sm leading-relaxed mb-8 space-y-4 text-justify" style={{ color: "#090B26", opacity: 0.72 }}>
               <p>
                 The Department of Applied Sciences, Poornima Institute of Engineering and Technology (PIET), Jaipur, Rajasthan, India, proudly announces the 1st International Conference on Computational Mathematics and Intelligent Systems (ICCMIS-2026) to be held on 30th–31st October 2026 in Hybrid Mode.
               </p>
@@ -181,9 +181,9 @@ export const IntroductionSection = () => {
               href="/about"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
               style={{
-                background: "#4fc3f7",
+                background: "#ABC4FF",
                 color: "white",
-                boxShadow: "0 4px 18px rgba(79,195,247,0.25)",
+                boxShadow: "0 4px 18px rgba(171,196,255,0.25)",
               }}
             >
               Learn More
@@ -204,14 +204,14 @@ export const IntroductionSection = () => {
             <div
               className="relative w-full rounded-3xl overflow-hidden"
               style={{
-                boxShadow: "0 0 0 1px rgba(0,30,128,0.05), 0 20px 40px -10px rgba(0,30,128,0.15)",
+                boxShadow: "0 0 0 1px rgba(72,73,248,0.05), 0 20px 40px -10px rgba(72,73,248,0.15)",
               }}
             >
               {/* Gradient overlay on image */}
               <div
                 className="absolute inset-0 z-10 pointer-events-none"
                 style={{
-                  background: "linear-gradient(180deg, transparent 55%, rgba(0,10,45,0.8) 100%)",
+                  background: "linear-gradient(180deg, transparent 55%, rgba(7,9,36,0.8) 100%)",
                 }}
               />
               <Image
@@ -228,11 +228,11 @@ export const IntroductionSection = () => {
                 style={{
                   background: "rgba(255,255,255,0.82)",
                   backdropFilter: "blur(10px)",
-                  border: "1px solid rgba(0,30,128,0.15)",
+                  border: "1px solid rgba(72,73,248,0.15)",
                 }}
               >
-                <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#4fc3f7" }} />
-                <span className="text-xs font-medium" style={{ color: "#001045", opacity: 0.8 }}>
+                <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#ABC4FF" }} />
+                <span className="text-xs font-medium" style={{ color: "#0A0D3A", opacity: 0.8 }}>
                   ICCMIS-2026 · PIET Jaipur, India
                 </span>
               </div>
@@ -261,16 +261,16 @@ export const IntroductionSection = () => {
               className="flex items-start gap-4 p-5 rounded-xl transition-all duration-200"
               style={{
                 background: "#ffffff",
-                border: "1px solid rgba(0,30,128,0.10)",
-                boxShadow: "0 2px 16px rgba(0,30,128,0.07)",
+                border: "1px solid rgba(72,73,248,0.10)",
+                boxShadow: "0 2px 16px rgba(72,73,248,0.07)",
               }}
               onMouseEnter={(e) => {
                 (e.currentTarget as HTMLElement).style.border = `1px solid ${card.color}50`;
                 (e.currentTarget as HTMLElement).style.boxShadow = `0 4px 20px ${card.color}20`;
               }}
               onMouseLeave={(e) => {
-                (e.currentTarget as HTMLElement).style.border = "1px solid rgba(0,30,128,0.10)";
-                (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(0,30,128,0.07)";
+                (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.10)";
+                (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(72,73,248,0.07)";
               }}
             >
               {/* Icon */}
@@ -295,7 +295,7 @@ export const IntroductionSection = () => {
                 >
                   {card.title}
                 </h3>
-                <p className="text-sm leading-relaxed" style={{ color: "#010D3E", opacity: 0.65 }}>
+                <p className="text-sm leading-relaxed" style={{ color: "#090B26", opacity: 0.65 }}>
                   {card.description}
                 </p>
               </div>

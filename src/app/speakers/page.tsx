@@ -24,7 +24,7 @@ const SpeakersHero = () => {
       className="relative w-full flex flex-col items-center justify-center overflow-hidden animate-fade-in"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #000b2e 0%, #001045 55%, #001a70 100%)",
+        background: "linear-gradient(135deg, #070924 0%, #0A0D3A 55%, #001a70 100%)",
       }}
     >
       {/* Grid texture */}
@@ -33,7 +33,7 @@ const SpeakersHero = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(79,195,247,1) 1px, transparent 1px), linear-gradient(90deg, rgba(79,195,247,1) 1px, transparent 1px)",
+            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -42,18 +42,18 @@ const SpeakersHero = () => {
       <div
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.12]"
-        style={{ background: "radial-gradient(circle, #4fc3f7, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }}
       />
       <div
         aria-hidden
         className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.10]"
-        style={{ background: "radial-gradient(circle, #a78bfa, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }}
       />
 
       {/* Top accent line */}
       <div
         className="absolute top-0 left-0 right-0 h-[2px]"
-        style={{ background: "linear-gradient(90deg, transparent, rgba(79,195,247,0.6), rgba(167,139,250,0.5), transparent)" }}
+        style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.5), transparent)" }}
       />
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 py-20 sm:py-28 mx-auto">
@@ -68,12 +68,12 @@ const SpeakersHero = () => {
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(79,195,247,0.18), rgba(167,139,250,0.18))",
-              border: "1px solid rgba(79,195,247,0.4)",
-              color: "#7ed6f7",
+              background: "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))",
+              border: "1px solid rgba(171,196,255,0.4)",
+              color: "#ABC4FF",
             }}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#4fc3f7]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
             ICCMIS-2026 · 30–31 October 2026, Jaipur
           </motion.div>
 
@@ -83,7 +83,7 @@ const SpeakersHero = () => {
             className="font-bold leading-tight mb-5"
             style={{
               fontSize: "clamp(2.2rem, 6vw, 4.5rem)",
-              background: "linear-gradient(135deg, #ffffff 35%, #7ed6f7 65%, #c4b5fd 100%)",
+              background: "linear-gradient(135deg, #ffffff 35%, #ABC4FF 65%, #DDF344 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -183,7 +183,7 @@ const SpeakersSection = () => {
     <section
       className="py-12 sm:py-16 md:py-24 relative overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)",
+        background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)",
       }}
     >
       {/* Grid texture */}
@@ -191,20 +191,20 @@ const SpeakersSection = () => {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
 
       <div className="container px-4 relative z-10 max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#010D3E] mb-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#090B26] mb-4">
             Distinguished Keynote Speakers
           </h2>
-          <p className="text-[#010D3E]/60 text-sm sm:text-base max-w-2xl mx-auto">
+          <p className="text-[#090B26]/60 text-sm sm:text-base max-w-2xl mx-auto">
             Meet the global experts, researchers, and academic leaders sharing their insights at ICCMIS-2026.
           </p>
-          <div className="mx-auto mt-4 h-px w-16 bg-gradient-to-r from-[#4fc3f7] to-[#a78bfa]" />
+          <div className="mx-auto mt-4 h-px w-16 bg-gradient-to-r from-[#ABC4FF] to-[#DDF344]" />
         </div>
 
         <div className="px-4">
@@ -217,10 +217,10 @@ const SpeakersSection = () => {
                 whileInView="visible"
                 viewport={{ once: true, amount: 0.1 }}
                 custom={index}
-                className="group p-6 rounded-2xl border border-[#001E80]/5 bg-white transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(0,30,128,0.08)] hover:-translate-y-2 hover:border-[#001E80]/15 flex flex-col h-full items-center text-center"
+                className="group p-6 rounded-2xl border border-[#4849F8]/5 bg-white transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] hover:-translate-y-2 hover:border-[#4849F8]/15 flex flex-col h-full items-center text-center"
               >
                 {/* Speaker Image */}
-                <div className="w-28 h-28 mb-5 rounded-full overflow-hidden shadow-md border-4 border-[#001E80]/5 group-hover:border-[#001E80]/20 transition-colors duration-300 relative flex-shrink-0">
+                <div className="w-28 h-28 mb-5 rounded-full overflow-hidden shadow-md border-4 border-[#4849F8]/5 group-hover:border-[#4849F8]/20 transition-colors duration-300 relative flex-shrink-0">
                   <Image
                     src={speaker.image}
                     alt={`${speaker.name} photo`}
@@ -232,17 +232,17 @@ const SpeakersSection = () => {
 
                 {/* Speaker Details */}
                 <div className="flex-grow flex flex-col w-full">
-                  <h3 className="font-bold text-lg tracking-tight text-[#010D3E] mb-1.5 group-hover:text-[#001E80] transition-colors line-clamp-1">
+                  <h3 className="font-bold text-lg tracking-tight text-[#090B26] mb-1.5 group-hover:text-[#4849F8] transition-colors line-clamp-1">
                     {speaker.name}
                   </h3>
-                  <p className="text-xs text-[#001E80] font-bold mb-3 line-clamp-2 min-h-[2rem] flex items-center justify-center">
+                  <p className="text-xs text-[#4849F8] font-bold mb-3 line-clamp-2 min-h-[2rem] flex items-center justify-center">
                     {speaker.designation}
                   </p>
                   <div className="mt-auto pt-3 border-t border-slate-100 w-full">
-                    <p className="text-xs text-[#010D3E]/80 font-medium mb-1 line-clamp-2 min-h-[2rem]">
+                    <p className="text-xs text-[#090B26]/80 font-medium mb-1 line-clamp-2 min-h-[2rem]">
                       {speaker.institution}
                     </p>
-                    <p className="text-[10px] text-[#010D3E]/50 font-bold uppercase tracking-wider">
+                    <p className="text-[10px] text-[#090B26]/50 font-bold uppercase tracking-wider">
                       {speaker.country}
                     </p>
                   </div>

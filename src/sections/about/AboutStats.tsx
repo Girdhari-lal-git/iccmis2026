@@ -43,7 +43,7 @@ export const AboutStats = () => {
     hover: {
       y: -8,
       scale: 1.02,
-      boxShadow: "0 20px 40px rgba(0, 30, 128, 0.15)",
+      boxShadow: "0 20px 40px rgba(72,73,248, 0.15)",
       transition: {
         type: "spring",
         stiffness: 400,
@@ -53,7 +53,7 @@ export const AboutStats = () => {
   };
 
   return (
-    <section className="py-16 bg-gradient-to-b from-white to-[#EAEDF2]">
+    <section className="py-16 bg-gradient-to-b from-white to-[#FDFDF6]">
       <div className="container">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto px-4">
           {stats.map((stat, index) => (
@@ -67,10 +67,10 @@ export const AboutStats = () => {
               viewport={{ once: true, amount: 0.2 }}
               custom={index}
             >
-              <div className="text-4xl md:text-5xl font-bold text-[#001E80] mb-3">
+              <div className="text-4xl md:text-5xl font-bold text-[#4849F8] mb-3">
                 {stat.number}
               </div>
-              <div className="text-[#010D3E] font-medium text-sm md:text-base leading-tight">
+              <div className="text-[#090B26] font-medium text-sm md:text-base leading-tight">
                 {stat.label}
               </div>
             </motion.div>

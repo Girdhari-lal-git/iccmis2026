@@ -2,8 +2,8 @@
 import { motion } from "framer-motion";
 import { FaCalendarAlt, FaFileAlt, FaCheckCircle, FaExclamationTriangle, FaAward, FaChartBar } from "react-icons/fa";
 
-const TEAL = "#4fc3f7";
-const PURPLE = "#a78bfa";
+const TEAL = "#ABC4FF";
+const PURPLE = "#DDF344";
 
 const tracksData = [
   {
@@ -91,9 +91,9 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
       <span
         className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-4"
         style={{
-          background: "linear-gradient(135deg, rgba(0,30,128,0.07), rgba(79,195,247,0.10))",
-          border: "1px solid rgba(0,30,128,0.18)",
-          color: "#001E80",
+          background: "linear-gradient(135deg, rgba(72,73,248,0.07), rgba(171,196,255,0.10))",
+          border: "1px solid rgba(72,73,248,0.18)",
+          color: "#4849F8",
         }}
       >
         {label}
@@ -102,7 +102,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         className="font-bold leading-tight mt-2"
         style={{
           fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-          background: "linear-gradient(135deg, #001045 30%, #0038c8 70%, #4fc3f7 100%)",
+          background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
           WebkitBackgroundClip: "text",
           WebkitTextFillColor: "transparent",
           backgroundClip: "text",
@@ -112,11 +112,11 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         {title}
       </h2>
       {desc && (
-        <p className="mt-3 mx-auto text-base" style={{ color: "#010D3E", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
+        <p className="mt-3 mx-auto text-base" style={{ color: "#090B26", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
           {desc}
         </p>
       )}
-      <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#4fc3f7,#a78bfa)" }} />
+      <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
     </div>
   );
 }
@@ -125,7 +125,7 @@ export const CallForPaperContent = () => {
   return (
     <div
       className="relative w-full overflow-hidden animate-fade-in"
-      style={{ background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)" }}
     >
       {/* Faint grid */}
       <div
@@ -133,7 +133,7 @@ export const CallForPaperContent = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.045]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(0,30,128,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(0,30,128,0.5) 1px, transparent 1px)",
+            "linear-gradient(rgba(72,73,248,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.5) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -146,7 +146,7 @@ export const CallForPaperContent = () => {
 
           <div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
           >
             <p className="text-sm md:text-base leading-relaxed text-justify text-slate-700">
               ICCMIS-2026 invites original, unpublished, and high-quality research papers from academicians, researchers, mathematicians, scientists, industry professionals, and students.
@@ -171,14 +171,14 @@ export const CallForPaperContent = () => {
                 key={idx}
                 className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm flex flex-col hover:shadow-md transition-shadow"
               >
-                <h3 className="font-bold text-lg text-[#001045] mb-4 border-b pb-3 flex items-center gap-2">
-                  <span className="h-4 w-1 bg-[#4fc3f7] rounded-full inline-block" />
+                <h3 className="font-bold text-lg text-[#0A0D3A] mb-4 border-b pb-3 flex items-center gap-2">
+                  <span className="h-4 w-1 bg-[#ABC4FF] rounded-full inline-block" />
                   {track.title}
                 </h3>
                 <ul className="space-y-2.5 flex-grow">
                   {track.items.map((item, itemIdx) => (
                     <li key={itemIdx} className="flex gap-2 text-xs sm:text-sm text-slate-600 leading-normal">
-                      <span className="h-1.5 w-1.5 rounded-full mt-1.5 bg-[#a78bfa] flex-shrink-0" />
+                      <span className="h-1.5 w-1.5 rounded-full mt-1.5 bg-[#DDF344] flex-shrink-0" />
                       {item}
                     </li>
                   ))}
@@ -196,9 +196,9 @@ export const CallForPaperContent = () => {
             {/* Guidelines Card (Left) */}
             <div
               className="lg:col-span-7 rounded-2xl p-7 md:p-8 space-y-6"
-              style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+              style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             >
-              <h3 className="font-bold text-lg mb-4 text-[#001045]">Submission Process</h3>
+              <h3 className="font-bold text-lg mb-4 text-[#0A0D3A]">Submission Process</h3>
               <ol className="space-y-5">
                 {submissionSteps.map((step, i) => (
                   <li key={i} className="flex gap-4">
@@ -213,7 +213,7 @@ export const CallForPaperContent = () => {
                       {step.num}
                     </span>
                     <div>
-                      <p className="text-sm font-semibold mb-1 text-[#001045]">{step.title}</p>
+                      <p className="text-sm font-semibold mb-1 text-[#0A0D3A]">{step.title}</p>
                       <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">{step.body}</p>
                       {step.link && (
                         <a
@@ -235,10 +235,10 @@ export const CallForPaperContent = () => {
             {/* Dates (Right) */}
             <div
               className="lg:col-span-5 rounded-2xl p-7 md:p-8 flex flex-col gap-6"
-              style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+              style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             >
-              <h3 className="font-bold text-lg text-[#001045] flex items-center gap-2">
-                <FaCalendarAlt className="text-[#001E80]" />
+              <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
+                <FaCalendarAlt className="text-[#4849F8]" />
                 Important Dates
               </h3>
               <div className="space-y-3">
@@ -247,12 +247,12 @@ export const CallForPaperContent = () => {
                     key={i}
                     className="flex items-center justify-between gap-4 py-2 px-3 rounded-lg border border-transparent"
                     style={{
-                      background: d.highlight ? `${TEAL}10` : "rgba(0,30,128,0.02)",
+                      background: d.highlight ? `${TEAL}10` : "rgba(72,73,248,0.02)",
                       border: d.highlight ? `1px solid ${TEAL}30` : "1px solid transparent",
                     }}
                   >
                     <span className="text-xs sm:text-sm font-semibold text-slate-700 flex items-center gap-2">
-                      <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: d.highlight ? TEAL : "rgba(0,30,128,0.25)" }} />
+                      <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: d.highlight ? TEAL : "rgba(72,73,248,0.25)" }} />
                       {d.label}
                     </span>
                     <span className="text-xs sm:text-sm font-bold text-[#0038c8]" style={{ color: d.highlight ? TEAL : "#0038c8" }}>{d.date}</span>
@@ -262,7 +262,7 @@ export const CallForPaperContent = () => {
 
               {/* Template Links */}
               <div className="pt-4 border-t border-slate-100 space-y-3">
-                <h4 className="font-bold text-sm text-[#001045]">Springer LNCS Formatting</h4>
+                <h4 className="font-bold text-sm text-[#0A0D3A]">Springer LNCS Formatting</h4>
                 <p className="text-xs text-slate-500 leading-normal">
                   Manuscripts must be strictly formatted according to the Springer Lecture Notes in Computer Science (LNCS) guidelines.
                 </p>
@@ -270,7 +270,7 @@ export const CallForPaperContent = () => {
                   href="https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs font-bold text-[#001E80] hover:underline block"
+                  className="text-xs font-bold text-[#4849F8] hover:underline block"
                 >
                   Springer Author Guidelines Link &rarr;
                 </a>
@@ -286,8 +286,8 @@ export const CallForPaperContent = () => {
           <div className="grid md:grid-cols-2 gap-8">
             {/* Peer Review Card */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm space-y-4">
-              <h3 className="font-bold text-lg text-[#001045] flex items-center gap-2">
-                <FaFileAlt className="text-[#001E80]" />
+              <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
+                <FaFileAlt className="text-[#4849F8]" />
                 Peer Review Policy
               </h3>
               <p className="text-sm text-slate-600 text-justify leading-relaxed">
@@ -308,7 +308,7 @@ export const CallForPaperContent = () => {
 
             {/* AI Policy Card */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm space-y-4">
-              <h3 className="font-bold text-lg text-[#001045] flex items-center gap-2">
+              <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
                 <FaExclamationTriangle className="text-amber-500" />
                 AI-Generated Content Policy
               </h3>
@@ -334,7 +334,7 @@ export const CallForPaperContent = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* Publication */}
             <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm space-y-3">
-              <h4 className="font-bold text-base text-[#001045]">Springer Publication</h4>
+              <h4 className="font-bold text-base text-[#0A0D3A]">Springer Publication</h4>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
                 Accepted and presented papers will be proposed for publication in Springer Lecture Notes in Computer Science (LNNS or CCIS) series, subject to Springer approval, quality peer-review, and template compliance.
               </p>
@@ -342,7 +342,7 @@ export const CallForPaperContent = () => {
 
             {/* Indexing */}
             <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm space-y-3">
-              <h4 className="font-bold text-base text-[#001045]">Indexing & Abstracting</h4>
+              <h4 className="font-bold text-base text-[#0A0D3A]">Indexing & Abstracting</h4>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
                 The proceedings are expected to be indexed in leading databases including <strong>Scopus, EI Compendex, DBLP, INSPEC, SCImago, and Google Scholar</strong>, subject to Springer indexing policies.
               </p>
@@ -350,7 +350,7 @@ export const CallForPaperContent = () => {
 
             {/* Ethics */}
             <div className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm space-y-3">
-              <h4 className="font-bold text-base text-[#001045]">Publication Ethics</h4>
+              <h4 className="font-bold text-base text-[#0A0D3A]">Publication Ethics</h4>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
                 The conference strictly prohibits plagiarism, duplicate submissions, fabrication of results, improper authorship, and ethical misconduct. Plagiarism detection tools will evaluate all submissions.
               </p>
@@ -363,8 +363,8 @@ export const CallForPaperContent = () => {
           <div className="grid md:grid-cols-2 gap-8">
             {/* Expected Stats */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm space-y-6">
-              <h3 className="font-bold text-lg text-[#001045] flex items-center gap-2">
-                <FaChartBar className="text-[#001E80]" />
+              <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
+                <FaChartBar className="text-[#4849F8]" />
                 Expected Conference Statistics
               </h3>
               <div className="grid grid-cols-2 gap-4">
@@ -377,7 +377,7 @@ export const CallForPaperContent = () => {
                   { value: "2", label: "Minimum Reviews per Paper" }
                 ].map((stat, i) => (
                   <div key={i} className="bg-slate-50 border border-slate-100 rounded-xl p-3 text-center">
-                    <span className="block font-extrabold text-lg text-[#001E80]">{stat.value}</span>
+                    <span className="block font-extrabold text-lg text-[#4849F8]">{stat.value}</span>
                     <span className="text-[10px] sm:text-xs font-semibold text-slate-400 uppercase tracking-wide">{stat.label}</span>
                   </div>
                 ))}
@@ -385,9 +385,9 @@ export const CallForPaperContent = () => {
             </div>
 
             {/* Best Paper Awards */}
-            <div className="bg-gradient-to-br from-[#001E80] to-[#183EC2] text-white rounded-2xl p-6 sm:p-8 shadow-md flex flex-col justify-center space-y-5">
+            <div className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white rounded-2xl p-6 sm:p-8 shadow-md flex flex-col justify-center space-y-5">
               <h3 className="font-bold text-xl flex items-center gap-2">
-                <FaAward className="text-[#4fc3f7] w-6 h-6" />
+                <FaAward className="text-[#ABC4FF] w-6 h-6" />
                 Best Paper Awards
               </h3>
               <p className="text-sm text-white/90 leading-relaxed text-justify">

@@ -42,12 +42,12 @@ export const AboutPIET = () => {
   return (
     <section
       className="relative w-full overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #eaefff 0%, #f4f7ff 50%, #ffffff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #FDFDF6 0%, #FDFDF6 50%, #ffffff 100%)" }}
     >
       <div className="relative z-10 w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 py-16">
         <motion.div
           className="rounded-2xl p-7 md:p-10 flex flex-col lg:flex-row gap-12 lg:gap-16 max-w-7xl mx-auto items-start mb-12"
-          style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
           variants={fadeInUpVariants}
           initial="hidden"
           whileInView="visible"
@@ -58,8 +58,8 @@ export const AboutPIET = () => {
             <div
               className="rounded-2xl overflow-hidden w-full space-y-4"
               style={{
-                background: "rgba(0,30,128,0.02)",
-                border: "1px solid rgba(0,30,128,0.06)",
+                background: "rgba(72,73,248,0.02)",
+                border: "1px solid rgba(72,73,248,0.06)",
                 padding: "0.75rem",
               }}
             >
@@ -74,13 +74,13 @@ export const AboutPIET = () => {
               className="font-bold leading-tight mb-6"
               style={{
                 fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)",
-                color: "#001045",
+                color: "#0A0D3A",
                 letterSpacing: "-0.01em",
               }}
             >
               About Poornima Institute of Engineering and Technology (PIET)
             </h3>
-            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#010D3E", opacity: 0.72 }}>
+            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#090B26", opacity: 0.72 }}>
               <p>
                 Poornima Institute of Engineering & Technology (PIET), established in 2007, is one of Rajasthan&apos;s leading autonomous engineering institutions, accredited by NAAC with Grade &apos;A&apos;, approved by AICTE, recognized under Section 2(f) of the UGC Act, and affiliated with Rajasthan Technical University, Kota. The institute has been granted autonomous status from the academic session 2025-26 and has also been conferred Associate Membership (Autonomous College) of the Association of Indian Universities (AIU) with effect from 19 August 2025.
               </p>
@@ -100,9 +100,9 @@ export const AboutPIET = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
               style={{
-                background: "#4fc3f7",
+                background: "#ABC4FF",
                 color: "white",
-                boxShadow: "0 4px 20px rgba(79,195,247,0.3)",
+                boxShadow: "0 4px 20px rgba(171,196,255,0.3)",
               }}
             >
               Visit Institute Website
@@ -118,20 +118,20 @@ export const AboutPIET = () => {
           {/* Highlights Card */}
           <motion.div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#001045" }}>
+            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
               Institute Highlights
             </h3>
-            <div className="h-px w-16 bg-[#4fc3f7] mb-6" />
+            <div className="h-px w-16 bg-[#ABC4FF] mb-6" />
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {highlights.map((hl, i) => (
-                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#010D3E", opacity: 0.8 }}>
-                  <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#4fc3f7]" />
+                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#090B26", opacity: 0.8 }}>
+                  <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#ABC4FF]" />
                   {hl}
                 </li>
               ))}
@@ -141,31 +141,31 @@ export const AboutPIET = () => {
           {/* Vision & Mission Card */}
           <motion.div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
             <div className="space-y-4">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#001045" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
                 Vision of the Institute
               </h3>
-              <div className="h-px w-16 bg-[#a78bfa]" />
-              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#010D3E", opacity: 0.72 }}>
+              <div className="h-px w-16 bg-[#DDF344]" />
+              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#090B26", opacity: 0.72 }}>
                 &ldquo;To create knowledge-based society with scientific temper through cutting-edge technologies, innovative research and to become a valuable resource for enriching mankind.&rdquo;
               </p>
             </div>
 
             <div className="space-y-4 pt-4 border-t border-slate-100">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#001045" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
                 Mission of the Institute
               </h3>
-              <div className="h-px w-16 bg-[#a78bfa]" />
+              <div className="h-px w-16 bg-[#DDF344]" />
               <ul className="space-y-3">
                 {missionItems.map((item, i) => (
-                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#010D3E", opacity: 0.8 }}>
-                    <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#a78bfa]" />
+                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                    <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#DDF344]" />
                     {item}
                   </li>
                 ))}

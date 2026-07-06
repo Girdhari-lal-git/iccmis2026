@@ -35,7 +35,7 @@ export const OrganizingPartnersSection = () => {
     <section 
       className="py-16 md:py-24 relative overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)",
+        background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)",
       }}
     >
       {/* Grid texture */}
@@ -43,7 +43,7 @@ export const OrganizingPartnersSection = () => {
         aria-hidden="true" 
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
@@ -51,11 +51,11 @@ export const OrganizingPartnersSection = () => {
       <div className="container relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-16 px-4">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001E80] to-[#001045]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
               Organizing Partners
             </span>
           </h2>
-          <p className="text-lg text-[#010D3E]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+          <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
             Institutional partners who provide essential support and resources for successfully conducting ICCMIS-2026.
           </p>
         </div>
@@ -64,7 +64,7 @@ export const OrganizingPartnersSection = () => {
           {organizingPartners.map((partner, index) => (
             <motion.div
               key={partner.id}
-              className="group bg-white rounded-3xl border border-[#001E80]/5 overflow-hidden transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(0,30,128,0.08)] hover:-translate-y-2 hover:border-[#001E80]/15"
+              className="group bg-white rounded-3xl border border-[#4849F8]/5 overflow-hidden transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] hover:-translate-y-2 hover:border-[#4849F8]/15"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -74,7 +74,7 @@ export const OrganizingPartnersSection = () => {
                 {/* Left: Image */}
                 <div className="md:w-64 flex-shrink-0 p-8 flex items-center justify-center bg-gradient-to-br from-[#F8FAFF] to-[#E6ECFF]">
                   <div className="relative">
-                    <div className="w-32 h-32 rounded-2xl overflow-hidden border-4 border-[#001E80]/5 shadow-md bg-white p-4 transition-colors duration-300 group-hover:border-[#001E80]/20">
+                    <div className="w-32 h-32 rounded-2xl overflow-hidden border-4 border-[#4849F8]/5 shadow-md bg-white p-4 transition-colors duration-300 group-hover:border-[#4849F8]/20">
                       <Image
                         src={partner.logo}
                         alt={`${partner.name} logo`}
@@ -83,7 +83,7 @@ export const OrganizingPartnersSection = () => {
                         className="w-full h-full object-contain"
                       />
                     </div>
-                    <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#001E80] rounded-full flex items-center justify-center">
+                    <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#4849F8] rounded-full flex items-center justify-center">
                       <FaLightbulb className="w-4 h-4 text-white" />
                     </div>
                   </div>
@@ -93,11 +93,11 @@ export const OrganizingPartnersSection = () => {
                 <div className="flex-1 p-8">
                   <div className="flex items-start justify-between mb-4">
                     <div>
-                      <h3 className="text-2xl font-bold text-[#010D3E] mb-2">{partner.name}</h3>
-                      <p className="text-base text-[#001E80] font-medium">{partner.bio}</p>
+                      <h3 className="text-2xl font-bold text-[#090B26] mb-2">{partner.name}</h3>
+                      <p className="text-base text-[#4849F8] font-medium">{partner.bio}</p>
                     </div>
                   </div>
-                  <p className="text-base text-[#010D3E]/80 leading-relaxed">
+                  <p className="text-base text-[#090B26]/80 leading-relaxed">
                     {partner.description}
                   </p>
                 </div>

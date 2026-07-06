@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { FaClipboardList, FaEnvelope } from "react-icons/fa";
 
 export const ReportFormSection = () => (
-  <section className="py-24 bg-gradient-to-b from-white to-[#EAEDF2]">
+  <section className="py-24 bg-gradient-to-b from-white to-[#FDFDF6]">
     <div className="container">
       <motion.div
         className="mt-16 max-w-4xl mx-auto"
@@ -13,15 +13,15 @@ export const ReportFormSection = () => (
         transition={{ duration: 0.6 }}
       >
         <div className="bg-white rounded-3xl border border-[#F1F1F1] shadow-[0_7px_14px_#EAEAEA] p-12 text-center">
-          <div className="w-20 h-20 bg-gradient-to-br from-[#001E80] to-[#183EC2] rounded-3xl flex items-center justify-center mx-auto mb-8">
+          <div className="w-20 h-20 bg-gradient-to-br from-[#4849F8] to-[#183EC2] rounded-3xl flex items-center justify-center mx-auto mb-8">
             <FaClipboardList className="w-10 h-10 text-white" />
           </div>
           <div className="border-t border-[#F1F1F1] pt-8">
-            <h4 className="text-lg font-semibold text-[#010D3E] mb-6">Need to Report Something Now?</h4>
+            <h4 className="text-lg font-semibold text-[#090B26] mb-6">Need to Report Something Now?</h4>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <motion.a
                 href="mailto:iccmis2026@poornima.org"
-                className="bg-gradient-to-r from-[#001E80] to-[#183EC2] text-white px-8 py-4 rounded-xl font-medium hover:shadow-lg transition-all duration-300 flex items-center justify-center"
+                className="bg-gradient-to-r from-[#4849F8] to-[#183EC2] text-white px-8 py-4 rounded-xl font-medium hover:shadow-lg transition-all duration-300 flex items-center justify-center"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -30,7 +30,7 @@ export const ReportFormSection = () => (
               </motion.a>
               <motion.a
                 href="/contact"
-                className="bg-white text-[#001E80] border-2 border-[#001E80] px-8 py-4 rounded-xl font-medium hover:bg-[#F8FAFF] transition-all duration-300 flex items-center justify-center"
+                className="bg-white text-[#4849F8] border-2 border-[#4849F8] px-8 py-4 rounded-xl font-medium hover:bg-[#F8FAFF] transition-all duration-300 flex items-center justify-center"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >

@@ -32,7 +32,7 @@ const AboutHero = () => {
       className="relative w-full flex flex-col items-center justify-center overflow-hidden"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #000b2e 0%, #001045 55%, #001a70 100%)",
+        background: "linear-gradient(135deg, #070924 0%, #0A0D3A 55%, #001a70 100%)",
       }}
     >
       {/* Grid texture */}
@@ -41,7 +41,7 @@ const AboutHero = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(79,195,247,1) 1px, transparent 1px), linear-gradient(90deg, rgba(79,195,247,1) 1px, transparent 1px)",
+            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -50,18 +50,18 @@ const AboutHero = () => {
       <div
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.12]"
-        style={{ background: "radial-gradient(circle, #4fc3f7, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }}
       />
       <div
         aria-hidden
         className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.10]"
-        style={{ background: "radial-gradient(circle, #a78bfa, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }}
       />
 
       {/* Top accent line — matches navbar */}
       <div
         className="absolute top-0 left-0 right-0 h-[2px]"
-        style={{ background: "linear-gradient(90deg, transparent, rgba(79,195,247,0.6), rgba(167,139,250,0.5), transparent)" }}
+        style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.5), transparent)" }}
       />
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 py-20 sm:py-28">
@@ -76,12 +76,12 @@ const AboutHero = () => {
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(79,195,247,0.18), rgba(167,139,250,0.18))",
-              border: "1px solid rgba(79,195,247,0.4)",
-              color: "#7ed6f7",
+              background: "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))",
+              border: "1px solid rgba(171,196,255,0.4)",
+              color: "#ABC4FF",
             }}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#4fc3f7]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
             ICCMIS-2026 · 30–31 October 2026, Jaipur
           </motion.div>
 
@@ -91,7 +91,7 @@ const AboutHero = () => {
             className="font-bold leading-tight mb-5"
             style={{
               fontSize: "clamp(2.2rem, 6vw, 4.5rem)",
-              background: "linear-gradient(135deg, #ffffff 35%, #7ed6f7 65%, #c4b5fd 100%)",
+              background: "linear-gradient(135deg, #ffffff 35%, #ABC4FF 65%, #DDF344 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -193,7 +193,7 @@ const AboutIntro = () => {
     hover: {
       y: -8,
       scale: 1.02,
-      boxShadow: "0 20px 40px rgba(0, 30, 128, 0.15)",
+      boxShadow: "0 20px 40px rgba(72,73,248, 0.15)",
       transition: {
         type: "spring",
         stiffness: 400,
@@ -205,7 +205,7 @@ const AboutIntro = () => {
   return (
     <section
       className="relative w-full overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)" }}
     >
       {/* Faint grid */}
       <div
@@ -213,7 +213,7 @@ const AboutIntro = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.045]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(0,30,128,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(0,30,128,0.5) 1px, transparent 1px)",
+            "linear-gradient(rgba(72,73,248,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.5) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -224,7 +224,7 @@ const AboutIntro = () => {
             className="font-bold leading-tight mt-2"
             style={{
               fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-              background: "linear-gradient(135deg, #001045 30%, #0038c8 70%, #4fc3f7 100%)",
+              background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -233,21 +233,21 @@ const AboutIntro = () => {
           >
             About ICCMIS-2026
           </h2>
-          <p className="mt-3 mx-auto text-base" style={{ color: "#010D3E", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
+          <p className="mt-3 mx-auto text-base" style={{ color: "#090B26", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
             1st International Conference on Computational Mathematics and Intelligent Systems
           </p>
-          <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#4fc3f7,#a78bfa)" }} />
+          <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
         </div>
 
         <motion.div
           className="max-w-4xl mx-auto rounded-2xl p-7 md:p-10 space-y-7"
-          style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
           variants={fadeInUpVariants}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
         >
-          <div className="text-sm md:text-base leading-relaxed text-justify space-y-5" style={{ color: "#010D3E", opacity: 0.72 }}>
+          <div className="text-sm md:text-base leading-relaxed text-justify space-y-5" style={{ color: "#090B26", opacity: 0.72 }}>
             <p>
               The 1st International Conference on Computational Mathematics and Intelligent Systems (ICCMIS-2026) is an international interdisciplinary conference dedicated to recent advancements in computational mathematics, intelligent systems, artificial intelligence, scientific computing, optimization techniques, mathematical modelling, data science, and emerging computational technologies.
             </p>
@@ -265,19 +265,19 @@ const AboutIntro = () => {
         {/* Objectives Section */}
         <motion.div
           className="max-w-4xl mx-auto rounded-2xl p-7 md:p-10 space-y-6"
-          style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
           variants={fadeInUpVariants}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
         >
-          <h3 className="font-bold text-xl md:text-2xl mb-4" style={{ color: "#001045" }}>
+          <h3 className="font-bold text-xl md:text-2xl mb-4" style={{ color: "#0A0D3A" }}>
             Conference Objectives
           </h3>
           <ul className="space-y-4">
             {objectives.map((obj, i) => (
-              <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#010D3E", opacity: 0.8 }}>
-                <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#4fc3f7]" />
+              <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#ABC4FF]" />
                 {obj}
               </li>
             ))}
@@ -293,8 +293,8 @@ const AboutIntro = () => {
                 className="flex flex-col items-center justify-center p-8 text-center rounded-3xl transition-all duration-200"
                 style={{
                   background: "#ffffff",
-                  border: "1px solid rgba(0,30,128,0.09)",
-                  boxShadow: "0 4px 24px rgba(0,30,128,0.08)",
+                  border: "1px solid rgba(72,73,248,0.09)",
+                  boxShadow: "0 4px 24px rgba(72,73,248,0.08)",
                 }}
                 variants={cardVariants}
                 initial="hidden"
@@ -303,24 +303,24 @@ const AboutIntro = () => {
                 viewport={{ once: true, amount: 0.2 }}
                 custom={index}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(79,195,247,0.5)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(79,195,247,0.15)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(171,196,255,0.5)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(171,196,255,0.15)";
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(0,30,128,0.09)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(0,30,128,0.08)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.09)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(72,73,248,0.08)";
                 }}
               >
                 <div
                   className="text-5xl md:text-6xl font-bold mb-3"
-                  style={{ color: index % 2 === 0 ? "#4fc3f7" : "#a78bfa" }}
+                  style={{ color: index % 2 === 0 ? "#ABC4FF" : "#DDF344" }}
                 >
                   {stat.number}
                 </div>
-                <div className="text-sm font-semibold leading-tight mb-1" style={{ color: "#001045" }}>
+                <div className="text-sm font-semibold leading-tight mb-1" style={{ color: "#0A0D3A" }}>
                   {stat.label}
                 </div>
-                <div className="text-xs text-[#010D3E]/50">
+                <div className="text-xs text-[#090B26]/50">
                   {stat.description}
                 </div>
               </motion.div>
@@ -370,12 +370,12 @@ const AboutPIET = () => {
   return (
     <section
       className="relative w-full overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #eaefff 0%, #f4f7ff 50%, #ffffff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #FDFDF6 0%, #FDFDF6 50%, #ffffff 100%)" }}
     >
       <div className="relative z-10 w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 py-16">
         <motion.div
           className="rounded-2xl p-7 md:p-10 flex flex-col lg:flex-row gap-12 lg:gap-16 max-w-7xl mx-auto items-start mb-12"
-          style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
           variants={fadeInUpVariants}
           initial="hidden"
           whileInView="visible"
@@ -386,8 +386,8 @@ const AboutPIET = () => {
             <div
               className="rounded-2xl overflow-hidden w-full space-y-4"
               style={{
-                background: "rgba(0,30,128,0.02)",
-                border: "1px solid rgba(0,30,128,0.06)",
+                background: "rgba(72,73,248,0.02)",
+                border: "1px solid rgba(72,73,248,0.06)",
                 padding: "0.75rem",
               }}
             >
@@ -402,13 +402,13 @@ const AboutPIET = () => {
               className="font-bold leading-tight mb-6"
               style={{
                 fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)",
-                color: "#001045",
+                color: "#0A0D3A",
                 letterSpacing: "-0.01em",
               }}
             >
               About Poornima Institute of Engineering and Technology (PIET)
             </h3>
-            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#010D3E", opacity: 0.72 }}>
+            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#090B26", opacity: 0.72 }}>
               <p>
                 Poornima Institute of Engineering & Technology (PIET), established in 2007, is one of Rajasthan&apos;s leading autonomous engineering institutions, accredited by NAAC with Grade &apos;A&apos;, approved by AICTE, recognized under Section 2(f) of the UGC Act, and affiliated with Rajasthan Technical University, Kota. The institute has been granted autonomous status from the academic session 2025-26 and has also been conferred Associate Membership (Autonomous College) of the Association of Indian Universities (AIU) with effect from 19 August 2025.
               </p>
@@ -428,9 +428,9 @@ const AboutPIET = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
               style={{
-                background: "#4fc3f7",
+                background: "#ABC4FF",
                 color: "white",
-                boxShadow: "0 4px 20px rgba(79,195,247,0.3)",
+                boxShadow: "0 4px 20px rgba(171,196,255,0.3)",
               }}
             >
               Visit Institute Website
@@ -446,20 +446,20 @@ const AboutPIET = () => {
           {/* Highlights Card */}
           <motion.div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#001045" }}>
+            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
               Institute Highlights
             </h3>
-            <div className="h-px w-16 bg-[#4fc3f7] mb-6" />
+            <div className="h-px w-16 bg-[#ABC4FF] mb-6" />
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {highlights.map((hl, i) => (
-                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#010D3E", opacity: 0.8 }}>
-                  <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#4fc3f7]" />
+                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#090B26", opacity: 0.8 }}>
+                  <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#ABC4FF]" />
                   {hl}
                 </li>
               ))}
@@ -469,31 +469,31 @@ const AboutPIET = () => {
           {/* Vision & Mission Card */}
           <motion.div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
             <div className="space-y-4">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#001045" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
                 Vision of the Institute
               </h3>
-              <div className="h-px w-16 bg-[#a78bfa]" />
-              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#010D3E", opacity: 0.72 }}>
+              <div className="h-px w-16 bg-[#DDF344]" />
+              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#090B26", opacity: 0.72 }}>
                 &ldquo;To create knowledge-based society with scientific temper through cutting-edge technologies, innovative research and to become a valuable resource for enriching mankind.&rdquo;
               </p>
             </div>
 
             <div className="space-y-4 pt-4 border-t border-slate-100">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#001045" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
                 Mission of the Institute
               </h3>
-              <div className="h-px w-16 bg-[#a78bfa]" />
+              <div className="h-px w-16 bg-[#DDF344]" />
               <ul className="space-y-3">
                 {pietMissionItems.map((item, i) => (
-                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#010D3E", opacity: 0.8 }}>
-                    <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#a78bfa]" />
+                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                    <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#DDF344]" />
                     {item}
                   </li>
                 ))}
@@ -543,12 +543,12 @@ const AboutAppliedSciencesDepartment = () => {
   return (
     <section
       className="relative w-full overflow-hidden animate-fade-in"
-      style={{ background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)" }}
     >
       <div className="relative z-10 w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 py-16">
         <motion.div
           className="rounded-2xl p-7 md:p-10 flex flex-col lg:flex-row gap-12 lg:gap-16 max-w-7xl mx-auto items-start mb-12"
-          style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
           variants={fadeInUpVariants}
           initial="hidden"
           whileInView="visible"
@@ -560,7 +560,7 @@ const AboutAppliedSciencesDepartment = () => {
               className="font-bold leading-tight mb-6"
               style={{
                 fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)",
-                color: "#001045",
+                color: "#0A0D3A",
                 letterSpacing: "-0.01em",
               }}
             >
@@ -570,7 +570,7 @@ const AboutAppliedSciencesDepartment = () => {
                 Poornima Institute of Engineering and Technology (PIET), Jaipur
               </span>
             </h3>
-            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#010D3E", opacity: 0.72 }}>
+            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#090B26", opacity: 0.72 }}>
               <p>
                 The Department of Applied Sciences at Poornima Institute of Engineering and Technology (PIET), Jaipur, plays a pivotal role in strengthening the scientific, mathematical, and analytical foundations of engineering and technology education. The department comprises highly qualified and experienced faculty members from Mathematics, Physics, Chemistry, and allied disciplines who actively contribute to teaching, research, innovation, consultancy, and interdisciplinary collaborations.
               </p>
@@ -588,8 +588,8 @@ const AboutAppliedSciencesDepartment = () => {
             <div
               className="rounded-2xl overflow-hidden w-full space-y-4"
               style={{
-                background: "rgba(0,30,128,0.02)",
-                border: "1px solid rgba(0,30,128,0.06)",
+                background: "rgba(72,73,248,0.02)",
+                border: "1px solid rgba(72,73,248,0.06)",
                 padding: "0.75rem",
               }}
             >
@@ -603,20 +603,20 @@ const AboutAppliedSciencesDepartment = () => {
           {/* Research Areas Card */}
           <motion.div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#001045" }}>
+            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
               Major Research Areas
             </h3>
-            <div className="h-px w-16 bg-[#4fc3f7] mb-6" />
+            <div className="h-px w-16 bg-[#ABC4FF] mb-6" />
             <ul className="grid grid-cols-1 gap-3.5">
               {researchAreas.map((ra, i) => (
-                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#010D3E", opacity: 0.8 }}>
-                  <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#4fc3f7]" />
+                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#090B26", opacity: 0.8 }}>
+                  <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#ABC4FF]" />
                   {ra}
                 </li>
               ))}
@@ -626,31 +626,31 @@ const AboutAppliedSciencesDepartment = () => {
           {/* Vision & Mission Card */}
           <motion.div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
             <div className="space-y-4">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#001045" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
                 Vision of the Department
               </h3>
-              <div className="h-px w-16 bg-[#a78bfa]" />
-              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#010D3E", opacity: 0.72 }}>
+              <div className="h-px w-16 bg-[#DDF344]" />
+              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#090B26", opacity: 0.72 }}>
                 &ldquo;To create knowledge-based society with scientific temper through cutting-edge technologies, innovative research and to become a valuable resource for enriching mankind.&rdquo;
               </p>
             </div>
 
             <div className="space-y-4 pt-4 border-t border-slate-100">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#001045" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
                 Mission of the Department
               </h3>
-              <div className="h-px w-16 bg-[#a78bfa]" />
+              <div className="h-px w-16 bg-[#DDF344]" />
               <ul className="space-y-3">
                 {deptMissionItems.map((item, i) => (
-                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#010D3E", opacity: 0.8 }}>
-                    <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#a78bfa]" />
+                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                    <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#DDF344]" />
                     {item}
                   </li>
                 ))}
@@ -666,32 +666,32 @@ const AboutAppliedSciencesDepartment = () => {
 // HostCitySection Component
 const reasons = [
   {
-    icon: <FaTrain className="w-5 h-5 text-[#4fc3f7]" />,
+    icon: <FaTrain className="w-5 h-5 text-[#ABC4FF]" />,
     title: "Excellent Connectivity",
     desc: "Seamless air, rail, and road network connecting Jaipur to major Indian cities."
   },
   {
-    icon: <FaPlane className="w-5 h-5 text-[#a78bfa]" />,
+    icon: <FaPlane className="w-5 h-5 text-[#DDF344]" />,
     title: "International Airport Access",
     desc: "Direct flight connectivity to international hubs and national destinations."
   },
   {
-    icon: <FaHotel className="w-5 h-5 text-[#4fc3f7]" />,
+    icon: <FaHotel className="w-5 h-5 text-[#ABC4FF]" />,
     title: "Modern Conference Venues",
     desc: "Equipped with state-of-the-art convention centers and premium business hotels."
   },
   {
-    icon: <FaShieldAlt className="w-5 h-5 text-[#a78bfa]" />,
+    icon: <FaShieldAlt className="w-5 h-5 text-[#DDF344]" />,
     title: "Safe & Welcoming Environment",
     desc: "Renowned for its safety, hospitality, and traditional values of guest service."
   },
   {
-    icon: <FaMapMarkedAlt className="w-5 h-5 text-[#4fc3f7]" />,
+    icon: <FaMapMarkedAlt className="w-5 h-5 text-[#ABC4FF]" />,
     title: "Rich Heritage Experience",
     desc: "Vibrant local bazaars, historic forts, palaces, and UNESCO heritage architecture."
   },
   {
-    icon: <FaDollarSign className="w-5 h-5 text-[#a78bfa]" />,
+    icon: <FaDollarSign className="w-5 h-5 text-[#DDF344]" />,
     title: "Affordable Stays & Travel",
     desc: "Wide range of budget-friendly accommodation and transit systems for participants."
   }
@@ -722,14 +722,14 @@ const HostCitySection = () => {
   return (
     <section
       className="relative w-full overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #eaefff 0%, #f4f7ff 50%, #ffffff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #FDFDF6 0%, #FDFDF6 50%, #ffffff 100%)" }}
     >
       {/* Subtle grid background */}
       <div 
         aria-hidden="true" 
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
@@ -739,7 +739,7 @@ const HostCitySection = () => {
         {/* Jaipur Intro */}
         <motion.div
           className="rounded-2xl p-7 md:p-10"
-          style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
           variants={fadeInUpVariants}
           initial="hidden"
           whileInView="visible"
@@ -747,8 +747,8 @@ const HostCitySection = () => {
         >
           <div className="flex flex-col lg:flex-row gap-10 items-center">
             <div className="flex-1">
-              <span className="text-[#001E80]/70 text-xs font-semibold tracking-[0.2em] uppercase block mb-3">Host City</span>
-              <h3 className="font-bold text-2xl sm:text-3xl md:text-4xl text-[#001045] mb-6">
+              <span className="text-[#4849F8]/70 text-xs font-semibold tracking-[0.2em] uppercase block mb-3">Host City</span>
+              <h3 className="font-bold text-2xl sm:text-3xl md:text-4xl text-[#0A0D3A] mb-6">
                 Explore Jaipur &ndash; The Pink City
               </h3>
               <div className="text-sm md:text-base leading-relaxed text-justify space-y-4 text-slate-700">
@@ -763,7 +763,7 @@ const HostCitySection = () => {
             
             {/* Visual element / frame for Jaipur info */}
             <div className="w-full lg:w-[40%] flex justify-center">
-              <div className="bg-gradient-to-br from-[#001E80] to-[#183EC2] text-white p-8 rounded-2xl shadow-xl w-full text-center relative overflow-hidden">
+              <div className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white p-8 rounded-2xl shadow-xl w-full text-center relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-10 -mt-10" />
                 <h4 className="text-xl font-bold mb-3">UNESCO Heritage</h4>
                 <p className="text-sm text-white/80 leading-relaxed mb-6">
@@ -780,7 +780,7 @@ const HostCitySection = () => {
         {/* Why Jaipur is Ideal Venue */}
         <div className="space-y-8">
           <div className="text-center max-w-2xl mx-auto">
-            <h3 className="font-bold text-xl md:text-3xl text-[#001045] mb-3">
+            <h3 className="font-bold text-xl md:text-3xl text-[#0A0D3A] mb-3">
               Why Jaipur is an Ideal Venue for ICCMIS-2026
             </h3>
             <p className="text-sm text-slate-500">
@@ -792,7 +792,7 @@ const HostCitySection = () => {
             {reasons.map((r, i) => (
               <motion.div
                 key={i}
-                className="bg-white rounded-2xl p-6 border border-[#001E80]/5 hover:border-[#001E80]/15 hover:shadow-lg transition-all duration-300"
+                className="bg-white rounded-2xl p-6 border border-[#4849F8]/5 hover:border-[#4849F8]/15 hover:shadow-lg transition-all duration-300"
                 variants={fadeInUpVariants}
                 initial="hidden"
                 whileInView="visible"
@@ -802,7 +802,7 @@ const HostCitySection = () => {
                 <div className="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center mb-4">
                   {r.icon}
                 </div>
-                <h4 className="font-bold text-base text-[#001045] mb-2">{r.title}</h4>
+                <h4 className="font-bold text-base text-[#0A0D3A] mb-2">{r.title}</h4>
                 <p className="text-xs md:text-sm text-slate-600 leading-relaxed">{r.desc}</p>
               </motion.div>
             ))}
@@ -812,7 +812,7 @@ const HostCitySection = () => {
         {/* Major Attractions */}
         <div className="space-y-8">
           <div className="text-center max-w-2xl mx-auto">
-            <h3 className="font-bold text-xl md:text-3xl text-[#001045] mb-3">
+            <h3 className="font-bold text-xl md:text-3xl text-[#0A0D3A] mb-3">
               Major Attractions in Jaipur
             </h3>
             <p className="text-sm text-slate-500">
@@ -830,8 +830,8 @@ const HostCitySection = () => {
                 whileInView="visible"
                 viewport={{ once: true }}
               >
-                <div className="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-[#4fc3f7] to-[#a78bfa]" />
-                <h4 className="font-bold text-lg text-[#001045] mb-2">{a.name}</h4>
+                <div className="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-[#ABC4FF] to-[#DDF344]" />
+                <h4 className="font-bold text-lg text-[#0A0D3A] mb-2">{a.name}</h4>
                 <p className="text-sm text-slate-600 leading-relaxed">{a.desc}</p>
               </motion.div>
             ))}

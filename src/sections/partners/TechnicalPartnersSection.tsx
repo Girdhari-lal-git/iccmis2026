@@ -57,7 +57,7 @@ export const TechnicalPartnersSection = () => {
     <section 
       className="py-16 md:py-24 relative overflow-hidden"
       style={{
-        background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)",
+        background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)",
       }}
     >
       {/* Grid texture */}
@@ -65,7 +65,7 @@ export const TechnicalPartnersSection = () => {
         aria-hidden="true" 
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#001E80 1px, transparent 1px), linear-gradient(90deg, #001E80 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
@@ -73,11 +73,11 @@ export const TechnicalPartnersSection = () => {
       <div className="container relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-16 px-4">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#001E80] to-[#001045]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
               Technical Partners
             </span>
           </h2>
-          <p className="text-lg text-[#010D3E]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+          <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
             Leading professional organizations that provide technical expertise and support for advancing research standards in our field.
           </p>
         </div>
@@ -86,7 +86,7 @@ export const TechnicalPartnersSection = () => {
           {technicalPartners.map((partner, index) => (
             <motion.div
               key={partner.id}
-              className="group bg-white rounded-3xl border border-[#001E80]/5 overflow-hidden transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(0,30,128,0.08)] hover:-translate-y-2 hover:border-[#001E80]/15"
+              className="group bg-white rounded-3xl border border-[#4849F8]/5 overflow-hidden transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] hover:-translate-y-2 hover:border-[#4849F8]/15"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -97,7 +97,7 @@ export const TechnicalPartnersSection = () => {
                 <div className="md:w-80 flex-shrink-0 p-8 flex items-center justify-center bg-gradient-to-br from-[#F8FAFF] to-[#E6ECFF]">
                   <div className="relative">
                     <div className={twMerge(
-                      "rounded-2xl overflow-hidden border-4 border-[#001E80]/5 shadow-md bg-white p-2 flex items-center justify-center transition-colors duration-300 group-hover:border-[#001E80]/20",
+                      "rounded-2xl overflow-hidden border-4 border-[#4849F8]/5 shadow-md bg-white p-2 flex items-center justify-center transition-colors duration-300 group-hover:border-[#4849F8]/20",
                       index === 1 ? "w-72 h-40" : "w-32 h-32"
                     )}>
                       <Image
@@ -108,7 +108,7 @@ export const TechnicalPartnersSection = () => {
                         className="w-full h-full object-contain"
                       />
                     </div>
-                    <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#001E80] rounded-full flex items-center justify-center z-10">
+                    <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#4849F8] rounded-full flex items-center justify-center z-10">
                       <FaUniversity className="w-4 h-4 text-white" />
                     </div>
                   </div>
@@ -118,11 +118,11 @@ export const TechnicalPartnersSection = () => {
                 <div className="flex-1 p-8">
                   <div className="flex items-start justify-between mb-4">
                     <div>
-                      <h3 className="text-2xl font-bold text-[#010D3E] mb-2">{partner.name}</h3>
-                      <p className="text-base text-[#001E80] font-medium">{partner.bio}</p>
+                      <h3 className="text-2xl font-bold text-[#090B26] mb-2">{partner.name}</h3>
+                      <p className="text-base text-[#4849F8] font-medium">{partner.bio}</p>
                     </div>
                   </div>
-                  <p className="text-base text-[#010D3E]/80 leading-relaxed mb-6">
+                  <p className="text-base text-[#090B26]/80 leading-relaxed mb-6">
                     {partner.description}
                   </p>
                   {partner.website && partner.website !== "#" && (
@@ -130,7 +130,7 @@ export const TechnicalPartnersSection = () => {
                       href={partner.website}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center text-[#001E80] hover:text-[#010D3E] font-medium transition-colors group"
+                      className="inline-flex items-center text-[#4849F8] hover:text-[#090B26] font-medium transition-colors group"
                       whileHover={{ x: 5 }}
                     >
                       Visit Website

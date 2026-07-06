@@ -97,7 +97,7 @@ export const PartnersSection = () => {
   return (
     <section
       className="relative w-full py-10 overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)" }}
     >
       {/* Subtle navy grid */}
       <div
@@ -105,7 +105,7 @@ export const PartnersSection = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.05]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(0,30,128,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(0,30,128,0.5) 1px, transparent 1px)",
+            "linear-gradient(rgba(72,73,248,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.5) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -122,9 +122,9 @@ export const PartnersSection = () => {
           <span
             className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-4"
             style={{
-              background: "linear-gradient(135deg, rgba(0,30,128,0.07), rgba(79,195,247,0.10))",
-              border: "1px solid rgba(0,30,128,0.18)",
-              color: "#001E80",
+              background: "linear-gradient(135deg, rgba(72,73,248,0.07), rgba(171,196,255,0.10))",
+              border: "1px solid rgba(72,73,248,0.18)",
+              color: "#4849F8",
             }}
           >
             Partners & Supporters
@@ -134,7 +134,7 @@ export const PartnersSection = () => {
             className="font-bold leading-tight mt-3"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
-              background: "linear-gradient(135deg, #001045 30%, #0038c8 70%, #4fc3f7 100%)",
+              background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -146,14 +146,14 @@ export const PartnersSection = () => {
 
           <p
             className="mt-3 mx-auto text-base sm:text-lg"
-            style={{ color: "#010D3E", opacity: 0.6, maxWidth: "38rem", lineHeight: 1.75 }}
+            style={{ color: "#090B26", opacity: 0.6, maxWidth: "38rem", lineHeight: 1.75 }}
           >
             ICCMIS-2026 is proudly supported by leading academic and industry partners dedicated to advancing research and innovation.
           </p>
 
           <div
             className="mx-auto mt-5 h-px w-20"
-            style={{ background: "linear-gradient(90deg,#4fc3f7,#a78bfa)" }}
+            style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }}
           />
         </div>
 
@@ -162,8 +162,8 @@ export const PartnersSection = () => {
           <div
             className="inline-flex rounded-xl p-1 gap-1"
             style={{
-              background: "rgba(0,30,128,0.06)",
-              border: "1px solid rgba(0,30,128,0.12)",
+              background: "rgba(72,73,248,0.06)",
+              border: "1px solid rgba(72,73,248,0.12)",
             }}
           >
             {tabs.map((tab) => {
@@ -174,17 +174,17 @@ export const PartnersSection = () => {
                   onClick={() => setActiveTab(tab.key)}
                   className="relative px-4 sm:px-5 py-2 text-xs sm:text-sm font-semibold rounded-lg transition-all duration-200 tracking-wide"
                   style={{
-                    color: isActive ? "#001045" : "#010D3E",
+                    color: isActive ? "#0A0D3A" : "#090B26",
                     opacity: isActive ? 1 : 0.5,
                     background: isActive ? "#ffffff" : "transparent",
-                    boxShadow: isActive ? "0 1px 8px rgba(0,30,128,0.12)" : "none",
+                    boxShadow: isActive ? "0 1px 8px rgba(72,73,248,0.12)" : "none",
                   }}
                 >
                   {isActive && (
                     <motion.span
                       layoutId="tab-pill"
                       className="absolute inset-0 rounded-lg"
-                      style={{ background: "#ffffff", boxShadow: "0 1px 8px rgba(0,30,128,0.12)" }}
+                      style={{ background: "#ffffff", boxShadow: "0 1px 8px rgba(72,73,248,0.12)" }}
                       transition={{ type: "spring", stiffness: 380, damping: 32 }}
                     />
                   )}
@@ -213,16 +213,16 @@ export const PartnersSection = () => {
                 className="group flex flex-col bg-white rounded-2xl overflow-hidden transition-all duration-200"
                 style={{
                   width: "clamp(240px, 28vw, 300px)",
-                  border: "1px solid rgba(0,30,128,0.09)",
-                  boxShadow: "0 2px 18px rgba(0,30,128,0.07)",
+                  border: "1px solid rgba(72,73,248,0.09)",
+                  boxShadow: "0 2px 18px rgba(72,73,248,0.07)",
                 }}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(79,195,247,0.45)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 6px 28px rgba(79,195,247,0.18)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(171,196,255,0.45)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 6px 28px rgba(171,196,255,0.18)";
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(0,30,128,0.09)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 18px rgba(0,30,128,0.07)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.09)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 18px rgba(72,73,248,0.07)";
                 }}
               >
                 {/* Logo area */}
@@ -243,20 +243,20 @@ export const PartnersSection = () => {
                 {/* Divider */}
                 <div
                   className="h-px w-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                  style={{ background: "linear-gradient(90deg, transparent, #4fc3f7, transparent)" }}
+                  style={{ background: "linear-gradient(90deg, transparent, #ABC4FF, transparent)" }}
                 />
 
                 {/* Content */}
                 <div className="flex flex-col gap-2 p-5 flex-grow">
                   <h3
                     className="font-bold text-base text-center leading-snug"
-                    style={{ color: "#001045" }}
+                    style={{ color: "#0A0D3A" }}
                   >
                     {partner.name}
                   </h3>
                   <p
                     className="text-xs text-center leading-relaxed"
-                    style={{ color: "#010D3E", opacity: 0.62 }}
+                    style={{ color: "#090B26", opacity: 0.62 }}
                   >
                     {partner.bio}
                   </p>
@@ -266,12 +266,12 @@ export const PartnersSection = () => {
                     <span
                       className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-semibold tracking-wider uppercase"
                       style={{
-                        background: "rgba(0,30,128,0.06)",
-                        border: "1px solid rgba(0,30,128,0.12)",
-                        color: "#001E80",
+                        background: "rgba(72,73,248,0.06)",
+                        border: "1px solid rgba(72,73,248,0.12)",
+                        color: "#4849F8",
                       }}
                     >
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#4fc3f7]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
                       ICCMIS-2026
                     </span>
                   </div>

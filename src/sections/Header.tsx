@@ -60,7 +60,7 @@ export const Header = () => {
             }`}
         >
           {active && (
-            <span className="h-1.5 w-1.5 rounded-full bg-[#4fc3f7] inline-block flex-shrink-0" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF] inline-block flex-shrink-0" />
           )}
           {children}
         </a>
@@ -74,7 +74,7 @@ export const Header = () => {
       >
         {children}
         <span
-          className={`absolute -bottom-1 left-0 h-[2px] rounded-full bg-gradient-to-r from-[#4fc3f7] to-[#a78bfa] transition-all duration-300 ${active ? "w-full" : "w-0 group-hover:w-full"
+          className={`absolute -bottom-1 left-0 h-[2px] rounded-full bg-gradient-to-r from-[#ABC4FF] to-[#DDF344] transition-all duration-300 ${active ? "w-full" : "w-0 group-hover:w-full"
             }`}
         />
       </a>
@@ -96,7 +96,7 @@ export const Header = () => {
         .nav-animate { animation: slideDown 0.22s ease forwards; }
         .mobile-link-animate { animation: fadeInLeft 0.2s ease forwards; }
         .register-glow:hover {
-          box-shadow: 0 0 18px 2px rgba(79,195,247,0.35);
+          box-shadow: 0 0 18px 2px rgba(171,196,255,0.35);
         }
         .header-blur {
           backdrop-filter: blur(18px) saturate(180%);
@@ -106,12 +106,12 @@ export const Header = () => {
 
       <header
         className={`sticky top-0 z-50 w-full transition-all duration-300 ${isScrolled
-          ? "header-blur bg-[#001045]/60 border-b border-white/15 shadow-[0_8px_32px_rgba(0,16,69,0.25)]"
-          : "bg-[#001E80] border-b border-white/10"
+          ? "header-blur bg-[#0A0D3A]/60 border-b border-white/15 shadow-[0_8px_32px_rgba(10,13,58,0.25)]"
+          : "bg-[#4849F8] border-b border-white/10"
           }`}
       >
         {/* Subtle top accent line */}
-        <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-[#4fc3f7]/60 to-transparent" />
+        <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-[#ABC4FF]/60 to-transparent" />
 
         <div className="px-4 md:px-8 lg:px-12 min-[1350px]:px-20 py-3">
           {/* Main Navigation Row */}
@@ -130,7 +130,7 @@ export const Header = () => {
             <div className="flex items-center justify-center">
               <a
                 href="/"
-                className="flex-shrink-0 bg-white/95 hover:bg-white text-[#001E80] px-3 py-2 rounded-xl font-medium inline-flex items-center justify-center transition-all duration-200 hover:scale-[1.03] hover:shadow-md"
+                className="flex-shrink-0 bg-white/95 hover:bg-white text-[#4849F8] px-3 py-2 rounded-xl font-medium inline-flex items-center justify-center transition-all duration-200 hover:scale-[1.03] hover:shadow-md"
                 style={{ minWidth: 140, minHeight: 46 }}
               >
                 <Image
@@ -158,7 +158,7 @@ export const Header = () => {
                   href="/registration"
                   className="register-glow inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
                   style={{
-                    background: "#4fc3f7",
+                    background: "#ABC4FF",
                     color: "white",
                   }}
                 >
@@ -179,7 +179,7 @@ export const Header = () => {
             {/* Center Logo */}
             <a
               href="/"
-              className="flex-shrink-0 bg-white/95 hover:bg-white text-[#001E80] px-2.5 py-1.5 rounded-xl font-medium inline-flex items-center justify-center transition-all duration-200 hover:scale-[1.02] hover:shadow-sm"
+              className="flex-shrink-0 bg-white/95 hover:bg-white text-[#4849F8] px-2.5 py-1.5 rounded-xl font-medium inline-flex items-center justify-center transition-all duration-200 hover:scale-[1.02] hover:shadow-sm"
               style={{ minWidth: 120, minHeight: 38 }}
             >
               <Image
@@ -243,8 +243,8 @@ export const Header = () => {
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="register-glow inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200"
                   style={{
-                    background: "linear-gradient(135deg, #4fc3f7 0%, #a78bfa 100%)",
-                    color: "#001045",
+                    background: "linear-gradient(135deg, #ABC4FF 0%, #DDF344 100%)",
+                    color: "#0A0D3A",
                   }}
                 >
                   Register Now

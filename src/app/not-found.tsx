@@ -5,15 +5,15 @@ import { FaHome, FaFileAlt, FaUsers, FaEnvelope } from "react-icons/fa";
 export default function NotFound() {
   return (
     <div>
-      
+
       <section className="py-20 bg-white">
         <div className="container">
           <div className="max-w-2xl mx-auto text-center">
             {/* 404 Header */}
             <div className="mb-8">
-              <h1 className="text-6xl font-bold text-[#001E80] mb-4">404</h1>
-              <h2 className="text-2xl font-semibold text-[#010D3E] mb-4">Page Not Found</h2>
-              <p className="text-[#010D3E]/70 text-lg">
+              <h1 className="text-6xl font-bold text-[#4849F8] mb-4">404</h1>
+              <h2 className="text-2xl font-semibold text-[#090B26] mb-4">Page Not Found</h2>
+              <p className="text-[#090B26]/70 text-lg">
                 The page you&apos;re looking for doesn&apos;t exist. Let us help you find what you need.
               </p>
             </div>
@@ -22,7 +22,7 @@ export default function NotFound() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
               <motion.a
                 href="/"
-                className="bg-gradient-to-br from-[#001E80] to-[#183EC2] text-white p-6 rounded-xl hover:shadow-lg transition-all group"
+                className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white p-6 rounded-xl hover:shadow-lg transition-all group"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
@@ -64,7 +64,7 @@ export default function NotFound() {
             {/* Back Button */}
             <motion.button
               onClick={() => window.history.back()}
-              className="bg-white text-[#001E80] border-2 border-[#001E80] px-6 py-3 rounded-lg font-semibold hover:bg-[#F8FAFF] transition-all"
+              className="bg-white text-[#4849F8] border-2 border-[#4849F8] px-6 py-3 rounded-lg font-semibold hover:bg-[#F8FAFF] transition-all"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >

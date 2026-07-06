@@ -69,10 +69,10 @@ export const AccountDetails = () => {
             className="text-center mb-12"
             variants={itemVariants}
           >
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#010D3E] mb-4">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#090B26] mb-4">
               Account Details
             </h2>
-            <p className="text-[#010D3E]/80 text-lg max-w-3xl mx-auto">
+            <p className="text-[#090B26]/80 text-lg max-w-3xl mx-auto">
               Use the following bank account details to make your conference registration payment
             </p>
           </motion.div>
@@ -88,12 +88,12 @@ export const AccountDetails = () => {
                 className="bg-gradient-to-br from-white to-[#F8FAFF] rounded-2xl p-6 shadow-[0_7px_14px_#EAEAEA] border border-[#F1F1F1] hover:shadow-[0_15px_30px_rgba(0,0,0,0.1)] transition-all duration-300"
               >
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 bg-[#001E80]/10 rounded-xl flex items-center justify-center">
-                    <detail.icon className="w-6 h-6 text-[#001E80]" />
+                  <div className="flex-shrink-0 w-12 h-12 bg-[#4849F8]/10 rounded-xl flex items-center justify-center">
+                    <detail.icon className="w-6 h-6 text-[#4849F8]" />
                   </div>
                   <div className="flex-grow">
-                    <h4 className="font-semibold text-[#010D3E] mb-2">{detail.label}</h4>
-                    <p className="text-[#001E80] font-mono text-sm sm:text-base break-all">
+                    <h4 className="font-semibold text-[#090B26] mb-2">{detail.label}</h4>
+                    <p className="text-[#4849F8] font-mono text-sm sm:text-base break-all">
                       {detail.value}
                     </p>
                   </div>
@@ -103,7 +103,7 @@ export const AccountDetails = () => {
 
           {/* Payment Instructions */}
           <motion.div 
-            className="bg-gradient-to-br from-[#001E80] to-[#183EC2] rounded-2xl p-6 sm:p-8 text-white mb-8"
+            className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] rounded-2xl p-6 sm:p-8 text-white mb-8"
             variants={itemVariants}
           >
             <h3 className="text-xl font-semibold mb-4 flex items-center gap-3">

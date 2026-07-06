@@ -74,7 +74,7 @@ export const Hero = () => {
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(to top, rgba(0,10,45,0.96) 0%, rgba(0,16,69,0.80) 35%, rgba(0,20,80,0.40) 65%, rgba(0,0,0,0.25) 100%)",
+              "linear-gradient(to top, rgba(7,9,36,0.96) 0%, rgba(10,13,58,0.80) 35%, rgba(0,20,80,0.40) 65%, rgba(0,0,0,0.25) 100%)",
           }}
         />
         {/* Side vignette */}
@@ -113,9 +113,9 @@ export const Hero = () => {
             <span
               className="px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase"
               style={{
-                background: "linear-gradient(135deg, rgba(79,195,247,0.4), rgba(167,139,250,0.4))",
-                border: "1px solid rgba(79,195,247,0.4)",
-                color: "#7ed6f7",
+                background: "linear-gradient(135deg, rgba(171,196,255,0.4), rgba(221,243,68,0.4))",
+                border: "1px solid rgba(171,196,255,0.4)",
+                color: "#ABC4FF",
               }}
             >
               1st Edition · 30–31 October 2026
@@ -138,7 +138,7 @@ export const Hero = () => {
             className="font-bold leading-none tracking-tight mb-4 text-center"
             style={{
               fontSize: "clamp(3rem, 8vw, 5.5rem)",
-              background: "linear-gradient(135deg, #ffffff 30%, #7ed6f7 65%, #c4b5fd 100%)",
+              background: "linear-gradient(135deg, #ffffff 30%, #ABC4FF 65%, #DDF344 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -180,9 +180,9 @@ export const Hero = () => {
               href="/registration"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm tracking-tight transition-all duration-200 hover:scale-[1.04] hover:shadow-xl active:scale-95"
               style={{
-                background: "#4fc3f7",
+                background: "#ABC4FF",
                 color: "white",
-                boxShadow: "0 4px 20px rgba(79,195,247,0.3)",
+                boxShadow: "0 4px 20px rgba(171,196,255,0.3)",
               }}
             >
               Register Now
@@ -225,7 +225,7 @@ export const Hero = () => {
                   minWidth: 82,
                 }}
               >
-                <span className="font-bold text-base" style={{ color: "#7ed6f7" }}>{s.value}</span>
+                <span className="font-bold text-base" style={{ color: "#ABC4FF" }}>{s.value}</span>
                 <span className="text-[10px] uppercase tracking-[0.14em] mt-0.5" style={{ color: "rgba(255,255,255,0.4)" }}>{s.label}</span>
               </div>
             ))}
@@ -245,7 +245,7 @@ export const Hero = () => {
               width: i === current ? 24 : 7,
               height: 7,
               background: i === current
-                ? "linear-gradient(90deg,#4fc3f7,#a78bfa)"
+                ? "linear-gradient(90deg,#ABC4FF,#DDF344)"
                 : "rgba(255,255,255,0.35)",
             }}
           />

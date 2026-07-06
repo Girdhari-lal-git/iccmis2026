@@ -39,9 +39,9 @@ const socialLinks = [
 
 export const Footer = () => {
   return (
-    <footer className="relative w-full overflow-hidden" style={{ background: "linear-gradient(180deg, #001045 0%, #000b2e 100%)" }}>
+    <footer className="relative w-full overflow-hidden" style={{ background: "linear-gradient(180deg, #0A0D3A 0%, #070924 100%)" }}>
       {/* Top gradient separator matching navbar */}
-      <div className="h-[2px] w-full" style={{ background: "linear-gradient(90deg, transparent, rgba(79,195,247,0.6), rgba(167,139,250,0.6), transparent)" }} />
+      <div className="h-[2px] w-full" style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.6), transparent)" }} />
 
       {/* Subtle grid bg */}
       <div
@@ -49,14 +49,14 @@ export const Footer = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(79,195,247,1) 1px, transparent 1px), linear-gradient(90deg, rgba(79,195,247,1) 1px, transparent 1px)",
+            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
           backgroundSize: "40px 40px",
         }}
       />
 
       {/* Glow blobs */}
-      <div aria-hidden className="pointer-events-none absolute -top-24 -left-24 h-72 w-72 rounded-full opacity-10" style={{ background: "radial-gradient(circle, #4fc3f7, transparent 70%)" }} />
-      <div aria-hidden className="pointer-events-none absolute -bottom-16 right-0 h-64 w-64 rounded-full opacity-10" style={{ background: "radial-gradient(circle, #a78bfa, transparent 70%)" }} />
+      <div aria-hidden className="pointer-events-none absolute -top-24 -left-24 h-72 w-72 rounded-full opacity-10" style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }} />
+      <div aria-hidden className="pointer-events-none absolute -bottom-16 right-0 h-64 w-64 rounded-full opacity-10" style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }} />
 
       <div className="relative z-10 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 pt-12 pb-6">
 
@@ -86,7 +86,7 @@ export const Footer = () => {
                   rel="noopener noreferrer"
                   className="h-9 w-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110"
                   style={{ background: "rgba(255,255,255,0.07)", border: "1px solid rgba(255,255,255,0.1)" }}
-                  onMouseEnter={(e) => (e.currentTarget.style.background = "rgba(79,195,247,0.15)")}
+                  onMouseEnter={(e) => (e.currentTarget.style.background = "rgba(171,196,255,0.15)")}
                   onMouseLeave={(e) => (e.currentTarget.style.background = "rgba(255,255,255,0.07)")}
                 >
                   <Image src={s.icon} alt={s.label} width={18} height={18} className="invert opacity-80" />
@@ -97,7 +97,7 @@ export const Footer = () => {
 
           {/* Col 2 – Navigation */}
           <div className="space-y-4">
-            <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#4fc3f7" }}>
+            <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#ABC4FF" }}>
               Navigation
             </h3>
             <nav className="flex flex-col gap-2.5">
@@ -107,7 +107,7 @@ export const Footer = () => {
                   href={l.href}
                   className="group flex items-center gap-2 text-white/55 text-sm hover:text-white transition-colors duration-200"
                 >
-                  <span className="h-px w-3 rounded-full transition-all duration-300 group-hover:w-5" style={{ background: "linear-gradient(90deg,#4fc3f7,#a78bfa)" }} />
+                  <span className="h-px w-3 rounded-full transition-all duration-300 group-hover:w-5" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
                   {l.label}
                 </Link>
               ))}
@@ -116,7 +116,7 @@ export const Footer = () => {
 
           {/* Col 3 – Website */}
           <div className="space-y-4">
-            <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#a78bfa" }}>
+            <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#DDF344" }}>
               Website
             </h3>
             <nav className="flex flex-col gap-2.5">
@@ -129,7 +129,7 @@ export const Footer = () => {
                     rel="noopener noreferrer"
                     className="group flex items-center gap-2 text-white/55 text-sm hover:text-white transition-colors duration-200"
                   >
-                    <span className="h-px w-3 rounded-full transition-all duration-300 group-hover:w-5" style={{ background: "linear-gradient(90deg,#4fc3f7,#a78bfa)" }} />
+                    <span className="h-px w-3 rounded-full transition-all duration-300 group-hover:w-5" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
                     {l.label}
                   </a>
                 ) : (
@@ -138,7 +138,7 @@ export const Footer = () => {
                     href={l.href}
                     className="group flex items-center gap-2 text-white/55 text-sm hover:text-white transition-colors duration-200"
                   >
-                    <span className="h-px w-3 rounded-full transition-all duration-300 group-hover:w-5" style={{ background: "linear-gradient(90deg,#4fc3f7,#a78bfa)" }} />
+                    <span className="h-px w-3 rounded-full transition-all duration-300 group-hover:w-5" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
                     {l.label}
                   </Link>
                 )
@@ -148,7 +148,7 @@ export const Footer = () => {
 
           {/* Col 4 – Organizers */}
           <div className="space-y-4">
-            <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#4fc3f7" }}>
+            <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#ABC4FF" }}>
               Organizers
             </h3>
             <div className="grid grid-cols-2 gap-3">
@@ -177,12 +177,12 @@ export const Footer = () => {
               href="/registration"
               className="mt-2 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 hover:scale-[1.04] hover:shadow-lg w-full justify-center"
               style={{
-                background: "#4fc3f7",
+                background: "#ABC4FF",
                 color: "white",
-                boxShadow: "0 0 0 0 rgba(79,195,247,0)",
+                boxShadow: "0 0 0 0 rgba(171,196,255,0)",
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.boxShadow = "0 0 18px 2px rgba(79,195,247,0.35)")}
-              onMouseLeave={(e) => (e.currentTarget.style.boxShadow = "0 0 0 0 rgba(79,195,247,0)")}
+              onMouseEnter={(e) => (e.currentTarget.style.boxShadow = "0 0 18px 2px rgba(171,196,255,0.35)")}
+              onMouseLeave={(e) => (e.currentTarget.style.boxShadow = "0 0 0 0 rgba(171,196,255,0)")}
             >
               Register Now →
             </Link>
@@ -211,7 +211,7 @@ export const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
               className="font-medium transition-colors duration-200 hover:text-white"
-              style={{ color: "#4fc3f7" }}
+              style={{ color: "#ABC4FF" }}
             >
               @imron88
             </a>

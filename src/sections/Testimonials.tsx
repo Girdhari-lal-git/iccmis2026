@@ -90,18 +90,18 @@ const TestimonialsColumn = (props: {
             <React.Fragment key={index}>
               {props.testimonials.map(({ text, imageSrc, name, username }) => (
                 <div className="card p-8 min-w-[300px]" key={username}>
-                  <div className="text-lg md:text-xl text-[#010D3E]/90 leading-relaxed font-medium">&quot;{text}&quot;</div>
+                  <div className="text-lg md:text-xl text-[#090B26]/90 leading-relaxed font-medium">&quot;{text}&quot;</div>
                   <div className="flex items-center gap-4 mt-6">
                     <Image
                       width={56}
                       height={56}
                       src={imageSrc}
                       alt={name}
-                      className="h-14 w-14 rounded-full border-2 border-[#001E80]/10 shadow-sm"
+                      className="h-14 w-14 rounded-full border-2 border-[#4849F8]/10 shadow-sm"
                     />
                     <div className="flex flex-col">
-                      <div className="font-bold text-lg tracking-tight leading-tight text-[#010D3E]">{name}</div>
-                      <div className="text-base text-[#010D3E]/60 font-medium tracking-tight">{username}</div>
+                      <div className="font-bold text-lg tracking-tight leading-tight text-[#090B26]">{name}</div>
+                      <div className="text-base text-[#090B26]/60 font-medium tracking-tight">{username}</div>
                     </div>
                   </div>
                 </div>
@@ -116,7 +116,7 @@ const TestimonialsColumn = (props: {
 
 export const Testimonials = () => {
   return (
-    <section className="bg-gradient-to-b from-white to-[#EAEDF2] w-full py-10 md:py-24">
+    <section className="bg-gradient-to-b from-white to-[#FDFDF6] w-full py-10 md:py-24">
       <div className="w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24">
         <div className="section-heading w-full text-center">
           <h2 className="section-title mt-5">What our users say</h2>

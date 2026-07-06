@@ -9,7 +9,7 @@ const SpecialSessionHero = () => {
       className="relative w-full flex items-center justify-center overflow-hidden"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #000b2e 0%, #001045 55%, #001a70 100%)",
+        background: "linear-gradient(135deg, #070924 0%, #0A0D3A 55%, #001a70 100%)",
       }}
     >
       {/* Grid texture */}
@@ -18,7 +18,7 @@ const SpecialSessionHero = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(79,195,247,1) 1px, transparent 1px), linear-gradient(90deg, rgba(79,195,247,1) 1px, transparent 1px)",
+            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -27,18 +27,18 @@ const SpecialSessionHero = () => {
       <div
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.12]"
-        style={{ background: "radial-gradient(circle, #4fc3f7, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }}
       />
       <div
         aria-hidden
         className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.10]"
-        style={{ background: "radial-gradient(circle, #a78bfa, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }}
       />
 
       {/* Top accent line — matches navbar */}
       <div
         className="absolute top-0 left-0 right-0 h-[2px]"
-        style={{ background: "linear-gradient(90deg, transparent, rgba(79,195,247,0.6), rgba(167,139,250,0.5), transparent)" }}
+        style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.5), transparent)" }}
       />
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 py-20 sm:py-28">
@@ -53,12 +53,12 @@ const SpecialSessionHero = () => {
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase"
             style={{
-              background: "linear-gradient(135deg, rgba(79,195,247,0.18), rgba(167,139,250,0.18))",
-              border: "1px solid rgba(79,195,247,0.4)",
-              color: "#7ed6f7",
+              background: "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))",
+              border: "1px solid rgba(171,196,255,0.4)",
+              color: "#ABC4FF",
             }}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#4fc3f7]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
             ICCMIS-2026 · 30–31 October 2026, Jaipur
           </motion.span>
 
@@ -68,7 +68,7 @@ const SpecialSessionHero = () => {
             className="font-bold leading-tight"
             style={{
               fontSize: "clamp(2.2rem, 6vw, 4.5rem)",
-              background: "linear-gradient(135deg, #ffffff 35%, #7ed6f7 65%, #c4b5fd 100%)",
+              background: "linear-gradient(135deg, #ffffff 35%, #ABC4FF 65%, #DDF344 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -99,26 +99,26 @@ const SpecialSessionHero = () => {
               download="Special_Session_Proposal_ICCMIS2026.docx"
               className="group inline-flex items-center gap-2.5 px-6 py-3 rounded-full font-semibold text-sm tracking-wide transition-all duration-300"
               style={{
-                background: "linear-gradient(135deg, rgba(79,195,247,0.18), rgba(167,139,250,0.18))",
-                border: "1px solid rgba(79,195,247,0.5)",
+                background: "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))",
+                border: "1px solid rgba(171,196,255,0.5)",
                 color: "#e0f4fd",
-                boxShadow: "0 0 18px rgba(79,195,247,0.15)",
+                boxShadow: "0 0 18px rgba(171,196,255,0.15)",
               }}
               onMouseEnter={e => {
                 (e.currentTarget as HTMLAnchorElement).style.background =
-                  "linear-gradient(135deg, rgba(79,195,247,0.32), rgba(167,139,250,0.28))";
+                  "linear-gradient(135deg, rgba(171,196,255,0.32), rgba(221,243,68,0.28))";
                 (e.currentTarget as HTMLAnchorElement).style.boxShadow =
-                  "0 0 28px rgba(79,195,247,0.30)";
+                  "0 0 28px rgba(171,196,255,0.30)";
                 (e.currentTarget as HTMLAnchorElement).style.borderColor =
-                  "rgba(79,195,247,0.85)";
+                  "rgba(171,196,255,0.85)";
               }}
               onMouseLeave={e => {
                 (e.currentTarget as HTMLAnchorElement).style.background =
-                  "linear-gradient(135deg, rgba(79,195,247,0.18), rgba(167,139,250,0.18))";
+                  "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))";
                 (e.currentTarget as HTMLAnchorElement).style.boxShadow =
-                  "0 0 18px rgba(79,195,247,0.15)";
+                  "0 0 18px rgba(171,196,255,0.15)";
                 (e.currentTarget as HTMLAnchorElement).style.borderColor =
-                  "rgba(79,195,247,0.5)";
+                  "rgba(171,196,255,0.5)";
               }}
             >
               {/* Download icon */}
@@ -133,7 +133,7 @@ const SpecialSessionHero = () => {
                 strokeLinecap="round"
                 strokeLinejoin="round"
                 className="transition-transform duration-300 group-hover:translate-y-0.5"
-                style={{ color: "#4fc3f7" }}
+                style={{ color: "#ABC4FF" }}
               >
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
                 <polyline points="7 10 12 15 17 10" />
@@ -161,9 +161,9 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
       <span
         className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-4"
         style={{
-          background: "linear-gradient(135deg, rgba(0,30,128,0.07), rgba(79,195,247,0.10))",
-          border: "1px solid rgba(0,30,128,0.18)",
-          color: "#001E80",
+          background: "linear-gradient(135deg, rgba(72,73,248,0.07), rgba(171,196,255,0.10))",
+          border: "1px solid rgba(72,73,248,0.18)",
+          color: "#4849F8",
         }}
       >
         {label}
@@ -172,7 +172,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         className="font-bold leading-tight mt-2"
         style={{
           fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-          background: "linear-gradient(135deg, #001045 30%, #0038c8 70%, #4fc3f7 100%)",
+          background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
           WebkitBackgroundClip: "text",
           WebkitTextFillColor: "transparent",
           backgroundClip: "text",
@@ -182,11 +182,11 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         {title}
       </h2>
       {desc && (
-        <p className="mt-3 mx-auto text-base" style={{ color: "#010D3E", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
+        <p className="mt-3 mx-auto text-base" style={{ color: "#090B26", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
           {desc}
         </p>
       )}
-      <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#4fc3f7,#a78bfa)" }} />
+      <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
     </div>
   );
 }
@@ -210,7 +210,7 @@ const SpecialSessionContent = () => {
   return (
     <div
       className="relative w-full overflow-hidden"
-      style={{ background: "linear-gradient(180deg, #ffffff 0%, #f4f7ff 50%, #eaefff 100%)" }}
+      style={{ background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)" }}
     >
       {/* Faint grid */}
       <div
@@ -218,7 +218,7 @@ const SpecialSessionContent = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.045]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(0,30,128,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(0,30,128,0.5) 1px, transparent 1px)",
+            "linear-gradient(rgba(72,73,248,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.5) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -230,7 +230,7 @@ const SpecialSessionContent = () => {
           <SectionHeading label="Focus Area" title="Special Session Proposals" />
           <div
             className="max-w-4xl mx-auto rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
           >
             <p className="text-sm md:text-base leading-relaxed text-justify text-slate-700">
               Special Session organization is highly encouraged. The goal of these sessions is to provide a forum for focused discussions on emerging topics, mathematical innovations, computational methodologies, or specialized intelligent applications.
@@ -249,10 +249,10 @@ const SpecialSessionContent = () => {
             {/* Requirements Card */}
             <div
               className="rounded-2xl p-7 md:p-8 space-y-6"
-              style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+              style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             >
-              <h3 className="font-bold text-lg mb-4 text-[#001045] flex items-center gap-2">
-                <FaUserTie className="text-[#001E80]" />
+              <h3 className="font-bold text-lg mb-4 text-[#0A0D3A] flex items-center gap-2">
+                <FaUserTie className="text-[#4849F8]" />
                 Organizer Requirements
               </h3>
               <ul className="space-y-4">
@@ -264,7 +264,7 @@ const SpecialSessionContent = () => {
                   "Organizers will be formally designated as Session Chairs / Co-Chairs in the proceedings and program booklet."
                 ].map((item, i) => (
                   <li key={i} className="flex gap-3 text-sm text-slate-600 leading-normal">
-                    <span className="h-1.5 w-1.5 rounded-full mt-1.5 bg-[#4fc3f7] flex-shrink-0" />
+                    <span className="h-1.5 w-1.5 rounded-full mt-1.5 bg-[#ABC4FF] flex-shrink-0" />
                     {item}
                   </li>
                 ))}
@@ -274,11 +274,11 @@ const SpecialSessionContent = () => {
             {/* Bank Details Card */}
             <div
               className="rounded-2xl p-7 md:p-8 space-y-5"
-              style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+              style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
             >
               <div className="flex items-center gap-3">
-                <FaUniversity className="w-5 h-5 text-[#001E80]" />
-                <h3 className="font-bold text-lg text-[#001045]">RTGS / Bank Details</h3>
+                <FaUniversity className="w-5 h-5 text-[#4849F8]" />
+                <h3 className="font-bold text-lg text-[#0A0D3A]">RTGS / Bank Details</h3>
               </div>
 
               <div className="rounded-xl overflow-hidden border border-slate-100">
@@ -289,7 +289,7 @@ const SpecialSessionContent = () => {
                         key={i}
                         className="border-b last:border-0 border-slate-100"
                         style={{
-                          background: i % 2 === 0 ? "rgba(0,30,128,0.01)" : "#ffffff",
+                          background: i % 2 === 0 ? "rgba(72,73,248,0.01)" : "#ffffff",
                         }}
                       >
                         <td className="py-2.5 px-3 font-semibold text-slate-600 whitespace-nowrap">
@@ -316,7 +316,7 @@ const SpecialSessionContent = () => {
           <SectionHeading label="Invited Papers" title="Selection of Invited Speakers" />
           <div
             className="max-w-4xl mx-auto rounded-2xl p-7 md:p-10"
-            style={{ background: "#ffffff", border: "1px solid rgba(0,30,128,0.09)", boxShadow: "0 4px 24px rgba(0,30,128,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
           >
             <div className="space-y-6">
               <div className="flex gap-4">

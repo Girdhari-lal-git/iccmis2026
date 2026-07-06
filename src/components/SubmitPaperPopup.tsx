@@ -47,14 +47,14 @@ export const SubmitPaperPopup = ({ isOpen, onClose }: SubmitPaperPopupProps) => 
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="bg-gradient-to-r from-[#001E80] to-[#183EC2] text-white p-3 sm:p-5 rounded-t-2xl relative flex-shrink-0">
+            <div className="bg-gradient-to-r from-[#4849F8] to-[#183EC2] text-white p-3 sm:p-5 rounded-t-2xl relative flex-shrink-0">
               <button
                 onClick={onClose}
                 className="absolute top-2 right-2 sm:top-3 sm:right-3 w-8 h-8 sm:w-7 sm:h-7 bg-white/20 hover:bg-white/30 rounded-full flex items-center justify-center transition-colors z-10"
               >
                 <FaTimes className="w-4 h-4 sm:w-3.5 sm:h-3.5" />
               </button>
-              
+
               <div className="flex items-center gap-2 sm:gap-3 pr-10 sm:pr-8">
                 <div className="w-8 h-8 sm:w-10 sm:h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
                   <FaFileAlt className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -73,14 +73,14 @@ export const SubmitPaperPopup = ({ isOpen, onClose }: SubmitPaperPopupProps) => 
                 {/* Important Dates */}
                 <div className="bg-gradient-to-br from-[#F8FAFF] to-[#E6ECFF] rounded-xl p-3 sm:p-4">
                   <div className="flex items-center gap-2 mb-2 sm:mb-3">
-                    <FaClock className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#001E80] flex-shrink-0" />
-                    <h3 className="text-sm sm:text-base font-semibold text-[#010D3E]">Important Dates</h3>
+                    <FaClock className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#4849F8] flex-shrink-0" />
+                    <h3 className="text-sm sm:text-base font-semibold text-[#090B26]">Important Dates</h3>
                   </div>
                   <div className="space-y-1.5 sm:space-y-2">
                     {importantDates.map((item, index) => (
                       <div key={index} className="flex justify-between items-center text-xs gap-2">
-                        <span className="text-[#010D3E]/80 flex-shrink-0">{item.event}:</span>
-                        <span className="text-[#001E80] font-medium text-right">{item.date}</span>
+                        <span className="text-[#090B26]/80 flex-shrink-0">{item.event}:</span>
+                        <span className="text-[#4849F8] font-medium text-right">{item.date}</span>
                       </div>
                     ))}
                   </div>
@@ -89,16 +89,16 @@ export const SubmitPaperPopup = ({ isOpen, onClose }: SubmitPaperPopupProps) => 
                 {/* Submission Steps */}
                 <div className="bg-gradient-to-br from-white to-[#FAFBFF] rounded-xl p-3 sm:p-4 border border-[#F1F1F1]">
                   <div className="flex items-center gap-2 mb-2 sm:mb-3">
-                    <FaUpload className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#001E80] flex-shrink-0" />
-                    <h3 className="text-sm sm:text-base font-semibold text-[#010D3E]">Submission Process</h3>
+                    <FaUpload className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#4849F8] flex-shrink-0" />
+                    <h3 className="text-sm sm:text-base font-semibold text-[#090B26]">Submission Process</h3>
                   </div>
                   <div className="space-y-1.5 sm:space-y-2">
                     {submissionSteps.map((step, index) => (
                       <div key={index} className="flex items-start gap-2">
-                        <div className="w-4.5 h-4.5 sm:w-5 sm:h-5 bg-[#001E80] text-white rounded-full flex items-center justify-center text-[10px] sm:text-xs font-medium flex-shrink-0 mt-0.5">
+                        <div className="w-4.5 h-4.5 sm:w-5 sm:h-5 bg-[#4849F8] text-white rounded-full flex items-center justify-center text-[10px] sm:text-xs font-medium flex-shrink-0 mt-0.5">
                           {index + 1}
                         </div>
-                        <span className="text-[#010D3E]/80 text-xs leading-relaxed">{step}</span>
+                        <span className="text-[#090B26]/80 text-xs leading-relaxed">{step}</span>
                       </div>
                     ))}
                   </div>
@@ -107,8 +107,8 @@ export const SubmitPaperPopup = ({ isOpen, onClose }: SubmitPaperPopupProps) => 
 
               {/* Footer Note */}
               <div className="bg-[#F8FAFF] rounded-lg p-2.5 sm:p-3 border border-[#E1E7FF]">
-                <p className="text-center text-[#010D3E]/70 text-[10px] sm:text-xs leading-relaxed">
-                  <span className="font-medium text-[#001E80]">Note:</span> All papers will be peer reviewed. 
+                <p className="text-center text-[#090B26]/70 text-[10px] sm:text-xs leading-relaxed">
+                  <span className="font-medium text-[#4849F8]">Note:</span> All papers will be peer reviewed.
                   Accepted papers will be published in AIP Proceedings - Scopus Indexed
                 </p>
               </div>
@@ -120,7 +120,7 @@ export const SubmitPaperPopup = ({ isOpen, onClose }: SubmitPaperPopupProps) => 
                 href="https://cmt3.research.microsoft.com/ICCMIS2026/Submission/Index"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 bg-gradient-to-r from-[#001E80] to-[#183EC2] text-white px-4 py-2.5 sm:py-3 rounded-lg font-semibold hover:shadow-[0_6px_20px_rgba(0,30,128,0.3)] transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 text-xs sm:text-sm"
+                className="flex-1 bg-gradient-to-r from-[#4849F8] to-[#183EC2] text-white px-4 py-2.5 sm:py-3 rounded-lg font-semibold hover:shadow-[0_6px_20px_rgba(72,73,248,0.3)] transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 text-xs sm:text-sm"
               >
                 Submit Paper Now
                 <Image src={arrowRightPath} alt="Arrow right" width={14} height={14} className="h-3 w-3 sm:h-3.5 sm:w-3.5 filter invert" />
@@ -128,7 +128,7 @@ export const SubmitPaperPopup = ({ isOpen, onClose }: SubmitPaperPopupProps) => 
               <a
                 href="/callforpaper"
                 onClick={onClose}
-                className="flex-1 bg-white text-[#001E80] border-2 border-[#001E80] px-4 py-2.5 sm:py-3 rounded-lg font-semibold hover:bg-[#F8FAFF] transition-all duration-300 text-xs sm:text-sm text-center"
+                className="flex-1 bg-white text-[#4849F8] border-2 border-[#4849F8] px-4 py-2.5 sm:py-3 rounded-lg font-semibold hover:bg-[#F8FAFF] transition-all duration-300 text-xs sm:text-sm text-center"
               >
                 View Guidelines
               </a>

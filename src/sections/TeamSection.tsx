@@ -109,9 +109,9 @@ export const TeamSection = () => {
                   custom={index}
                 >
                   <div className="flex flex-col justify-center flex-grow space-y-2">
-                    <h3 className="font-bold text-xl md:text-2xl tracking-tight text-[#010D3E] leading-tight">{member.name}</h3>
-                    <p className="text-lg text-[#001E80] font-bold">{member.role}</p>
-                    <p className="text-base md:text-lg text-[#010D3E]/80 leading-relaxed font-medium">{member.bio}</p>
+                    <h3 className="font-bold text-xl md:text-2xl tracking-tight text-[#090B26] leading-tight">{member.name}</h3>
+                    <p className="text-lg text-[#4849F8] font-bold">{member.role}</p>
+                    <p className="text-base md:text-lg text-[#090B26]/80 leading-relaxed font-medium">{member.bio}</p>
                   </div>
                 </motion.div>
               ))}
@@ -122,7 +122,7 @@ export const TeamSection = () => {
         {/* Button */}
         <div className="flex justify-center mt-12">
           <a href="/committees">
-            <button className="bg-[#001E80] text-white px-6 py-3 rounded-xl font-bold text-lg inline-flex items-center justify-center tracking-tight hover:bg-[#001E80]/90 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
+            <button className="bg-[#4849F8] text-white px-6 py-3 rounded-xl font-bold text-lg inline-flex items-center justify-center tracking-tight hover:bg-[#4849F8]/90 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
               View Full Committee
               <Image src={arrowRightPath} alt="Arrow right" width={20} height={20} className="h-5 w-5 ml-2 filter invert" />
             </button>
