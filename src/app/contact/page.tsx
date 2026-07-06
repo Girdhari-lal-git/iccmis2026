@@ -304,24 +304,24 @@ const MapSection = () => (
 // FAQSection Component
 const faqs = [
   {
-    question: "Is it a hybrid conference?",
-    answer: "Yes, ICCMIS-2026 is organized in Hybrid Mode. Registered authors have the flexibility to present their research papers either virtually (online) or in-person at the campus."
+    question: "Is the conference hybrid?",
+    answer: "Yes, ICCMIS-2026 will be conducted in both online and offline modes."
   },
   {
-    question: "What proceedings are the papers proposed for?",
-    answer: "Accepted and presented papers will be proposed for publication in Springer Conference Proceedings Series (Lecture Notes in Networks and Systems - LNNS or CCIS), subject to meeting Springer's quality standards and approval."
+    question: "Will accepted papers be published in Springer?",
+    answer: "Accepted and presented papers will be proposed for publication in Springer Conference Proceedings Series (LNNS or CCIS) subject to Springer approval and quality standards."
   },
   {
-    question: "What is the expected plagiarism threshold?",
-    answer: "Manuscripts must be original. The plagiarism similarity index must be strictly under 15% (excluding references). In addition, AI-generated content similarity must be 0% or negligible."
+    question: "Is plagiarism checking mandatory?",
+    answer: "Yes, all submissions will undergo plagiarism and AI-content checking."
   },
   {
-    question: "When will registration details be shared?",
-    answer: "The registration deadlines and fee rates (including early bird rates) are currently live and detailed on the Registration page of our website."
+    question: "What is the maximum paper length?",
+    answer: "The recommended paper length is 10–12 pages."
   },
   {
-    question: "Whom should I contact for support?",
-    answer: "For any technical support, paper queries, or registration issues, please contact the Conference Secretariat at our official email address: iccmis2026@poornima.org."
+    question: "Will certificates be provided?",
+    answer: "Yes, certificates will be provided to all registered participants and presenters."
   }
 ];
 
