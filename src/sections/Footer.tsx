@@ -61,42 +61,26 @@ export const Footer = () => {
       <div className="relative z-10 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 pt-12 pb-6">
 
         {/* ── Main grid ── */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1.4fr] gap-10 mb-10">
+        {/* ── Main bento grid ── */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1.4fr] gap-[1px] bg-[#ABC4FF]/15 border border-[#ABC4FF]/20 rounded-3xl overflow-hidden shadow-2xl mb-10 max-w-7xl mx-auto">
 
           {/* Col 1 – Brand + acknowledgment */}
-          <div className="space-y-5">
-            {/* Logo pill */}
-            <Link href="/" className="inline-flex bg-white/95 hover:bg-white px-3 py-2 rounded-xl transition-all duration-200 hover:scale-[1.02]" style={{ minWidth: 140 }}>
-              <Image src={logoPath} alt="ICCMIS Logo" height={44} width={200} style={{ objectFit: "contain" }} />
-            </Link>
+          <div className="bg-[#0b0f19]/60 backdrop-blur-sm p-6 sm:p-8 space-y-5 flex flex-col justify-between">
+            <div>
+              {/* Logo pill */}
+              <Link href="/" className="inline-flex bg-white/95 hover:bg-white px-3 py-2 rounded-xl transition-all duration-200 hover:scale-[1.02]" style={{ minWidth: 140 }}>
+                <Image src={logoPath} alt="ICCMIS Logo" height={44} width={200} style={{ objectFit: "contain" }} />
+              </Link>
 
-            <p className="text-white/55 text-[13px] leading-relaxed" style={{ textAlign: "justify" }}>
-              The Microsoft CMT service was used for managing the peer-reviewing process for this conference.
-              Provided for free by Microsoft — covering Azure cloud services, software development, and support.
-            </p>
-
-            {/* Social icons */}
-            {/* <div className="flex gap-3 pt-1">
-              {socialLinks.map((s) => (
-                <a
-                  key={s.label}
-                  href={s.href}
-                  aria-label={s.label}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="h-9 w-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110"
-                  style={{ background: "rgba(255,255,255,0.07)", border: "1px solid rgba(255,255,255,0.1)" }}
-                  onMouseEnter={(e) => (e.currentTarget.style.background = "rgba(171,196,255,0.15)")}
-                  onMouseLeave={(e) => (e.currentTarget.style.background = "rgba(255,255,255,0.07)")}
-                >
-                  <Image src={s.icon} alt={s.label} width={18} height={18} className="invert opacity-80" />
-                </a>
-              ))}
-            </div> */}
+              <p className="text-white/55 text-[13px] leading-relaxed mt-4" style={{ textAlign: "justify" }}>
+                The Microsoft CMT service was used for managing the peer-reviewing process for this conference.
+                Provided for free by Microsoft — covering Azure cloud services, software development, and support.
+              </p>
+            </div>
           </div>
 
           {/* Col 2 – Navigation */}
-          <div className="space-y-4">
+          <div className="bg-[#0b0f19]/60 backdrop-blur-sm p-6 sm:p-8 space-y-4">
             <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#ABC4FF" }}>
               Navigation
             </h3>
@@ -115,7 +99,7 @@ export const Footer = () => {
           </div>
 
           {/* Col 3 – Website */}
-          <div className="space-y-4">
+          <div className="bg-[#0b0f19]/60 backdrop-blur-sm p-6 sm:p-8 space-y-4">
             <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#DDF344" }}>
               Website
             </h3>
@@ -147,42 +131,41 @@ export const Footer = () => {
           </div>
 
           {/* Col 4 – Organizers */}
-          <div className="space-y-4">
-            <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#ABC4FF" }}>
-              Organizers
-            </h3>
-            <div className="grid grid-cols-2 gap-3">
-              {[
-                { src: "/assets/pics/idea.png", alt: "IDEA Organizer" },
-                { src: "/assets/pics/piet.png", alt: "PIET Organizer" },
-              ].map((org) => (
-                <div
-                  key={org.alt}
-                  className="rounded-xl p-3 flex items-center justify-center transition-all duration-200 hover:scale-[1.03] hover:shadow-lg"
-                  style={{ background: "rgba(255,255,255,0.95)" }}
-                >
-                  <Image
-                    src={org.src}
-                    alt={org.alt}
-                    width={80}
-                    height={60}
-                    className="object-contain w-auto h-12"
-                  />
-                </div>
-              ))}
+          <div className="bg-[#0b0f19]/60 backdrop-blur-sm p-6 sm:p-8 space-y-4 flex flex-col justify-between">
+            <div className="space-y-4">
+              <h3 className="text-xs font-semibold tracking-[0.15em] uppercase" style={{ color: "#ABC4FF" }}>
+                Organizers
+              </h3>
+              <div className="grid grid-cols-2 gap-3">
+                {[
+                  { src: "/assets/pics/idea.png", alt: "IDEA Organizer" },
+                  { src: "/assets/pics/piet.png", alt: "PIET Organizer" },
+                ].map((org) => (
+                  <div
+                    key={org.alt}
+                    className="rounded-xl p-3 flex items-center justify-center transition-all duration-200 hover:scale-[1.03] hover:shadow-lg"
+                    style={{ background: "rgba(255,255,255,0.95)" }}
+                  >
+                    <Image
+                      src={org.src}
+                      alt={org.alt}
+                      width={80}
+                      height={60}
+                      className="object-contain w-auto h-12"
+                    />
+                  </div>
+                ))}
+              </div>
             </div>
 
             {/* Register CTA */}
             <Link
               href="/registration"
-              className="mt-2 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 hover:scale-[1.04] hover:shadow-lg w-full justify-center"
+              className="register-glow inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 hover:scale-[1.04] w-full justify-center mt-4"
               style={{
-                background: "#ABC4FF",
-                color: "white",
-                boxShadow: "0 0 0 0 rgba(171,196,255,0)",
+                background: "linear-gradient(135deg, #ABC4FF 0%, #DDF344 100%)",
+                color: "#0b0f19",
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.boxShadow = "0 0 18px 2px rgba(171,196,255,0.35)")}
-              onMouseLeave={(e) => (e.currentTarget.style.boxShadow = "0 0 0 0 rgba(171,196,255,0)")}
             >
               Register Now →
             </Link>
