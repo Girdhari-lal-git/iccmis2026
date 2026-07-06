@@ -31,7 +31,7 @@ export default function Home() {
       <IntroductionSection />
       <BentoGridSection />
       {/* <PartnersSection /> */}
-      <ContactSection />
+      {/* <ContactSection />s */}
       {/* <SubmitPaperPopup isOpen={isPopupOpen} onClose={handleClosePopup} /> */}
     </div>
   );
