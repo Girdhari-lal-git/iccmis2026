@@ -137,12 +137,12 @@ const stats = [
     description: "Specialized research areas",
     id: 1
   },
-  {
-    number: "15",
-    label: "Keynote Speakers",
-    description: "Distinguished experts",
-    id: 2
-  },
+  // {
+  //   number: "15",
+  //   label: "Keynote Speakers",
+  //   description: "Distinguished experts",
+  //   id: 2
+  // },
   {
     number: "2",
     label: "Conference Days",
@@ -306,7 +306,7 @@ const AboutIntro = () => {
 
         {/* Stats Section - Grid border design */}
         <div className="mt-10">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden max-w-6xl mx-auto shadow-xl shadow-brand-neon/5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden max-w-6xl mx-auto shadow-xl shadow-brand-neon/5">
             {stats.map((stat, index) => (
               <motion.div
                 key={stat.id}
@@ -728,8 +728,8 @@ const HostCitySection = () => {
       style={{ background: "linear-gradient(180deg, #FDFDF6 0%, #FDFDF6 50%, #ffffff 100%)" }}
     >
       {/* Subtle grid background */}
-      <div 
-        aria-hidden="true" 
+      <div
+        aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
           backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
@@ -738,7 +738,7 @@ const HostCitySection = () => {
       />
 
       <div className="relative z-10 w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 py-16 flex flex-col gap-16 max-w-7xl mx-auto">
-        
+
         {/* Jaipur Intro */}
         <motion.div
           className="rounded-2xl p-7 md:p-10"
@@ -763,7 +763,7 @@ const HostCitySection = () => {
                 </p>
               </div>
             </div>
-            
+
             {/* Visual element / frame for Jaipur info */}
             <div className="w-full lg:w-[40%] flex justify-center">
               <div className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white p-8 rounded-2xl shadow-xl w-full text-center relative overflow-hidden">

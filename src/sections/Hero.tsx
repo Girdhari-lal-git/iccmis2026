@@ -16,12 +16,12 @@ const carouselImages = [
   { src: "/assets/copics/conf8.JPG", alt: "ICCMIS-2026 Awards" },
 ];
 
-const stats = [
-  { value: "300+", label: "Submissions" },
-  { value: "20+", label: "Countries" },
-  { value: "Scopus", label: "Indexed" },
-  { value: "Springer", label: "Proceedings" },
-];
+// const stats = [
+//   { value: "300+", label: "Submissions" },
+//   { value: "20+", label: "Countries" },
+//   { value: "Scopus", label: "Indexed" },
+//   { value: "Springer", label: "Proceedings" },
+// ];
 
 export const Hero = () => {
   const heroRef = useRef(null);
@@ -206,7 +206,7 @@ export const Hero = () => {
           </div>
 
           {/* Bottom Stats Grid Cells (span 12) */}
-          {stats.map((s) => (
+          {/* {stats.map((s) => (
             <div
               key={s.label}
               className="col-span-6 lg:col-span-3 flex flex-col items-center justify-center p-6 bg-brand-dark/35 group transition-all duration-300 hover:bg-white/5"
@@ -218,7 +218,7 @@ export const Hero = () => {
                 {s.label}
               </span>
             </div>
-          ))}
+          ))} */}
 
         </div>
       </div>

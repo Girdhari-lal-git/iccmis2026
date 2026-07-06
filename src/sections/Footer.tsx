@@ -9,14 +9,14 @@ const navLinks = [
   { label: "Committees", href: "/committees" },
   { label: "Call for Paper", href: "/callforpaper" },
   { label: "Speakers", href: "/speakers" },
-  { label: "Sponsorship", href: "/partners" },
+  // { label: "Sponsorship", href: "/partners" },
   { label: "Contact", href: "/contact" },
 ];
 
 const websiteLinks = [
   { label: "Sitemap", href: "/sitemap.xml" },
   { label: "Report", href: "/report" },
-  { label: "Developer", href: "https://github.com/relaxkartikey", external: true },
+  // { label: "Developer", href: "https://github.com/relaxkartikey", external: true },
 ];
 
 const socialLinks = [
@@ -136,23 +136,17 @@ export const Footer = () => {
                 Organizers
               </h3>
               <div className="grid grid-cols-2 gap-3">
-                {[
-                  { src: "/assets/pics/idea.png", alt: "IDEA Organizer" },
-                  { src: "/assets/pics/piet.png", alt: "PIET Organizer" },
-                ].map((org) => (
-                  <div
-                    key={org.alt}
-                    className="rounded-xl p-3 flex items-center justify-center transition-all duration-200 hover:scale-[1.03] hover:shadow-md border border-[#ABC4FF]/25 bg-white/80"
-                  >
-                    <Image
-                      src={org.src}
-                      alt={org.alt}
-                      width={80}
-                      height={60}
-                      className="object-contain w-auto h-12"
-                    />
-                  </div>
-                ))}
+                <div
+                  className="rounded-xl p-3 flex items-center justify-center transition-all duration-200 hover:scale-[1.03] hover:shadow-md border border-[#ABC4FF]/25 bg-white/80"
+                >
+                  <Image
+                    src="/assets/pics/piet.png"
+                    alt="PIET Organizer"
+                    width={80}
+                    height={60}
+                    className="object-contain w-auto h-12"
+                  />
+                </div>
               </div>
             </div>
 
@@ -185,7 +179,7 @@ export const Footer = () => {
           <p className="text-slate-500 text-[11px] tracking-wide text-center sm:text-left">
             © 2026 Poornima Institute of Engineering and Technology. All rights reserved.
           </p>
-          <p className="text-slate-500 text-[11px] tracking-wide text-center sm:text-right">
+          {/* <p className="text-slate-500 text-[11px] tracking-wide text-center sm:text-right">
             Developed by{" "}
             <a
               href="https://github.com/imron88"
@@ -196,7 +190,7 @@ export const Footer = () => {
             >
               @imron88
             </a>
-          </p>
+          </p> */}
         </div>
       </div>
     </footer>

@@ -163,12 +163,12 @@ const committeeData = {
     }
   ],
   organizingChairs: [
-    {
-      id: 7,
-      name: "Dr. Deepen Banoriya",
-      role: "Associate Professor, Department of Applied Sciences",
-      organization: "Poornima Institute of Engineering & Technology"
-    },
+    // {
+    //   id: 7,
+    //   name: "Dr. Deepen Banoriya",
+    //   role: "Associate Professor, Department of Applied Sciences",
+    //   organization: "Poornima Institute of Engineering & Technology"
+    // },
     {
       id: 8,
       name: "Dr. Rituraj Singh Rathore",
@@ -241,20 +241,20 @@ const committeeData = {
   ],
   financeChairs: [
     { id: 26, name: "Dr Nitin Mathur" },
-    { id: 27, name: "Mr Vishal Rohella" },
+    // { id: 27, name: "Mr Vishal Rohella" },
     { id: 28, name: "Dr. Neetu Sharma" }
   ],
   internationalAdvisory: [
-    {
-      id: 29,
-      name: "Makinde, O. D.",
-      organization: "Stellenbosch University, Stellenbosch, South Africa"
-    },
-    {
-      id: 30,
-      name: "Opeyemi Oyedeji, Mojeed",
-      organization: "King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
-    },
+    // {
+    //   id: 29,
+    //   name: "Makinde, O. D.",
+    //   organization: "Stellenbosch University, Stellenbosch, South Africa"
+    // },
+    // {
+    //   id: 30,
+    //   name: "Opeyemi Oyedeji, Mojeed",
+    //   organization: "King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia"
+    // },
     {
       id: 31,
       name: "Prof. (Dr.) Brij B. Gupta",
@@ -305,11 +305,11 @@ const committeeData = {
       name: "Dr. Carlos M. Travieso-Gonzalez",
       organization: "University of Las Palmas de Gran Canaria, Spain, Europe"
     },
-    {
-      id: 41,
-      name: "Prof Roman Danel",
-      organization: "Institute of Technology and Business, Czech Republic, Europe"
-    },
+    // {
+    //   id: 41,
+    //   name: "Prof Roman Danel",
+    //   organization: "Institute of Technology and Business, Czech Republic, Europe"
+    // },
     {
       id: 42,
       name: "Prof. Mike Hinchey",
@@ -337,12 +337,12 @@ const committeeData = {
       name: "Prof (Dr.) Somitra Sanadhya",
       organization: "Wadhwani School of AI and Intelligent Systems, IIT Kanpur, India"
     },
-    {
-      id: 47,
-      name: "Dr. Abhishek Mukherji",
-      role: "Field CTO & AVP / Head of AI Research",
-      organization: "Centerific, USA"
-    },
+    // {
+    //   id: 47,
+    //   name: "Dr. Abhishek Mukherji",
+    //   role: "Field CTO & AVP / Head of AI Research",
+    //   organization: "Centerific, USA"
+    // },
     {
       id: 48,
       name: "Prof. (Dr.) Dhanesh Patel",
@@ -513,7 +513,7 @@ const CommitteesSection = () => {
     }
   };
 
-  const CommitteeCard = ({ member, index }: { member: any, index: number }) => {
+  const CommitteeCard = ({ member, index, cardWidthClass }: { member: any, index: number, cardWidthClass: string }) => {
     const cardContent = (
       <div className="flex flex-col justify-center h-full space-y-3">
         {member.logo && (
@@ -542,6 +542,7 @@ const CommitteesSection = () => {
         key={member.id}
         className={twMerge(
           "bg-white overflow-hidden p-6 min-h-[200px] flex flex-col justify-center transition-all duration-300 relative group hover:bg-slate-50/60",
+          cardWidthClass,
           member.website ? "cursor-pointer" : ""
         )}
         variants={cardVariants}
@@ -557,14 +558,23 @@ const CommitteesSection = () => {
   };
 
   const CommitteeSection = ({ title, members, startIndex }: { title: string, members: any[], startIndex: number }) => {
-    const gridColsClass = 
-      members.length === 1 
-        ? "grid-cols-1 max-w-md" 
-        : members.length === 2 
-        ? "grid-cols-1 sm:grid-cols-2 max-w-2xl" 
-        : members.length === 3 
-        ? "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 max-w-4xl" 
-        : "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 max-w-full";
+    const cardWidthClass =
+      members.length === 1
+        ? "w-full"
+        : members.length === 2
+          ? "w-full sm:w-[calc(50%-1px)]"
+          : members.length === 3
+            ? "w-full sm:w-[calc(50%-1px)] md:w-[calc(33.333%-1px)]"
+            : "w-full sm:w-[calc(50%-1px)] md:w-[calc(33.333%-1px)] lg:w-[calc(25%-1px)]";
+
+    const maxWithClass =
+      members.length === 1
+        ? "max-w-md"
+        : members.length === 2
+          ? "max-w-2xl"
+          : members.length === 3
+            ? "max-w-4xl"
+            : "max-w-full";
 
     return (
       <div className="mb-20 relative z-10 w-full">
@@ -573,9 +583,9 @@ const CommitteesSection = () => {
             {title}
           </span>
         </h3>
-        <div className={`grid ${gridColsClass} gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden mx-auto shadow-xl shadow-brand-neon/5`}>
+        <div className={`flex flex-wrap justify-center ${maxWithClass} gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden mx-auto shadow-xl shadow-brand-neon/5`}>
           {members.map((member, index) => (
-            <CommitteeCard key={member.id} member={member} index={startIndex + index} />
+            <CommitteeCard key={member.id} member={member} index={startIndex + index} cardWidthClass={cardWidthClass} />
           ))}
         </div>
       </div>

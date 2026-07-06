@@ -1,17 +1,17 @@
 "use client";
 import { motion } from "framer-motion";
-import { 
-  FaCalendarAlt, 
-  FaFileAlt, 
-  FaCheckCircle, 
-  FaExclamationTriangle, 
-  FaAward, 
-  FaChartBar, 
-  FaExternalLinkAlt, 
-  FaBookOpen, 
-  FaShieldAlt, 
-  FaInfoCircle, 
-  FaGavel 
+import {
+  FaCalendarAlt,
+  FaFileAlt,
+  FaCheckCircle,
+  FaExclamationTriangle,
+  FaAward,
+  FaChartBar,
+  FaExternalLinkAlt,
+  FaBookOpen,
+  FaShieldAlt,
+  FaInfoCircle,
+  FaGavel
 } from "react-icons/fa";
 
 // CallForPaperHero Component
@@ -265,7 +265,7 @@ const qaMeasures = [
   "Plagiarism verification using standard plagiarism detection tools",
   "AI-generated content verification",
   "Ethical compliance monitoring",
-  "Springer formatting and template verification",
+  // "Springer formatting and template verification",
   "Final technical approval by the Technical Program Committee"
 ];
 
@@ -323,7 +323,7 @@ const CallForPaperContent = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-7xl mx-auto">
             {tracksData.map((track, idx) => (
-              <div 
+              <div
                 key={idx}
                 className="bg-white p-6 sm:p-8 flex flex-col rounded-2xl transition-all duration-300 hover:shadow-lg"
                 style={{ border: "1px solid rgba(72,73,248,0.08)" }}
@@ -362,8 +362,8 @@ const CallForPaperContent = () => {
                 </p>
                 <ul className="space-y-3">
                   {[
-                    "Papers must follow Springer formatting guidelines.",
-                    "Manuscripts should be prepared using Springer MS Word or LaTeX templates.",
+                    // "Papers must follow Springer formatting guidelines.",
+                    // "Manuscripts should be prepared using Springer MS Word or LaTeX templates.",
                     "Recommended paper length: 10–12 pages.",
                     "Similarity index must be below 15% (excluding references).",
                     "AI-generated content similarity must be 0% or negligible.",
@@ -400,15 +400,15 @@ const CallForPaperContent = () => {
             {/* Right Card: Portals & Templates */}
             <div className="flex flex-col gap-6">
               {/* Submission Portal Card */}
-              <div 
-                className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4" 
+              <div
+                className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4"
                 style={{ border: "1px solid rgba(72,73,248,0.08)", boxShadow: "0 4px 20px rgba(72,73,248,0.02)" }}
               >
                 <h3 className="font-bold text-lg text-[#0b0f19]">Paper Submission Portal</h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                   Authors are required to submit manuscripts through the official Microsoft CMT Submission System.
                 </p>
-                
+
                 <a
                   href="https://cmt3.research.microsoft.com/ICCMIS2026/Submission/Index"
                   target="_blank"
@@ -428,8 +428,8 @@ const CallForPaperContent = () => {
               </div>
 
               {/* Springer LNCS Templates Card */}
-              <div 
-                className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4" 
+              {/* <div
+                className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4"
                 style={{ border: "1px solid rgba(72,73,248,0.08)", boxShadow: "0 4px 20px rgba(72,73,248,0.02)" }}
               >
                 <h3 className="font-bold text-lg text-[#0b0f19]">Springer LNCS Templates</h3>
@@ -458,7 +458,7 @@ const CallForPaperContent = () => {
                     <FaExternalLinkAlt className="text-slate-400 text-xs" />
                   </a>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </motion.div>
@@ -468,7 +468,7 @@ const CallForPaperContent = () => {
           <SectionHeading label="Schedule & Fees" title="Important Dates & Registration" />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 max-w-7xl mx-auto items-start">
-            
+
             {/* Dates & Inclusion (Left 5 Cols) */}
             <div className="lg:col-span-5 flex flex-col gap-6">
               {/* Important Dates Box */}
@@ -521,7 +521,7 @@ const CallForPaperContent = () => {
                 <p className="text-xs text-slate-400 mb-4">
                   (Tentative and subject to revision based on publication and conference requirements)
                 </p>
-                
+
                 <div className="overflow-x-auto border border-slate-100 rounded-xl">
                   <table className="w-full text-left border-collapse text-xs sm:text-sm">
                     <thead>
@@ -648,7 +648,7 @@ const CallForPaperContent = () => {
         <motion.div id="ai-policy" variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
           <SectionHeading label="Policies" title="AI-Generated Content & Ethics Policy" />
 
-          <div 
+          <div
             className="bg-white rounded-2xl p-6 sm:p-8 space-y-8 max-w-7xl mx-auto"
             style={{ border: "1px solid rgba(72,73,248,0.08)", boxShadow: "0 4px 24px rgba(72,73,248,0.04)" }}
           >
@@ -665,7 +665,7 @@ const CallForPaperContent = () => {
 
             {/* AI Policy Columns Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              
+
               {/* Col 1: Usage Guidelines */}
               <div className="space-y-4">
                 <h4 className="font-bold text-slate-800 border-b pb-2 text-sm uppercase tracking-wide flex items-center gap-2">
@@ -773,7 +773,7 @@ const CallForPaperContent = () => {
                   <ul className="space-y-2 text-xs text-slate-600 mt-3">
                     <li className="flex gap-2">
                       <span className="text-slate-400">•</span>
-                      <span>Authors of accepted papers must submit the Springer copyright form and consent declaration.</span>
+                      {/* <span>Authors of accepted papers must submit the Springer copyright form and consent declaration.</span> */}
                     </li>
                     <li className="flex gap-2">
                       <span className="text-slate-400">•</span>
@@ -805,8 +805,8 @@ const CallForPaperContent = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-7xl mx-auto">
             {/* Box 1: Publication Details */}
-            <div 
-              className="bg-white p-6 rounded-2xl flex flex-col gap-3 justify-between font-sans" 
+            <div
+              className="bg-white p-6 rounded-2xl flex flex-col gap-3 justify-between font-sans"
               style={{ border: "1px solid rgba(72,73,248,0.08)" }}
             >
               <div>
@@ -815,14 +815,14 @@ const CallForPaperContent = () => {
                   Publication Details
                 </h4>
                 <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
-                  Accepted and presented papers will be proposed for publication in <strong>Springer Lecture Notes in Computer Science (LNNS OR CCIS)</strong>, subject to Springer approval, peer-review quality, and compliance with publication standards.
+                  {/* Accepted and presented papers will be proposed for publication in <strong>Springer Lecture Notes in Computer Science (LNNS OR CCIS)</strong>, subject to Springer approval, peer-review quality, and compliance with publication standards. */}
                 </p>
               </div>
             </div>
 
             {/* Box 2: Indexing & Abstracting */}
-            <div 
-              className="bg-white p-6 rounded-2xl flex flex-col gap-3 justify-between" 
+            <div
+              className="bg-white p-6 rounded-2xl flex flex-col gap-3 justify-between"
               style={{ border: "1px solid rgba(72,73,248,0.08)" }}
             >
               <div>
@@ -831,13 +831,14 @@ const CallForPaperContent = () => {
                   Indexing & Abstracting
                 </h4>
                 <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
-                  The proceedings are expected to be indexed in leading databases and abstracting services including <strong>Scopus, EI Compendex, DBLP, INSPEC, SCImago, and Google Scholar</strong>, subject to Springer indexing policies.
+                  The proceedings are expected to be indexed in leading databases and abstracting services including <strong>Scopus, EI Compendex, DBLP, INSPEC, SCImago, and Google Scholar.</strong>
+
                 </p>
               </div>
             </div>
 
             {/* Box 3: Best Paper Awards */}
-            <div 
+            <div
               className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white p-6 rounded-2xl flex flex-col gap-3 justify-between"
             >
               <div>
