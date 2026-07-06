@@ -26,7 +26,7 @@ const PartnersHero = () => {
       className="relative w-full flex flex-col items-center justify-center overflow-hidden"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #070924 0%, #0A0D3A 55%, #001a70 100%)",
+        background: "linear-gradient(135deg, #4849F8 0%, #7688fa 50%, #ABC4FF 100%)",
       }}
     >
       {/* Grid texture */}
@@ -185,7 +185,7 @@ const TechnicalPartnersSection = () => {
       <div className="container relative z-10 mx-auto max-w-7xl">
         <div className="max-w-4xl mx-auto text-center mb-16 px-4">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
               Technical Partners
             </span>
           </h2>
@@ -317,7 +317,7 @@ const PublicationPartnersSection = () => {
       <div className="container relative z-10 mx-auto max-w-7xl">
         <div className="max-w-4xl mx-auto text-center mb-16 px-4">          
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
               Publication Partners
             </span>
           </h2>

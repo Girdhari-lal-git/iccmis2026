@@ -224,7 +224,7 @@ const AboutIntro = () => {
             className="font-bold leading-tight mt-2"
             style={{
               fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-              background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
+              background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -233,7 +233,7 @@ const AboutIntro = () => {
           >
             About ICCMIS-2026
           </h2>
-          <p className="mt-3 mx-auto text-base" style={{ color: "#090B26", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
+          <p className="mt-3 mx-auto text-base" style={{ color: "#0b0f19", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
             1st International Conference on Computational Mathematics and Intelligent Systems
           </p>
           <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
@@ -247,7 +247,7 @@ const AboutIntro = () => {
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
         >
-          <div className="text-sm md:text-base leading-relaxed text-justify space-y-5" style={{ color: "#090B26", opacity: 0.72 }}>
+          <div className="text-sm md:text-base leading-relaxed text-justify space-y-5" style={{ color: "#0b0f19", opacity: 0.72 }}>
             <p>
               The 1st International Conference on Computational Mathematics and Intelligent Systems (ICCMIS-2026) is an international interdisciplinary conference dedicated to recent advancements in computational mathematics, intelligent systems, artificial intelligence, scientific computing, optimization techniques, mathematical modelling, data science, and emerging computational technologies.
             </p>
@@ -271,12 +271,12 @@ const AboutIntro = () => {
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3 className="font-bold text-xl md:text-2xl mb-6" style={{ color: "#0A0D3A" }}>
+            <h3 className="font-bold text-xl md:text-2xl mb-6" style={{ color: "#0b0f19" }}>
               Conference Objectives
             </h3>
             <ul className="space-y-4">
               {objectives.slice(0, 3).map((obj, i) => (
-                <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#0b0f19", opacity: 0.8 }}>
                   <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#ABC4FF]" />
                   {obj}
                 </li>
@@ -290,12 +290,12 @@ const AboutIntro = () => {
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3 className="font-bold text-xl md:text-2xl mb-6 md:invisible" style={{ color: "#0A0D3A" }}>
+            <h3 className="font-bold text-xl md:text-2xl mb-6 md:invisible" style={{ color: "#0b0f19" }}>
               Objectives Continued
             </h3>
             <ul className="space-y-4 md:mt-2">
               {objectives.slice(3).map((obj, i) => (
-                <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#0b0f19", opacity: 0.8 }}>
                   <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#ABC4FF]" />
                   {obj}
                 </li>
@@ -324,10 +324,10 @@ const AboutIntro = () => {
                 >
                   {stat.number}
                 </div>
-                <div className="text-sm font-semibold leading-tight mb-1" style={{ color: "#0A0D3A" }}>
+                <div className="text-sm font-semibold leading-tight mb-1" style={{ color: "#0b0f19" }}>
                   {stat.label}
                 </div>
-                <div className="text-xs text-[#090B26]/50">
+                <div className="text-xs text-[#0b0f19]/50">
                   {stat.description}
                 </div>
               </motion.div>
@@ -409,13 +409,13 @@ const AboutPIET = () => {
               className="font-bold leading-tight mb-6"
               style={{
                 fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)",
-                color: "#0A0D3A",
+                color: "#0b0f19",
                 letterSpacing: "-0.01em",
               }}
             >
               About Poornima Institute of Engineering and Technology (PIET)
             </h3>
-            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#090B26", opacity: 0.72 }}>
+            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#0b0f19", opacity: 0.72 }}>
               <p>
                 Poornima Institute of Engineering & Technology (PIET), established in 2007, is one of Rajasthan&apos;s leading autonomous engineering institutions, accredited by NAAC with Grade &apos;A&apos;, approved by AICTE, recognized under Section 2(f) of the UGC Act, and affiliated with Rajasthan Technical University, Kota. The institute has been granted autonomous status from the academic session 2025-26 and has also been conferred Associate Membership (Autonomous College) of the Association of Indian Universities (AIU) with effect from 19 August 2025.
               </p>
@@ -458,13 +458,13 @@ const AboutPIET = () => {
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
               Institute Highlights
             </h3>
             <div className="h-px w-16 bg-[#ABC4FF] mb-6" />
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {highlights.map((hl, i) => (
-                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#090B26", opacity: 0.8 }}>
+                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#0b0f19", opacity: 0.8 }}>
                   <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#ABC4FF]" />
                   {hl}
                 </li>
@@ -481,23 +481,23 @@ const AboutPIET = () => {
             viewport={{ once: true, amount: 0.2 }}
           >
             <div className="space-y-4">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
                 Vision of the Institute
               </h3>
               <div className="h-px w-16 bg-[#DDF344]" />
-              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#090B26", opacity: 0.72 }}>
+              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#0b0f19", opacity: 0.72 }}>
                 &ldquo;To create knowledge-based society with scientific temper through cutting-edge technologies, innovative research and to become a valuable resource for enriching mankind.&rdquo;
               </p>
             </div>
 
             <div className="space-y-4 pt-4 border-t border-slate-100">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
                 Mission of the Institute
               </h3>
               <div className="h-px w-16 bg-[#DDF344]" />
               <ul className="space-y-3">
                 {pietMissionItems.map((item, i) => (
-                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#0b0f19", opacity: 0.8 }}>
                     <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#DDF344]" />
                     {item}
                   </li>
@@ -565,7 +565,7 @@ const AboutAppliedSciencesDepartment = () => {
               className="font-bold leading-tight mb-6"
               style={{
                 fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)",
-                color: "#0A0D3A",
+                color: "#0b0f19",
                 letterSpacing: "-0.01em",
               }}
             >
@@ -575,7 +575,7 @@ const AboutAppliedSciencesDepartment = () => {
                 Poornima Institute of Engineering and Technology (PIET), Jaipur
               </span>
             </h3>
-            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#090B26", opacity: 0.72 }}>
+            <div className="text-sm md:text-base leading-relaxed mb-8 space-y-5 text-justify" style={{ color: "#0b0f19", opacity: 0.72 }}>
               <p>
                 The Department of Applied Sciences at Poornima Institute of Engineering and Technology (PIET), Jaipur, plays a pivotal role in strengthening the scientific, mathematical, and analytical foundations of engineering and technology education. The department comprises highly qualified and experienced faculty members from Mathematics, Physics, Chemistry, and allied disciplines who actively contribute to teaching, research, innovation, consultancy, and interdisciplinary collaborations.
               </p>
@@ -613,13 +613,13 @@ const AboutAppliedSciencesDepartment = () => {
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
               Major Research Areas
             </h3>
             <div className="h-px w-16 bg-[#ABC4FF] mb-6" />
             <ul className="grid grid-cols-1 gap-3.5">
               {researchAreas.map((ra, i) => (
-                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#090B26", opacity: 0.8 }}>
+                <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#0b0f19", opacity: 0.8 }}>
                   <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#ABC4FF]" />
                   {ra}
                 </li>
@@ -636,23 +636,23 @@ const AboutAppliedSciencesDepartment = () => {
             viewport={{ once: true, amount: 0.2 }}
           >
             <div className="space-y-4">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
                 Vision of the Department
               </h3>
               <div className="h-px w-16 bg-[#DDF344]" />
-              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#090B26", opacity: 0.72 }}>
+              <p className="text-sm md:text-base leading-relaxed text-justify font-medium italic" style={{ color: "#0b0f19", opacity: 0.72 }}>
                 &ldquo;To create knowledge-based society with scientific temper through cutting-edge technologies, innovative research and to become a valuable resource for enriching mankind.&rdquo;
               </p>
             </div>
 
             <div className="space-y-4 pt-4 border-t border-slate-100">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
                 Mission of the Department
               </h3>
               <div className="h-px w-16 bg-[#DDF344]" />
               <ul className="space-y-3">
                 {deptMissionItems.map((item, i) => (
-                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+                  <li key={i} className="flex gap-2.5 text-sm text-justify" style={{ color: "#0b0f19", opacity: 0.8 }}>
                     <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#DDF344]" />
                     {item}
                   </li>
@@ -751,7 +751,7 @@ const HostCitySection = () => {
           <div className="flex flex-col lg:flex-row gap-10 items-center">
             <div className="flex-1">
               <span className="text-[#4849F8]/70 text-xs font-semibold tracking-[0.2em] uppercase block mb-3">Host City</span>
-              <h3 className="font-bold text-2xl sm:text-3xl md:text-4xl text-[#0A0D3A] mb-6">
+              <h3 className="font-bold text-2xl sm:text-3xl md:text-4xl text-[#0b0f19] mb-6">
                 Explore Jaipur &ndash; The Pink City
               </h3>
               <div className="text-sm md:text-base leading-relaxed text-justify space-y-4 text-slate-700">
@@ -783,7 +783,7 @@ const HostCitySection = () => {
         {/* Why Jaipur is Ideal Venue */}
         <div className="space-y-8">
           <div className="text-center max-w-2xl mx-auto">
-            <h3 className="font-bold text-xl md:text-3xl text-[#0A0D3A] mb-3">
+            <h3 className="font-bold text-xl md:text-3xl text-[#0b0f19] mb-3">
               Why Jaipur is an Ideal Venue for ICCMIS-2026
             </h3>
             <p className="text-sm text-slate-500">
@@ -805,7 +805,7 @@ const HostCitySection = () => {
                 <div className="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center mb-4">
                   {r.icon}
                 </div>
-                <h4 className="font-bold text-base text-[#0A0D3A] mb-2">{r.title}</h4>
+                <h4 className="font-bold text-base text-[#0b0f19] mb-2">{r.title}</h4>
                 <p className="text-xs md:text-sm text-slate-600 leading-relaxed">{r.desc}</p>
               </motion.div>
             ))}
@@ -815,7 +815,7 @@ const HostCitySection = () => {
         {/* Major Attractions */}
         <div className="space-y-8">
           <div className="text-center max-w-2xl mx-auto">
-            <h3 className="font-bold text-xl md:text-3xl text-[#0A0D3A] mb-3">
+            <h3 className="font-bold text-xl md:text-3xl text-[#0b0f19] mb-3">
               Major Attractions in Jaipur
             </h3>
             <p className="text-sm text-slate-500">
@@ -834,7 +834,7 @@ const HostCitySection = () => {
                 viewport={{ once: true }}
               >
                 <div className="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-[#ABC4FF] to-[#DDF344]" />
-                <h4 className="font-bold text-lg text-[#0A0D3A] mb-2">{a.name}</h4>
+                <h4 className="font-bold text-lg text-[#0b0f19] mb-2">{a.name}</h4>
                 <p className="text-sm text-slate-600 leading-relaxed">{a.desc}</p>
               </motion.div>
             ))}

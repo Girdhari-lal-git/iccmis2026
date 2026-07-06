@@ -140,7 +140,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         className="font-bold leading-tight mt-2"
         style={{
           fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-          background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
+          background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
           WebkitBackgroundClip: "text",
           WebkitTextFillColor: "transparent",
           backgroundClip: "text",
@@ -150,7 +150,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         {title}
       </h2>
       {desc && (
-        <p className="mt-3 mx-auto text-base" style={{ color: "#090B26", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
+        <p className="mt-3 mx-auto text-base" style={{ color: "#0b0f19", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
           {desc}
         </p>
       )}
@@ -293,7 +293,7 @@ const CallForPaperContent = () => {
                 key={idx}
                 className="bg-white p-6 sm:p-8 flex flex-col hover:bg-slate-50/60 transition-all duration-300"
               >
-                <h3 className="font-bold text-lg text-[#0A0D3A] mb-4 border-b pb-3 flex items-center gap-2">
+                <h3 className="font-bold text-lg text-[#0b0f19] mb-4 border-b pb-3 flex items-center gap-2">
                   <span className="h-4 w-1 bg-[#ABC4FF] rounded-full inline-block" />
                   {track.title}
                 </h3>
@@ -317,7 +317,7 @@ const CallForPaperContent = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
             {/* Guidelines Card (Left) */}
             <div className="lg:col-span-7 bg-white p-7 md:p-8 space-y-6">
-              <h3 className="font-bold text-lg mb-4 text-[#0A0D3A]">Submission Process</h3>
+              <h3 className="font-bold text-lg mb-4 text-[#0b0f19]">Submission Process</h3>
               <ol className="space-y-5">
                 {submissionSteps.map((step, i) => (
                   <li key={i} className="flex gap-4">
@@ -332,7 +332,7 @@ const CallForPaperContent = () => {
                       {step.num}
                     </span>
                     <div>
-                      <p className="text-sm font-semibold mb-1 text-[#0A0D3A]">{step.title}</p>
+                      <p className="text-sm font-semibold mb-1 text-[#0b0f19]">{step.title}</p>
                       <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">{step.body}</p>
                       {step.link && (
                         <a
@@ -353,7 +353,7 @@ const CallForPaperContent = () => {
 
             {/* Dates (Right) */}
             <div className="lg:col-span-5 bg-white p-7 md:p-8 flex flex-col gap-6">
-              <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
+              <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
                 <FaCalendarAlt className="text-[#4849F8]" />
                 Important Dates
               </h3>
@@ -378,7 +378,7 @@ const CallForPaperContent = () => {
 
               {/* Template Links */}
               <div className="pt-4 border-t border-slate-100 space-y-3">
-                <h4 className="font-bold text-sm text-[#0A0D3A]">Springer LNCS Formatting</h4>
+                <h4 className="font-bold text-sm text-[#0b0f19]">Springer LNCS Formatting</h4>
                 <p className="text-xs text-slate-500 leading-normal">
                   Manuscripts must be strictly formatted according to the Springer Lecture Notes in Computer Science (LNCS) guidelines.
                 </p>
@@ -402,7 +402,7 @@ const CallForPaperContent = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
             {/* Peer Review Card */}
             <div className="bg-white p-6 sm:p-8 space-y-4">
-              <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
+              <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
                 <FaFileAlt className="text-[#4849F8]" />
                 Peer Review Policy
               </h3>
@@ -424,7 +424,7 @@ const CallForPaperContent = () => {
 
             {/* AI Policy Card */}
             <div className="bg-white p-6 sm:p-8 space-y-4">
-              <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
+              <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
                 <FaExclamationTriangle className="text-amber-500" />
                 AI-Generated Content Policy
               </h3>
@@ -450,7 +450,7 @@ const CallForPaperContent = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
             {/* Publication */}
             <div className="bg-white p-6 space-y-3">
-              <h4 className="font-bold text-base text-[#0A0D3A]">Springer Publication</h4>
+              <h4 className="font-bold text-base text-[#0b0f19]">Springer Publication</h4>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
                 Accepted and presented papers will be proposed for publication in Springer Lecture Notes in Computer Science (LNNS or CCIS) series, subject to Springer approval, quality peer-review, and template compliance.
               </p>
@@ -458,7 +458,7 @@ const CallForPaperContent = () => {
 
             {/* Indexing */}
             <div className="bg-white p-6 space-y-3">
-              <h4 className="font-bold text-base text-[#0A0D3A]">Indexing & Abstracting</h4>
+              <h4 className="font-bold text-base text-[#0b0f19]">Indexing & Abstracting</h4>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
                 The proceedings are expected to be indexed in leading databases including <strong>Scopus, EI Compendex, DBLP, INSPEC, SCImago, and Google Scholar</strong>, subject to Springer indexing policies.
               </p>
@@ -466,7 +466,7 @@ const CallForPaperContent = () => {
 
             {/* Ethics */}
             <div className="bg-white p-6 space-y-3">
-              <h4 className="font-bold text-base text-[#0A0D3A]">Publication Ethics</h4>
+              <h4 className="font-bold text-base text-[#0b0f19]">Publication Ethics</h4>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
                 The conference strictly prohibits plagiarism, duplicate submissions, fabrication of results, improper authorship, and ethical misconduct. Plagiarism detection tools will evaluate all submissions.
               </p>
@@ -479,7 +479,7 @@ const CallForPaperContent = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto animate-fade-in">
             {/* Expected Stats */}
             <div className="bg-white p-6 sm:p-8 space-y-6">
-              <h3 className="font-bold text-lg text-[#0A0D3A] flex items-center gap-2">
+              <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
                 <FaChartBar className="text-[#4849F8]" />
                 Expected Conference Statistics
               </h3>

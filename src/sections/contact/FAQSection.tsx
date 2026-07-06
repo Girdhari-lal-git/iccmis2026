@@ -43,11 +43,11 @@ export const FAQSection = () => (
     <div className="container px-4 relative z-10 max-w-6xl mx-auto">
       <div className="max-w-4xl mx-auto text-center mb-16 px-4">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
             Frequently Asked Questions
           </span>
         </h2>
-        <p className="text-base sm:text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+        <p className="text-base sm:text-lg text-[#0b0f19]/70 leading-relaxed max-w-2xl mx-auto mt-5">
           Find quick answers to common questions about ICCMIS-2026. Can&apos;t find what you&apos;re looking for? Contact us directly.
         </p>
       </div>
@@ -66,9 +66,9 @@ export const FAQSection = () => (
               <div className="w-10 h-10 bg-gradient-to-br from-[#4849F8] to-[#183EC2] rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
                 <FaQuestionCircle className="w-5 h-5 text-white" />
               </div>
-              <h3 className="text-lg font-bold text-[#090B26]">{faq.question}</h3>
+              <h3 className="text-lg font-bold text-[#0b0f19]">{faq.question}</h3>
             </div>
-            <p className="text-sm sm:text-base text-[#090B26]/80 leading-relaxed ml-14">{faq.answer}</p>
+            <p className="text-sm sm:text-base text-[#0b0f19]/80 leading-relaxed ml-14">{faq.answer}</p>
           </motion.div>
         ))}
       </div>

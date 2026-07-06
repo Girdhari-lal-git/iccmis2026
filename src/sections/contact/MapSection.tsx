@@ -19,11 +19,11 @@ export const MapSection = () => (
     <div className="container px-4 relative z-10">
       <div className="max-w-4xl mx-auto text-center mb-16 px-4">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
             Find Us
           </span>
         </h2>
-        <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+        <p className="text-lg text-[#0b0f19]/70 leading-relaxed max-w-2xl mx-auto mt-5">
           PIET is conveniently located in the RIICO Institutional Area, Sitapura, making it easily accessible from all parts of Jaipur.
         </p>
       </div>

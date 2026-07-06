@@ -81,11 +81,11 @@ export const PublicationPartnersSection = () => {
       <div className="container relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-16 px-4">          
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
               Publication Partners
             </span>
           </h2>
-          <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+          <p className="text-lg text-[#0b0f19]/70 leading-relaxed max-w-2xl mx-auto mt-5">
             Renowned publishers committed to disseminating high-quality research and ensuring wide accessibility of scholarly work.
           </p>
         </div>
@@ -123,11 +123,11 @@ export const PublicationPartnersSection = () => {
                 <div className="flex-1 p-8">
                   <div className="flex items-start justify-between mb-4">
                     <div>
-                      <h3 className="text-2xl font-bold text-[#090B26] mb-2">{partner.name}</h3>
+                      <h3 className="text-2xl font-bold text-[#0b0f19] mb-2">{partner.name}</h3>
                       <p className="text-base text-[#4849F8] font-medium">{partner.bio}</p>
                     </div>
                   </div>
-                  <p className="text-base text-[#090B26]/80 leading-relaxed">
+                  <p className="text-base text-[#0b0f19]/80 leading-relaxed">
                     {partner.description}
                   </p>
                 </div>

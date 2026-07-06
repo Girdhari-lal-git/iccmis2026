@@ -86,7 +86,7 @@ export const HostCitySection = () => {
           <div className="flex flex-col lg:flex-row gap-10 items-center">
             <div className="flex-1">
               <span className="text-[#4849F8]/70 text-xs font-semibold tracking-[0.2em] uppercase block mb-3">Host City</span>
-              <h3 className="font-bold text-2xl sm:text-3xl md:text-4xl text-[#0A0D3A] mb-6">
+              <h3 className="font-bold text-2xl sm:text-3xl md:text-4xl text-[#0b0f19] mb-6">
                 Explore Jaipur &ndash; The Pink City
               </h3>
               <div className="text-sm md:text-base leading-relaxed text-justify space-y-4 text-slate-700">
@@ -118,7 +118,7 @@ export const HostCitySection = () => {
         {/* Why Jaipur is Ideal Venue */}
         <div className="space-y-8">
           <div className="text-center max-w-2xl mx-auto">
-            <h3 className="font-bold text-xl md:text-3xl text-[#0A0D3A] mb-3">
+            <h3 className="font-bold text-xl md:text-3xl text-[#0b0f19] mb-3">
               Why Jaipur is an Ideal Venue for ICCMIS-2026
             </h3>
             <p className="text-sm text-slate-500">
@@ -140,7 +140,7 @@ export const HostCitySection = () => {
                 <div className="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center mb-4">
                   {r.icon}
                 </div>
-                <h4 className="font-bold text-base text-[#0A0D3A] mb-2">{r.title}</h4>
+                <h4 className="font-bold text-base text-[#0b0f19] mb-2">{r.title}</h4>
                 <p className="text-xs md:text-sm text-slate-600 leading-relaxed">{r.desc}</p>
               </motion.div>
             ))}
@@ -150,7 +150,7 @@ export const HostCitySection = () => {
         {/* Major Attractions */}
         <div className="space-y-8">
           <div className="text-center max-w-2xl mx-auto">
-            <h3 className="font-bold text-xl md:text-3xl text-[#0A0D3A] mb-3">
+            <h3 className="font-bold text-xl md:text-3xl text-[#0b0f19] mb-3">
               Major Attractions in Jaipur
             </h3>
             <p className="text-sm text-slate-500">
@@ -169,7 +169,7 @@ export const HostCitySection = () => {
                 viewport={{ once: true }}
               >
                 <div className="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-[#ABC4FF] to-[#DDF344]" />
-                <h4 className="font-bold text-lg text-[#0A0D3A] mb-2">{a.name}</h4>
+                <h4 className="font-bold text-lg text-[#0b0f19] mb-2">{a.name}</h4>
                 <p className="text-sm text-slate-600 leading-relaxed">{a.desc}</p>
               </motion.div>
             ))}

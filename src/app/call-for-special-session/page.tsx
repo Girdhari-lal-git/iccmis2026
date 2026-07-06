@@ -172,7 +172,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         className="font-bold leading-tight mt-2"
         style={{
           fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-          background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
+          background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
           WebkitBackgroundClip: "text",
           WebkitTextFillColor: "transparent",
           backgroundClip: "text",
@@ -182,7 +182,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         {title}
       </h2>
       {desc && (
-        <p className="mt-3 mx-auto text-base" style={{ color: "#090B26", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
+        <p className="mt-3 mx-auto text-base" style={{ color: "#0b0f19", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
           {desc}
         </p>
       )}
@@ -248,7 +248,7 @@ const SpecialSessionContent = () => {
 
             {/* Requirements Card */}
             <div className="bg-white p-7 md:p-8 space-y-6">
-              <h3 className="font-bold text-lg mb-4 text-[#0A0D3A] flex items-center gap-2">
+              <h3 className="font-bold text-lg mb-4 text-[#0b0f19] flex items-center gap-2">
                 <FaUserTie className="text-[#4849F8]" />
                 Organizer Requirements
               </h3>
@@ -272,7 +272,7 @@ const SpecialSessionContent = () => {
             <div className="bg-white p-7 md:p-8 space-y-5">
               <div className="flex items-center gap-3">
                 <FaUniversity className="w-5 h-5 text-[#4849F8]" />
-                <h3 className="font-bold text-lg text-[#0A0D3A]">RTGS / Bank Details</h3>
+                <h3 className="font-bold text-lg text-[#0b0f19]">RTGS / Bank Details</h3>
               </div>
 
               <div className="rounded-xl overflow-hidden border border-slate-100">

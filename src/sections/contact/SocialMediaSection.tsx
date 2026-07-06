@@ -23,11 +23,11 @@ export const SocialMediaSection = () => (
           Stay Connected
         </div>
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
             Follow Us
           </span>
         </h2>
-        <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+        <p className="text-lg text-[#0b0f19]/70 leading-relaxed max-w-2xl mx-auto mt-5">
           Stay updated with the latest conference news, announcements, and networking opportunities through our social media channels.
         </p>
       </div>
@@ -52,7 +52,7 @@ export const SocialMediaSection = () => (
               <div className="w-16 h-16 rounded-xl flex items-center justify-center mx-auto mb-4 transition-all duration-300 group-hover:scale-110 shadow-sm border border-transparent group-hover:border-black/5" style={{ backgroundColor: `${social.color}10` }}>
                 <social.icon className="w-8 h-8 transition-colors duration-300" style={{ color: social.color }} />
               </div>
-              <p className="text-center text-sm font-semibold text-[#090B26]/80 group-hover:text-[#4849F8] transition-colors">
+              <p className="text-center text-sm font-semibold text-[#0b0f19]/80 group-hover:text-[#4849F8] transition-colors">
                 {social.name}
               </p>
             </motion.a>

@@ -73,11 +73,11 @@ export const TechnicalPartnersSection = () => {
       <div className="container relative z-10">
         <div className="max-w-4xl mx-auto text-center mb-16 px-4">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
               Technical Partners
             </span>
           </h2>
-          <p className="text-lg text-[#090B26]/70 leading-relaxed max-w-2xl mx-auto mt-5">
+          <p className="text-lg text-[#0b0f19]/70 leading-relaxed max-w-2xl mx-auto mt-5">
             Leading professional organizations that provide technical expertise and support for advancing research standards in our field.
           </p>
         </div>
@@ -118,11 +118,11 @@ export const TechnicalPartnersSection = () => {
                 <div className="flex-1 p-8">
                   <div className="flex items-start justify-between mb-4">
                     <div>
-                      <h3 className="text-2xl font-bold text-[#090B26] mb-2">{partner.name}</h3>
+                      <h3 className="text-2xl font-bold text-[#0b0f19] mb-2">{partner.name}</h3>
                       <p className="text-base text-[#4849F8] font-medium">{partner.bio}</p>
                     </div>
                   </div>
-                  <p className="text-base text-[#090B26]/80 leading-relaxed mb-6">
+                  <p className="text-base text-[#0b0f19]/80 leading-relaxed mb-6">
                     {partner.description}
                   </p>
                   {partner.website && partner.website !== "#" && (
@@ -130,7 +130,7 @@ export const TechnicalPartnersSection = () => {
                       href={partner.website}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center text-[#4849F8] hover:text-[#090B26] font-medium transition-colors group"
+                      className="inline-flex items-center text-[#4849F8] hover:text-[#0b0f19] font-medium transition-colors group"
                       whileHover={{ x: 5 }}
                     >
                       Visit Website

@@ -30,17 +30,17 @@ export const ContactInfoSection = () => (
           {/* Subtle gradient overlay on hover */}
           <div className="absolute inset-0 bg-gradient-to-br from-[#ABC4FF]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
           
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0A0D3A]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0A0D3A] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
+          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
                <FaMapMarkerAlt className="w-8 h-8 text-white group-hover:text-[#ABC4FF] transition-colors duration-300" />
             </div>
           </div>
           
-          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#4849F8] transition-colors duration-300">Conference Venue</h3>
+          <h3 className="relative text-2xl font-bold text-[#0b0f19] mb-4 tracking-tight group-hover:text-[#4849F8] transition-colors duration-300">Conference Venue</h3>
           
           <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#4849F8]/20 to-transparent mx-auto mb-6" />
           
-          <p className="relative text-base text-[#090B26]/70 leading-relaxed font-medium">
+          <p className="relative text-base text-[#0b0f19]/70 leading-relaxed font-medium">
             Poornima Institute of Engineering & Technology
             <br />
             ISI-2, RIICO Institutional Area
@@ -62,17 +62,17 @@ export const ContactInfoSection = () => (
           {/* Subtle gradient overlay on hover */}
           <div className="absolute inset-0 bg-gradient-to-br from-[#ABC4FF]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
           
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0A0D3A]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0A0D3A] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
+          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
                <FaEnvelope className="w-8 h-8 text-white group-hover:text-[#ABC4FF] transition-colors duration-300" />
             </div>
           </div>
           
-          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#4849F8] transition-colors duration-300">Email Address</h3>
+          <h3 className="relative text-2xl font-bold text-[#0b0f19] mb-4 tracking-tight group-hover:text-[#4849F8] transition-colors duration-300">Email Address</h3>
           
           <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#4849F8]/20 to-transparent mx-auto mb-6" />
 
-          <p className="relative text-base text-[#090B26]/70 mb-4 font-medium">
+          <p className="relative text-base text-[#0b0f19]/70 mb-4 font-medium">
             For all conference related inquiries:
           </p>
           <div className="relative flex flex-col gap-2">
@@ -96,17 +96,17 @@ export const ContactInfoSection = () => (
           {/* Subtle gradient overlay on hover */}
           <div className="absolute inset-0 bg-gradient-to-br from-[#ABC4FF]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
           
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0A0D3A]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0A0D3A] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
+          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
                <FaPhone className="w-8 h-8 text-white group-hover:text-[#ABC4FF] transition-colors duration-300" />
             </div>
           </div>
           
-          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#4849F8] transition-colors duration-300">Phone Number</h3>
+          <h3 className="relative text-2xl font-bold text-[#0b0f19] mb-4 tracking-tight group-hover:text-[#4849F8] transition-colors duration-300">Phone Number</h3>
           
           <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#4849F8]/20 to-transparent mx-auto mb-6" />
 
-          <p className="relative text-base text-[#090B26]/70 mb-4 font-medium">
+          <p className="relative text-base text-[#0b0f19]/70 mb-4 font-medium">
             Call us for immediate assistance:
           </p>
           <div className="relative flex flex-col gap-2">

@@ -447,7 +447,7 @@ export const CommitteesSection = () => {
   const CommitteeSection = ({ title, members, startIndex }: { title: string, members: any[], startIndex: number }) => (
     <div className="mb-20 relative z-10 w-full">
       <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#4849F8]/10 w-full px-4">
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0A0D3A] to-[#4849F8]">
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0b0f19] to-[#4849F8]">
           {title}
         </span>
       </h3>
@@ -481,7 +481,7 @@ export const CommitteesSection = () => {
       <div className="container px-4 relative z-10">
         {/* <div className="max-w-4xl mx-auto text-center mb-16 px-4">
           <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
               Members of Conference
             </span>
           </h2>

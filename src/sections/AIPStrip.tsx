@@ -16,7 +16,7 @@ export const AIPStrip = () => {
           rel="noopener noreferrer"
           className="flex items-center gap-2.5 hover:scale-[1.02] transition-transform duration-300"
         >
-          <div className="h-9 w-9 bg-gradient-to-br from-[#4849F8] to-[#0A0D3A] rounded-lg flex items-center justify-center shadow-sm">
+          <div className="h-9 w-9 bg-gradient-to-br from-[#4849F8] to-[#0b0f19] rounded-lg flex items-center justify-center shadow-sm">
             <FaBook className="w-4 h-4 text-white" />
           </div>
           <div className="flex flex-col">

@@ -109,9 +109,9 @@ export const TeamSection = () => {
                   custom={index}
                 >
                   <div className="flex flex-col justify-center flex-grow space-y-2">
-                    <h3 className="font-bold text-xl md:text-2xl tracking-tight text-[#090B26] leading-tight">{member.name}</h3>
+                    <h3 className="font-bold text-xl md:text-2xl tracking-tight text-[#0b0f19] leading-tight">{member.name}</h3>
                     <p className="text-lg text-[#4849F8] font-bold">{member.role}</p>
-                    <p className="text-base md:text-lg text-[#090B26]/80 leading-relaxed font-medium">{member.bio}</p>
+                    <p className="text-base md:text-lg text-[#0b0f19]/80 leading-relaxed font-medium">{member.bio}</p>
                   </div>
                 </motion.div>
               ))}

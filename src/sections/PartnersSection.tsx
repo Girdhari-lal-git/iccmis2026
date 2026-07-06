@@ -134,7 +134,7 @@ export const PartnersSection = () => {
             className="font-bold leading-tight mt-3"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
-              background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
+              background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -146,7 +146,7 @@ export const PartnersSection = () => {
 
           <p
             className="mt-3 mx-auto text-base sm:text-lg"
-            style={{ color: "#090B26", opacity: 0.6, maxWidth: "38rem", lineHeight: 1.75 }}
+            style={{ color: "#0b0f19", opacity: 0.6, maxWidth: "38rem", lineHeight: 1.75 }}
           >
             ICCMIS-2026 is proudly supported by leading academic and industry partners dedicated to advancing research and innovation.
           </p>
@@ -174,7 +174,7 @@ export const PartnersSection = () => {
                   onClick={() => setActiveTab(tab.key)}
                   className="relative px-4 sm:px-5 py-2 text-xs sm:text-sm font-semibold rounded-lg transition-all duration-200 tracking-wide"
                   style={{
-                    color: isActive ? "#0A0D3A" : "#090B26",
+                    color: isActive ? "#0b0f19" : "#0b0f19",
                     opacity: isActive ? 1 : 0.5,
                     background: isActive ? "#ffffff" : "transparent",
                     boxShadow: isActive ? "0 1px 8px rgba(72,73,248,0.12)" : "none",
@@ -250,13 +250,13 @@ export const PartnersSection = () => {
                 <div className="flex flex-col gap-2 p-5 flex-grow">
                   <h3
                     className="font-bold text-base text-center leading-snug"
-                    style={{ color: "#0A0D3A" }}
+                    style={{ color: "#0b0f19" }}
                   >
                     {partner.name}
                   </h3>
                   <p
                     className="text-xs text-center leading-relaxed"
-                    style={{ color: "#090B26", opacity: 0.62 }}
+                    style={{ color: "#0b0f19", opacity: 0.62 }}
                   >
                     {partner.bio}
                   </p>

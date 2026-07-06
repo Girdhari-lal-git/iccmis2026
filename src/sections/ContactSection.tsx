@@ -104,13 +104,13 @@ export const ContactSection = () => {
           </span>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
               Contact Us
             </span>
           </h2>
           <p
             className="mt-4 mx-auto text-base sm:text-lg leading-relaxed"
-            style={{ color: "#090B26", opacity: 0.65, maxWidth: "36rem" }}
+            style={{ color: "#0b0f19", opacity: 0.65, maxWidth: "36rem" }}
           >
             Have questions or need more information? Reach out to our team directly.
           </p>
@@ -171,7 +171,7 @@ export const ContactSection = () => {
                     {item.label}
                   </h3>
                   {item.lines.map((line, j) => (
-                    <p key={j} className="text-sm leading-relaxed" style={{ color: "#090B26", opacity: 0.65 }}>
+                    <p key={j} className="text-sm leading-relaxed" style={{ color: "#0b0f19", opacity: 0.65 }}>
                       {line}
                     </p>
                   ))}
@@ -208,7 +208,7 @@ export const ContactSection = () => {
                 style={{
                   background: "#ffffff",
                   border: "1px solid rgba(72,73,248,0.15)",
-                  color: "#0A0D3A",
+                  color: "#0b0f19",
                   boxShadow: "0 2px 10px rgba(72,73,248,0.05)",
                 }}
                 onMouseEnter={(e) => {
@@ -244,7 +244,7 @@ export const ContactSection = () => {
               }}
             >
               <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#ABC4FF" }} />
-              <span className="text-xs font-medium" style={{ color: "#0A0D3A", opacity: 0.8 }}>
+              <span className="text-xs font-medium" style={{ color: "#0b0f19", opacity: 0.8 }}>
                 Poornima Institute · Jaipur, Rajasthan
               </span>
             </div> */}

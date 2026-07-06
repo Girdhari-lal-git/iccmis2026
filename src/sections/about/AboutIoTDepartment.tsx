@@ -57,7 +57,7 @@ export const AboutAppliedSciencesDepartment = () => {
               className="font-bold leading-tight mb-6"
               style={{
                 fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)",
-                color: "#0A0D3A",
+                color: "#0b0f19",
                 letterSpacing: "-0.01em",
               }}
             >
@@ -106,7 +106,7 @@ export const AboutAppliedSciencesDepartment = () => {
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
               Major Research Areas
             </h3>
             <div className="h-px w-16 bg-[#ABC4FF] mb-6" />
@@ -130,7 +130,7 @@ export const AboutAppliedSciencesDepartment = () => {
             viewport={{ once: true, amount: 0.2 }}
           >
             <div className="space-y-4">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
                 Vision of the Department
               </h3>
               <div className="h-px w-16 bg-[#DDF344]" />
@@ -140,7 +140,7 @@ export const AboutAppliedSciencesDepartment = () => {
             </div>
 
             <div className="space-y-4 pt-4 border-t border-slate-100">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
                 Mission of the Department
               </h3>
               <div className="h-px w-16 bg-[#DDF344]" />

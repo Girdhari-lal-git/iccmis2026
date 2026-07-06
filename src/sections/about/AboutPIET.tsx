@@ -74,7 +74,7 @@ export const AboutPIET = () => {
               className="font-bold leading-tight mb-6"
               style={{
                 fontSize: "clamp(1.6rem, 2.5vw, 2.2rem)",
-                color: "#0A0D3A",
+                color: "#0b0f19",
                 letterSpacing: "-0.01em",
               }}
             >
@@ -124,7 +124,7 @@ export const AboutPIET = () => {
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+            <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
               Institute Highlights
             </h3>
             <div className="h-px w-16 bg-[#ABC4FF] mb-6" />
@@ -148,7 +148,7 @@ export const AboutPIET = () => {
             viewport={{ once: true, amount: 0.2 }}
           >
             <div className="space-y-4">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
                 Vision of the Institute
               </h3>
               <div className="h-px w-16 bg-[#DDF344]" />
@@ -158,7 +158,7 @@ export const AboutPIET = () => {
             </div>
 
             <div className="space-y-4 pt-4 border-t border-slate-100">
-              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0A0D3A" }}>
+              <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
                 Mission of the Institute
               </h3>
               <div className="h-px w-16 bg-[#DDF344]" />

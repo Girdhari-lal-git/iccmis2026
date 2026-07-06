@@ -90,7 +90,7 @@ const TestimonialsColumn = (props: {
             <React.Fragment key={index}>
               {props.testimonials.map(({ text, imageSrc, name, username }) => (
                 <div className="card p-8 min-w-[300px]" key={username}>
-                  <div className="text-lg md:text-xl text-[#090B26]/90 leading-relaxed font-medium">&quot;{text}&quot;</div>
+                  <div className="text-lg md:text-xl text-[#0b0f19]/90 leading-relaxed font-medium">&quot;{text}&quot;</div>
                   <div className="flex items-center gap-4 mt-6">
                     <Image
                       width={56}
@@ -100,8 +100,8 @@ const TestimonialsColumn = (props: {
                       className="h-14 w-14 rounded-full border-2 border-[#4849F8]/10 shadow-sm"
                     />
                     <div className="flex flex-col">
-                      <div className="font-bold text-lg tracking-tight leading-tight text-[#090B26]">{name}</div>
-                      <div className="text-base text-[#090B26]/60 font-medium tracking-tight">{username}</div>
+                      <div className="font-bold text-lg tracking-tight leading-tight text-[#0b0f19]">{name}</div>
+                      <div className="text-base text-[#0b0f19]/60 font-medium tracking-tight">{username}</div>
                     </div>
                   </div>
                 </div>

@@ -565,7 +565,7 @@ const CommitteesSection = () => {
     return (
       <div className="mb-20 relative z-10 w-full">
         <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#4849F8]/10 w-full px-4">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0A0D3A] to-[#4849F8]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0b0f19] to-[#4849F8]">
             {title}
           </span>
         </h3>

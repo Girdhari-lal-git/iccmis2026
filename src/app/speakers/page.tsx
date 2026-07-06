@@ -198,10 +198,10 @@ const SpeakersSection = () => {
 
       <div className="container px-4 relative z-10 max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#090B26] mb-4">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#0b0f19] mb-4">
             Distinguished Keynote Speakers
           </h2>
-          <p className="text-[#090B26]/60 text-sm sm:text-base max-w-2xl mx-auto">
+          <p className="text-[#0b0f19]/60 text-sm sm:text-base max-w-2xl mx-auto">
             Meet the global experts, researchers, and academic leaders sharing their insights at ICCMIS-2026.
           </p>
           <div className="mx-auto mt-4 h-px w-16 bg-gradient-to-r from-[#ABC4FF] to-[#DDF344]" />
@@ -232,17 +232,17 @@ const SpeakersSection = () => {
 
                 {/* Speaker Details */}
                 <div className="flex-grow flex flex-col w-full">
-                  <h3 className="font-bold text-lg tracking-tight text-[#090B26] mb-1.5 group-hover:text-[#4849F8] transition-colors line-clamp-1">
+                  <h3 className="font-bold text-lg tracking-tight text-[#0b0f19] mb-1.5 group-hover:text-[#4849F8] transition-colors line-clamp-1">
                     {speaker.name}
                   </h3>
                   <p className="text-xs text-[#4849F8] font-bold mb-3 line-clamp-2 min-h-[2rem] flex items-center justify-center">
                     {speaker.designation}
                   </p>
                   <div className="mt-auto pt-3 border-t border-slate-100 w-full">
-                    <p className="text-xs text-[#090B26]/80 font-medium mb-1 line-clamp-2 min-h-[2rem]">
+                    <p className="text-xs text-[#0b0f19]/80 font-medium mb-1 line-clamp-2 min-h-[2rem]">
                       {speaker.institution}
                     </p>
-                    <p className="text-[10px] text-[#090B26]/50 font-bold uppercase tracking-wider">
+                    <p className="text-[10px] text-[#0b0f19]/50 font-bold uppercase tracking-wider">
                       {speaker.country}
                     </p>
                   </div>

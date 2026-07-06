@@ -102,7 +102,7 @@ export function BentoGridSection() {
             className="font-bold leading-tight mt-3"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
-              background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
+              background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -114,7 +114,7 @@ export function BentoGridSection() {
 
           <p
             className="mt-4 mx-auto text-base sm:text-lg"
-            style={{ color: "#090B26", opacity: 0.6, maxWidth: "38rem", lineHeight: 1.75 }}
+            style={{ color: "#0b0f19", opacity: 0.6, maxWidth: "38rem", lineHeight: 1.75 }}
           >
             Explore the key research areas and tracks covered at the 1st International Conference on Computational Mathematics and Intelligent Systems.
           </p>
@@ -157,7 +157,7 @@ export function BentoGridSection() {
                 </div>
                 <h3
                   className="font-bold text-base leading-snug"
-                  style={{ color: "#0A0D3A" }}
+                  style={{ color: "#0b0f19" }}
                 >
                   {f.title}
                 </h3>
@@ -166,7 +166,7 @@ export function BentoGridSection() {
               {/* Description */}
               <p
                 className="text-sm leading-relaxed flex-grow text-justify transition-opacity duration-300 opacity-65 group-hover:opacity-85"
-                style={{ color: "#090B26" }}
+                style={{ color: "#0b0f19" }}
               >
                 {f.description}
               </p>

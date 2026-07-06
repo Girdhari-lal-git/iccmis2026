@@ -117,7 +117,7 @@ export const IntroductionSection = () => {
             className="font-bold leading-tight mt-3"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
-              background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
+              background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -156,7 +156,7 @@ export const IntroductionSection = () => {
                 className="font-semibold mb-5 leading-snug"
                 style={{
                   fontSize: "clamp(1.2rem, 2.2vw, 1.55rem)",
-                  color: "#0A0D3A",
+                  color: "#0b0f19",
                   letterSpacing: "0.01em",
                 }}
               >
@@ -230,7 +230,7 @@ export const IntroductionSection = () => {
               }}
             >
               <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#ABC4FF" }} />
-              <span className="text-xs font-semibold" style={{ color: "#0A0D3A" }}>
+              <span className="text-xs font-semibold" style={{ color: "#0b0f19" }}>
                 ICCMIS-2026 · PIET Jaipur, India
               </span>
             </div>
@@ -279,7 +279,7 @@ export const IntroductionSection = () => {
                 </div>
                 <h3
                   className="font-bold text-base leading-snug"
-                  style={{ color: "#0A0D3A" }}
+                  style={{ color: "#0b0f19" }}
                 >
                   {card.title}
                 </h3>

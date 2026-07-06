@@ -24,7 +24,7 @@ const ContactHero = () => {
       className="relative w-full flex flex-col items-center justify-center overflow-hidden"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #070924 0%, #0A0D3A 55%, #001a70 100%)",
+        background: "linear-gradient(135deg, #4849F8 0%, #7688fa 50%, #ABC4FF 100%)",
       }}
     >
       {/* Grid texture */}
@@ -144,8 +144,8 @@ const ContactInfoSection = () => (
           {/* Subtle gradient overlay on hover */}
           <div className="absolute inset-0 bg-gradient-to-br from-[#ABC4FF]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
           
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0A0D3A]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0A0D3A] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
+          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
                <FaMapMarkerAlt className="w-8 h-8 text-white group-hover:text-[#ABC4FF] transition-colors duration-300" />
             </div>
           </div>
@@ -176,8 +176,8 @@ const ContactInfoSection = () => (
           {/* Subtle gradient overlay on hover */}
           <div className="absolute inset-0 bg-gradient-to-br from-[#ABC4FF]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
           
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0A0D3A]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0A0D3A] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
+          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
                <FaEnvelope className="w-8 h-8 text-white group-hover:text-[#ABC4FF] transition-colors duration-300" />
             </div>
           </div>
@@ -210,8 +210,8 @@ const ContactInfoSection = () => (
           {/* Subtle gradient overlay on hover */}
           <div className="absolute inset-0 bg-gradient-to-br from-[#ABC4FF]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
           
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0A0D3A]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0A0D3A] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
+          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
                <FaPhone className="w-8 h-8 text-white group-hover:text-[#ABC4FF] transition-colors duration-300" />
             </div>
           </div>
@@ -268,7 +268,7 @@ const MapSection = () => (
     <div className="container px-4 relative z-10 mx-auto max-w-7xl">
       <div className="max-w-4xl mx-auto text-center mb-16 px-4">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
             Find Us
           </span>
         </h2>
@@ -343,7 +343,7 @@ const FAQSection = () => (
     <div className="container px-4 relative z-10 max-w-6xl mx-auto">
       <div className="max-w-4xl mx-auto text-center mb-16 px-4">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0A0D3A]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
             Frequently Asked Questions
           </span>
         </h2>

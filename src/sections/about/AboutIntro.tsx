@@ -95,7 +95,7 @@ export const AboutIntro = () => {
             className="font-bold leading-tight mt-2"
             style={{
               fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-              background: "linear-gradient(135deg, #0A0D3A 30%, #0038c8 70%, #ABC4FF 100%)",
+              background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -104,7 +104,7 @@ export const AboutIntro = () => {
           >
             About ICCMIS-2026
           </h2>
-          <p className="mt-3 mx-auto text-base" style={{ color: "#090B26", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
+          <p className="mt-3 mx-auto text-base" style={{ color: "#0b0f19", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
             1st International Conference on Computational Mathematics and Intelligent Systems
           </p>
           <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
@@ -118,7 +118,7 @@ export const AboutIntro = () => {
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
         >
-          <div className="text-sm md:text-base leading-relaxed text-justify space-y-5" style={{ color: "#090B26", opacity: 0.72 }}>
+          <div className="text-sm md:text-base leading-relaxed text-justify space-y-5" style={{ color: "#0b0f19", opacity: 0.72 }}>
             <p>
               The 1st International Conference on Computational Mathematics and Intelligent Systems (ICCMIS-2026) is an international interdisciplinary conference dedicated to recent advancements in computational mathematics, intelligent systems, artificial intelligence, scientific computing, optimization techniques, mathematical modelling, data science, and emerging computational technologies.
             </p>
@@ -142,12 +142,12 @@ export const AboutIntro = () => {
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
         >
-          <h3 className="font-bold text-xl md:text-2xl mb-4" style={{ color: "#0A0D3A" }}>
+          <h3 className="font-bold text-xl md:text-2xl mb-4" style={{ color: "#0b0f19" }}>
             Conference Objectives
           </h3>
           <ul className="space-y-4">
             {objectives.map((obj, i) => (
-              <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#090B26", opacity: 0.8 }}>
+              <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#0b0f19", opacity: 0.8 }}>
                 <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#ABC4FF]" />
                 {obj}
               </li>
@@ -188,10 +188,10 @@ export const AboutIntro = () => {
                 >
                   {stat.number}
                 </div>
-                <div className="text-sm font-semibold leading-tight mb-1" style={{ color: "#0A0D3A" }}>
+                <div className="text-sm font-semibold leading-tight mb-1" style={{ color: "#0b0f19" }}>
                   {stat.label}
                 </div>
-                <div className="text-xs text-[#090B26]/50">
+                <div className="text-xs text-[#0b0f19]/50">
                   {stat.description}
                 </div>
               </motion.div>
