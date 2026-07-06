@@ -126,7 +126,7 @@ export function BentoGridSection() {
         </motion.div>
 
         {/* ── Cards grid ── */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden max-w-5xl mx-auto shadow-xl shadow-brand-neon/5">
           {features.map((f, i) => (
             <motion.div
               key={f.title}
@@ -135,20 +135,7 @@ export function BentoGridSection() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.2 }}
-              whileHover={{ y: -5, transition: { type: "spring", stiffness: 300, damping: 22 } }}
-              className="group relative flex flex-col gap-4 p-6 rounded-2xl bg-white transition-all duration-200"
-              style={{
-                border: "1px solid rgba(72,73,248,0.09)",
-                boxShadow: "0 2px 18px rgba(72,73,248,0.07)",
-              }}
-              onMouseEnter={(e) => {
-                (e.currentTarget as HTMLElement).style.border = `1px solid ${f.accent}55`;
-                (e.currentTarget as HTMLElement).style.boxShadow = `0 6px 28px ${f.accent}22`;
-              }}
-              onMouseLeave={(e) => {
-                (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.09)";
-                (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 18px rgba(72,73,248,0.07)";
-              }}
+              className="group relative flex flex-col gap-4 p-8 bg-white transition-all duration-300 hover:bg-slate-50/60"
             >
               {/* Subtle top accent line */}
               <div
@@ -159,7 +146,7 @@ export function BentoGridSection() {
               {/* Icon + title row */}
               <div className="flex items-center gap-3">
                 <div
-                  className="h-11 w-11 rounded-xl flex items-center justify-center flex-shrink-0"
+                  className="h-11 w-11 rounded-xl flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-hover:scale-110"
                   style={{
                     background: `${f.accent}15`,
                     border: `1px solid ${f.accent}30`,
@@ -178,8 +165,8 @@ export function BentoGridSection() {
 
               {/* Description */}
               <p
-                className="text-sm leading-relaxed flex-grow text-justify"
-                style={{ color: "#090B26", opacity: 0.65 }}
+                className="text-sm leading-relaxed flex-grow text-justify transition-opacity duration-300 opacity-65 group-hover:opacity-85"
+                style={{ color: "#090B26" }}
               >
                 {f.description}
               </p>

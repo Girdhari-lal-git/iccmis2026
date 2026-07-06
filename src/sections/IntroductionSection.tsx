@@ -141,163 +141,170 @@ export const IntroductionSection = () => {
           />
         </motion.div>
 
-        {/* ── Body: text + image ── */}
-        <div className="flex flex-col lg:flex-row gap-10 lg:gap-16 items-center mb-16">
-          {/* Text column */}
+        {/* ── Bento Grid Border Panel ── */}
+        <div className="max-w-6xl mx-auto border border-brand-neon/15 rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[1px] bg-brand-neon/15 shadow-xl shadow-brand-neon/5">
+          {/* Welcome Text Block */}
           <motion.div
-            className="w-full lg:w-1/2"
+            className="col-span-1 md:col-span-2 lg:col-span-2 p-8 sm:p-10 lg:p-12 bg-white flex flex-col justify-between"
             variants={fadeUp(0.1)}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
-            <h3
-              className="font-semibold mb-5 leading-snug"
-              style={{
-                fontSize: "clamp(1.2rem, 2.2vw, 1.55rem)",
-                color: "#0A0D3A",
-                letterSpacing: "0.01em",
-              }}
-            >
-              Welcome to ICCMIS-2026
-            </h3>
+            <div>
+              <h3
+                className="font-semibold mb-5 leading-snug"
+                style={{
+                  fontSize: "clamp(1.2rem, 2.2vw, 1.55rem)",
+                  color: "#0A0D3A",
+                  letterSpacing: "0.01em",
+                }}
+              >
+                Welcome to ICCMIS-2026
+              </h3>
 
-            <div className="text-sm leading-relaxed mb-8 space-y-4 text-justify" style={{ color: "#090B26", opacity: 0.72 }}>
-              <p>
-                The Department of Applied Sciences, Poornima Institute of Engineering and Technology (PIET), Jaipur, Rajasthan, India, proudly announces the 1st International Conference on Computational Mathematics and Intelligent Systems (ICCMIS-2026) to be held on 30th–31st October 2026 in Hybrid Mode.
-              </p>
-              <p>
-                ICCMIS-2026 aims to bring together researchers, academicians, mathematicians, scientists, industry professionals, innovators, and students from across the globe to exchange ideas, research findings, innovations, and practical experiences in the rapidly evolving fields of computational mathematics, scientific computing, mathematical modelling, optimization techniques, artificial intelligence, machine learning, data science, intelligent systems, and emerging computational technologies.
-              </p>
-              <p>
-                The conference will provide an excellent international platform for interdisciplinary discussions, keynote talks, invited lectures, technical paper presentations, workshops, special sessions, and networking opportunities among researchers, academicians, industry experts, and policymakers working in mathematics, computing, and intelligent systems.
-              </p>
-              <p>
-                The conference encourages high-quality original research contributions addressing theoretical developments, computational methodologies, algorithmic innovations, mathematical foundations, intelligent decision-making systems, optimization frameworks, and real-world applications in science, engineering, healthcare, finance, manufacturing, communication systems, and sustainable development.
-              </p>
+              <div className="text-sm leading-relaxed mb-8 space-y-4 text-justify" style={{ color: "#090B26", opacity: 0.72 }}>
+                <p>
+                  The Department of Applied Sciences, Poornima Institute of Engineering and Technology (PIET), Jaipur, Rajasthan, India, proudly announces the 1st International Conference on Computational Mathematics and Intelligent Systems (ICCMIS-2026) to be held on 30th–31st October 2026 in Hybrid Mode.
+                </p>
+                <p>
+                  ICCMIS-2026 aims to bring together researchers, academicians, mathematicians, scientists, industry professionals, innovators, and students from across the globe to exchange ideas, research findings, innovations, and practical experiences in the rapidly evolving fields of computational mathematics, scientific computing, mathematical modelling, optimization techniques, artificial intelligence, machine learning, data science, intelligent systems, and emerging computational technologies.
+                </p>
+                <p>
+                  The conference will provide an excellent international platform for interdisciplinary discussions, keynote talks, invited lectures, technical paper presentations, workshops, special sessions, and networking opportunities among researchers, academicians, industry experts, and policymakers working in mathematics, computing, and intelligent systems.
+                </p>
+                <p>
+                  The conference encourages high-quality original research contributions addressing theoretical developments, computational methodologies, algorithmic innovations, mathematical foundations, intelligent decision-making systems, optimization frameworks, and real-world applications in science, engineering, healthcare, finance, manufacturing, communication systems, and sustainable development.
+                </p>
+              </div>
             </div>
 
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
-              style={{
-                background: "#ABC4FF",
-                color: "white",
-                boxShadow: "0 4px 18px rgba(171,196,255,0.25)",
-              }}
-            >
-              Learn More
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
-            </Link>
+            <div>
+              <Link
+                href="/about"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
+                style={{
+                  background: "#ABC4FF",
+                  color: "white",
+                  boxShadow: "0 4px 18px rgba(171,196,255,0.25)",
+                }}
+              >
+                Learn More
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </Link>
+            </div>
           </motion.div>
 
-          {/* Image column */}
+          {/* Featured Image Block */}
           <motion.div
-            className="w-full lg:w-1/2 flex-shrink-0 flex items-center justify-center mt-8 lg:mt-0"
+            className="col-span-1 md:col-span-2 lg:col-span-2 relative min-h-[350px] lg:min-h-full overflow-hidden group/img bg-brand-cream/10"
             variants={fadeRight}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
           >
+            <Image
+              src={pic3}
+              alt="ICCMIS-2026 Conference"
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover transition-transform duration-700 group-hover/img:scale-105"
+              priority
+            />
+            {/* Gradient overlay */}
             <div
-              className="relative w-full rounded-3xl overflow-hidden"
+              className="absolute inset-0 z-10 pointer-events-none"
               style={{
-                boxShadow: "0 0 0 1px rgba(72,73,248,0.05), 0 20px 40px -10px rgba(72,73,248,0.15)",
+                background: "linear-gradient(180deg, transparent 40%, rgba(9,11,38,0.7) 100%)",
+              }}
+            />
+            {/* Caption badge */}
+            <div
+              className="absolute bottom-6 left-6 right-6 z-20 flex items-center gap-2 px-3 py-2 rounded-lg max-w-max transition-all duration-300 group-hover/img:translate-x-1"
+              style={{
+                background: "rgba(255,255,255,0.85)",
+                backdropFilter: "blur(8px)",
+                border: "1px solid rgba(72,73,248,0.15)",
               }}
             >
-              {/* Gradient overlay on image */}
-              <div
-                className="absolute inset-0 z-10 pointer-events-none"
-                style={{
-                  background: "linear-gradient(180deg, transparent 55%, rgba(7,9,36,0.8) 100%)",
-                }}
-              />
-              <Image
-                src={pic3}
-                alt="ICCMIS-2026 Conference"
-                width={800}
-                height={500}
-                className="w-full aspect-[4/3] sm:aspect-video object-cover"
-                priority
-              />
-              {/* Caption badge */}
-              <div
-                className="absolute bottom-4 left-4 right-4 z-20 flex items-center gap-2 px-3 py-2 rounded-lg"
-                style={{
-                  background: "rgba(255,255,255,0.82)",
-                  backdropFilter: "blur(10px)",
-                  border: "1px solid rgba(72,73,248,0.15)",
-                }}
-              >
-                <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#ABC4FF" }} />
-                <span className="text-xs font-medium" style={{ color: "#0A0D3A", opacity: 0.8 }}>
-                  ICCMIS-2026 · PIET Jaipur, India
-                </span>
-              </div>
+              <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#ABC4FF" }} />
+              <span className="text-xs font-semibold" style={{ color: "#0A0D3A" }}>
+                ICCMIS-2026 · PIET Jaipur, India
+              </span>
             </div>
           </motion.div>
-        </div>
 
-        {/* ── Feature cards ── */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-5">
+          {/* Feature Cards */}
           {featureCards.map((card, index) => (
             <motion.div
               key={card.id}
               variants={{
-                hidden: { opacity: 0, y: 20, scale: 0.97 },
+                hidden: { opacity: 0, y: 20 },
                 visible: {
                   opacity: 1,
                   y: 0,
-                  scale: 1,
                   transition: { delay: 0.1 * index, duration: 0.5, ease: [0.22, 1, 0.36, 1] },
                 },
               }}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, amount: 0.15 }}
-              whileHover={{ y: -4, transition: { type: "spring", stiffness: 300, damping: 22 } }}
-              className="flex items-start gap-4 p-5 rounded-xl transition-all duration-200"
-              style={{
-                background: "#ffffff",
-                border: "1px solid rgba(72,73,248,0.10)",
-                boxShadow: "0 2px 16px rgba(72,73,248,0.07)",
-              }}
-              onMouseEnter={(e) => {
-                (e.currentTarget as HTMLElement).style.border = `1px solid ${card.color}50`;
-                (e.currentTarget as HTMLElement).style.boxShadow = `0 4px 20px ${card.color}20`;
-              }}
-              onMouseLeave={(e) => {
-                (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.10)";
-                (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(72,73,248,0.07)";
-              }}
+              className="group relative flex flex-col gap-4 p-8 bg-white transition-all duration-300 hover:bg-slate-50/60"
             >
-              {/* Icon */}
+              {/* Subtle top accent line */}
               <div
-                className="h-11 w-11 rounded-xl flex items-center justify-center flex-shrink-0"
-                style={{ background: `${card.color}18`, border: `1px solid ${card.color}30` }}
-              >
-                <Image
-                  src={`/assets/${card.icon}.png`}
-                  alt={card.title}
-                  width={22}
-                  height={22}
-                  className="w-5 h-5 object-contain"
-                  style={{ filter: "none", opacity: 0.85 }}
-                />
-              </div>
+                className="absolute top-0 left-6 right-6 h-[2px] rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                style={{ background: `linear-gradient(90deg, ${card.color}, transparent)` }}
+              />
 
-              <div>
+              {/* Icon + title row */}
+              <div className="flex items-center gap-3">
+                <div
+                  className="h-11 w-11 rounded-xl flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-hover:scale-110"
+                  style={{
+                    background: `${card.color}15`,
+                    border: `1px solid ${card.color}30`,
+                  }}
+                >
+                  <Image
+                    src={`/assets/${card.icon}.png`}
+                    alt={card.title}
+                    width={22}
+                    height={22}
+                    className="w-5 h-5 object-contain"
+                    style={{ filter: "none", opacity: 0.85 }}
+                  />
+                </div>
                 <h3
-                  className="font-semibold text-base mb-1.5"
-                  style={{ color: card.color }}
+                  className="font-bold text-base leading-snug"
+                  style={{ color: "#0A0D3A" }}
                 >
                   {card.title}
                 </h3>
-                <p className="text-sm leading-relaxed" style={{ color: "#090B26", opacity: 0.65 }}>
-                  {card.description}
-                </p>
+              </div>
+
+              {/* Description */}
+              <p
+                className="text-sm leading-relaxed flex-grow text-justify transition-opacity duration-300 opacity-65 group-hover:opacity-85"
+                style={{ color: "#090B26" }}
+              >
+                {card.description}
+              </p>
+
+              {/* Bottom accent dot */}
+              <div className="flex items-center gap-1.5 mt-auto pt-4">
+                <span
+                  className="h-1.5 w-1.5 rounded-full"
+                  style={{ background: card.color }}
+                />
+                <span
+                  className="text-[11px] font-semibold tracking-wider uppercase"
+                  style={{ color: card.color }}
+                >
+                  ICCMIS-2026
+                </span>
               </div>
             </motion.div>
           ))}
