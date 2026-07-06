@@ -1,6 +1,18 @@
 "use client";
 import { motion } from "framer-motion";
-import { FaCalendarAlt, FaFileAlt, FaCheckCircle, FaExclamationTriangle, FaAward, FaChartBar } from "react-icons/fa";
+import { 
+  FaCalendarAlt, 
+  FaFileAlt, 
+  FaCheckCircle, 
+  FaExclamationTriangle, 
+  FaAward, 
+  FaChartBar, 
+  FaExternalLinkAlt, 
+  FaBookOpen, 
+  FaShieldAlt, 
+  FaInfoCircle, 
+  FaGavel 
+} from "react-icons/fa";
 
 // CallForPaperHero Component
 const CallForPaperHero = () => {
@@ -94,20 +106,16 @@ const CallForPaperHero = () => {
             className="flex flex-wrap gap-3 justify-center"
           >
             <a
-              href="https://cmt3.research.microsoft.com/"
+              href="https://cmt3.research.microsoft.com/ICCMIS2026/Submission/Index"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] hover:shadow-xl active:scale-95"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] hover:shadow-xl active:scale-95 bg-white text-[#4849F8]"
               style={{
-                background: "#ABC4FF",
-                color: "white",
-                boxShadow: "0 4px 20px rgba(171,196,255,0.3)",
+                boxShadow: "0 4px 20px rgba(255,255,255,0.2)",
               }}
             >
               Submit via CMT
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M5 12h14M12 5l7 7-7 7" />
-              </svg>
+              <FaExternalLinkAlt className="text-xs" />
             </a>
           </motion.div>
         </motion.div>
@@ -159,10 +167,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
   );
 }
 
-// CallForPaperContent Component
-const TEAL = "#ABC4FF";
-const PURPLE = "#DDF344";
-
+// Data Sets
 const tracksData = [
   {
     title: "Track 1: Advanced Computational Mathematical Methods",
@@ -183,7 +188,7 @@ const tracksData = [
     items: [
       "Climate Change and Environmental Simulation (SDG 13)",
       "Sustainable Agriculture and Crop Planning Optimization (SDG 2)",
-      "Optimization Models for Sustainable Resource Management",
+      "Optimization Models for Sustainable Resource",
       "Smart Cities and Urban Systems Modeling (SDG 9)",
       "Predictive Analytics and Intelligent Simulation",
       "Geospatial and Remote Sensing Analytics",
@@ -198,6 +203,7 @@ const tracksData = [
       "Computational Fluid Dynamics and Heat Transfer",
       "Computational Engineering and Smart Manufacturing",
       "Computational Optimization in Industry and Logistics",
+      "Smart Manufacturing and Industrial Systems Modeling",
       "Smart Transportation and Network Optimization",
       "Smart Energy Systems for Renewable Energy and Grid Optimization",
       "Sustainable Materials and Green Engineering",
@@ -230,12 +236,37 @@ const importantDates = [
   { label: "Conference Dates", date: "30–31 October 2026", highlight: true },
 ];
 
-const submissionSteps = [
-  { num: "01", title: "Format & Length", body: "Recommended paper length: 10–12 pages. Must follow Springer guidelines using Word or LaTeX templates." },
-  { num: "02", title: "Originality & AI Policy", body: "Plagiarism index must be below 15% (excluding references). AI-generated content similarity must be 0%." },
-  { num: "03", title: "CMT Submission Portal", body: "Papers must be submitted online through the Microsoft CMT platform.", link: { label: "Microsoft CMT Portal", href: "https://cmt3.research.microsoft.com/" } },
-  { num: "04", title: "Double-Blind Review", body: "Every paper is double-blind peer-reviewed by at least two independent reviewers." },
-  { num: "05", title: "Camera-Ready File", body: "Upon acceptance, submit revised camera-ready source files, reviewer remarks, payment proof, and signed copyright forms." },
+const registrationFees = [
+  { category: "Faculty (Non-Member)", earlyBird: "INR 8,000", regular: "INR 9,000" },
+  { category: "Faculty (Member*)", earlyBird: "INR 7,000", regular: "INR 8,000" },
+  { category: "Faculty (Non-Member) with International Co-Author", earlyBird: "INR 7,000", regular: "INR 8,000" },
+  { category: "Faculty (Member*) with International Co-Author", earlyBird: "INR 6,500", regular: "INR 7,500" },
+  { category: "International Author (Non-Member)", earlyBird: "USD 120", regular: "USD 150" },
+  { category: "International Author (Member*)", earlyBird: "USD 100", regular: "USD 120" },
+  { category: "Corporate / Industry Professional", earlyBird: "INR 8,500", regular: "INR 9,500" },
+  { category: "Ph.D. Scholar", earlyBird: "INR 6,500", regular: "INR 7,500" },
+  { category: "PG / UG Student", earlyBird: "INR 4,500", regular: "INR 5,500" },
+  { category: "Attendee", earlyBird: "INR 1,500", regular: "INR 2,000" },
+];
+
+const registrationIncludes = [
+  "Conference Proceedings Access",
+  "Participation Certificate",
+  "Conference Kit (Offline Participants)",
+  "Technical Sessions",
+  "Keynote Sessions",
+  "Lunch & Refreshments (Offline Participants)"
+];
+
+const qaMeasures = [
+  "Rigorous double-blind peer-review process",
+  "Minimum two independent reviewers for each paper",
+  "Technical quality evaluation by domain experts",
+  "Plagiarism verification using standard plagiarism detection tools",
+  "AI-generated content verification",
+  "Ethical compliance monitoring",
+  "Springer formatting and template verification",
+  "Final technical approval by the Technical Program Committee"
 ];
 
 const CallForPaperContent = () => {
@@ -246,7 +277,7 @@ const CallForPaperContent = () => {
 
   return (
     <div
-      className="relative w-full overflow-hidden animate-fade-in"
+      className="relative w-full overflow-hidden"
       style={{ background: "linear-gradient(180deg, #ffffff 0%, #FDFDF6 50%, #FDFDF6 100%)" }}
     >
       {/* Faint grid */}
@@ -262,9 +293,9 @@ const CallForPaperContent = () => {
 
       <div className="relative z-10 w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 py-20 flex flex-col gap-24 max-w-7xl mx-auto">
 
-        {/* ── Section 1: Intro & Call for Papers ── */}
+        {/* ── Section 1: Intro & Invitation ── */}
         <motion.div id="call-for-papers" variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }}>
-          <SectionHeading label="Call for Papers" title="Submission Invitation" />
+          <SectionHeading label="Introduction" title="Call for Papers Invitation" />
 
           <div
             className="rounded-2xl p-7 md:p-10 space-y-6"
@@ -274,7 +305,10 @@ const CallForPaperContent = () => {
               ICCMIS-2026 invites original, unpublished, and high-quality research papers from academicians, researchers, mathematicians, scientists, industry professionals, and students.
             </p>
             <p className="text-sm md:text-base leading-relaxed text-justify text-slate-700">
-              Authors are encouraged to submit innovative research contributions, theoretical developments, mathematical models, computational methodologies, algorithmic innovations, experimental analyses, practical implementations, and review articles related to conference themes. All submitted papers must represent original work and should not be under consideration elsewhere.
+              Authors are encouraged to submit innovative research contributions, theoretical developments, mathematical models, computational methodologies, algorithmic innovations, experimental analyses, practical implementations, and review articles related to conference themes.
+            </p>
+            <p className="text-sm md:text-base leading-relaxed text-justify text-slate-700 font-semibold text-slate-900 border-l-4 border-[#4849F8] pl-4">
+              All submitted papers must represent original work and should not be under consideration elsewhere.
             </p>
           </div>
         </motion.div>
@@ -287,11 +321,12 @@ const CallForPaperContent = () => {
             desc="Broad themes covering computational mathematics, modeling, optimization, and intelligent applications."
           />
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-7xl mx-auto">
             {tracksData.map((track, idx) => (
               <div 
                 key={idx}
-                className="bg-white p-6 sm:p-8 flex flex-col hover:bg-slate-50/60 transition-all duration-300"
+                className="bg-white p-6 sm:p-8 flex flex-col rounded-2xl transition-all duration-300 hover:shadow-lg"
+                style={{ border: "1px solid rgba(72,73,248,0.08)" }}
               >
                 <h3 className="font-bold text-lg text-[#0b0f19] mb-4 border-b pb-3 flex items-center gap-2">
                   <span className="h-4 w-1 bg-[#ABC4FF] rounded-full inline-block" />
@@ -300,7 +335,7 @@ const CallForPaperContent = () => {
                 <ul className="space-y-2.5 flex-grow">
                   {track.items.map((item, itemIdx) => (
                     <li key={itemIdx} className="flex gap-2 text-xs sm:text-sm text-slate-600 leading-normal">
-                      <span className="h-1.5 w-1.5 rounded-full mt-1.5 bg-[#DDF344] flex-shrink-0" />
+                      <span className="h-1.5 w-1.5 rounded-full mt-1.5 bg-[#ABC4FF] flex-shrink-0" />
                       {item}
                     </li>
                   ))}
@@ -310,213 +345,515 @@ const CallForPaperContent = () => {
           </div>
         </motion.div>
 
-        {/* ── Section 3: Submission Steps & Dates ── */}
-        <motion.div variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
-          <SectionHeading label="Information" title="Guidelines & Important Dates" />
+        {/* ── Section 3: Paper Submission Guidelines ── */}
+        <motion.div id="guidelines" variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
+          <SectionHeading label="Guidelines" title="Paper Submission Guidelines" />
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
-            {/* Guidelines Card (Left) */}
-            <div className="lg:col-span-7 bg-white p-7 md:p-8 space-y-6">
-              <h3 className="font-bold text-lg mb-4 text-[#0b0f19]">Submission Process</h3>
-              <ol className="space-y-5">
-                {submissionSteps.map((step, i) => (
-                  <li key={i} className="flex gap-4">
-                    <span
-                      className="flex-shrink-0 h-8 w-8 rounded-lg flex items-center justify-center text-xs font-bold"
-                      style={{
-                        background: i % 2 === 0 ? `${TEAL}18` : `${PURPLE}18`,
-                        color: i % 2 === 0 ? TEAL : PURPLE,
-                        border: `1px solid ${i % 2 === 0 ? TEAL : PURPLE}30`,
-                      }}
-                    >
-                      {step.num}
-                    </span>
-                    <div>
-                      <p className="text-sm font-semibold mb-1 text-[#0b0f19]">{step.title}</p>
-                      <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">{step.body}</p>
-                      {step.link && (
-                        <a
-                          href={step.link.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-xs font-bold hover:underline mt-1 inline-block"
-                          style={{ color: TEAL }}
-                        >
-                          {step.link.label} &rarr;
-                        </a>
-                      )}
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            </div>
-
-            {/* Dates (Right) */}
-            <div className="lg:col-span-5 bg-white p-7 md:p-8 flex flex-col gap-6">
-              <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
-                <FaCalendarAlt className="text-[#4849F8]" />
-                Important Dates
-              </h3>
-              <div className="space-y-3">
-                {importantDates.map((d, i) => (
-                  <div
-                    key={i}
-                    className="flex items-center justify-between gap-4 py-2 px-3 rounded-lg border border-transparent"
-                    style={{
-                      background: d.highlight ? `${TEAL}10` : "rgba(72,73,248,0.02)",
-                      border: d.highlight ? `1px solid ${TEAL}30` : "1px solid transparent",
-                    }}
-                  >
-                    <span className="text-xs sm:text-sm font-semibold text-slate-700 flex items-center gap-2">
-                      <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: d.highlight ? TEAL : "rgba(72,73,248,0.25)" }} />
-                      {d.label}
-                    </span>
-                    <span className="text-xs sm:text-sm font-bold text-[#0038c8]" style={{ color: d.highlight ? TEAL : "#0038c8" }}>{d.date}</span>
-                  </div>
-                ))}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto">
+            {/* Left Card: Guidelines List */}
+            <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+              <div>
+                <h3 className="font-bold text-lg mb-3 text-[#0b0f19] flex items-center gap-2">
+                  <FaFileAlt className="text-[#4849F8]" />
+                  Manuscript Preparation
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-500 mb-4 italic">
+                  Authors must submit original and unpublished manuscripts written in English.
+                </p>
+                <ul className="space-y-3">
+                  {[
+                    "Papers must follow Springer formatting guidelines.",
+                    "Manuscripts should be prepared using Springer MS Word or LaTeX templates.",
+                    "Recommended paper length: 10–12 pages.",
+                    "Similarity index must be below 15% (excluding references).",
+                    "AI-generated content similarity must be 0% or negligible.",
+                    "Papers must clearly state objectives, methodology, results, and conclusions."
+                  ].map((bullet, i) => (
+                    <li key={i} className="flex gap-3 text-xs sm:text-sm text-slate-600 leading-normal">
+                      <FaCheckCircle className="text-emerald-500 w-4 h-4 mt-0.5 flex-shrink-0" />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
 
-              {/* Template Links */}
-              <div className="pt-4 border-t border-slate-100 space-y-3">
-                <h4 className="font-bold text-sm text-[#0b0f19]">Springer LNCS Formatting</h4>
-                <p className="text-xs text-slate-500 leading-normal">
-                  Manuscripts must be strictly formatted according to the Springer Lecture Notes in Computer Science (LNCS) guidelines.
+              <div className="border-t border-slate-100 pt-6">
+                <h3 className="font-bold text-lg mb-3 text-[#0b0f19] flex items-center gap-2">
+                  <FaShieldAlt className="text-[#4849F8]" />
+                  Submission Process
+                </h3>
+                <ul className="space-y-3">
+                  {[
+                    "Papers must be submitted through the online submission portal.",
+                    "All submissions will undergo a rigorous double-blind peer-review process.",
+                    "At least one author of each accepted paper must register and present the paper."
+                  ].map((bullet, i) => (
+                    <li key={i} className="flex gap-3 text-xs sm:text-sm text-slate-600 leading-normal">
+                      <FaCheckCircle className="text-[#4849F8] w-4 h-4 mt-0.5 flex-shrink-0" />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {/* Right Card: Portals & Templates */}
+            <div className="flex flex-col gap-6">
+              {/* Submission Portal Card */}
+              <div 
+                className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4" 
+                style={{ border: "1px solid rgba(72,73,248,0.08)", boxShadow: "0 4px 20px rgba(72,73,248,0.02)" }}
+              >
+                <h3 className="font-bold text-lg text-[#0b0f19]">Paper Submission Portal</h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Authors are required to submit manuscripts through the official Microsoft CMT Submission System.
                 </p>
+                
                 <a
-                  href="https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines"
+                  href="https://cmt3.research.microsoft.com/ICCMIS2026/Submission/Index"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-xs font-bold text-[#4849F8] hover:underline block"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.02] hover:shadow-md bg-[#4849F8] text-white w-full"
                 >
-                  Springer Author Guidelines Link &rarr;
+                  Microsoft CMT Submission System
+                  <FaExternalLinkAlt className="text-xs" />
                 </a>
+
+                <div className="bg-slate-50 border border-slate-100 rounded-xl p-4 mt-2">
+                  <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Microsoft CMT Acknowledgement</h4>
+                  <p className="text-[11px] sm:text-xs text-slate-500 leading-relaxed">
+                    The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided free of charge by Microsoft, including Azure cloud support and software services.
+                  </p>
+                </div>
+              </div>
+
+              {/* Springer LNCS Templates Card */}
+              <div 
+                className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4" 
+                style={{ border: "1px solid rgba(72,73,248,0.08)", boxShadow: "0 4px 20px rgba(72,73,248,0.02)" }}
+              >
+                <h3 className="font-bold text-lg text-[#0b0f19]">Springer LNCS Templates</h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Authors must prepare manuscripts strictly according to Springer LNCS formatting guidelines.
+                </p>
+
+                <div className="flex flex-col gap-3">
+                  <a
+                    href="https://www.overleaf.com/latex/templates/springer-lecture-notes-in-computer-science/mvsnzybwlhzc"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-between px-4 py-3 rounded-xl border border-slate-200 hover:bg-slate-50 transition-colors text-xs sm:text-sm font-medium text-slate-700"
+                  >
+                    <span>Springer LNNS or CCIS LaTeX Template (Overleaf)</span>
+                    <FaExternalLinkAlt className="text-slate-400 text-xs" />
+                  </a>
+
+                  <a
+                    href="https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-between px-4 py-3 rounded-xl border border-slate-200 hover:bg-slate-50 transition-colors text-xs sm:text-sm font-medium text-slate-700"
+                  >
+                    <span>Springer Author Guidelines Link</span>
+                    <FaExternalLinkAlt className="text-slate-400 text-xs" />
+                  </a>
+                </div>
               </div>
             </div>
           </div>
         </motion.div>
 
-        {/* ── Section 4: Policies (Review, AI, Indexing, Ethics) ── */}
-        <motion.div variants={fadeUp(0.1)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
-          <SectionHeading label="Policies" title="Review Policy & AI Guidelines" />
+        {/* ── Section 4: Important Dates & Registration ── */}
+        <motion.div id="dates-and-registration" variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
+          <SectionHeading label="Schedule & Fees" title="Important Dates & Registration" />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
-            {/* Peer Review Card */}
-            <div className="bg-white p-6 sm:p-8 space-y-4">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 max-w-7xl mx-auto items-start">
+            
+            {/* Dates & Inclusion (Left 5 Cols) */}
+            <div className="lg:col-span-5 flex flex-col gap-6">
+              {/* Important Dates Box */}
+              <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+                <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
+                  <FaCalendarAlt className="text-[#4849F8]" />
+                  Important Dates
+                </h3>
+                <div className="space-y-3">
+                  {importantDates.map((d, i) => (
+                    <div
+                      key={i}
+                      className="flex items-center justify-between gap-4 py-2 px-3 rounded-lg border border-transparent"
+                      style={{
+                        background: d.highlight ? `rgba(72,73,248,0.07)` : "rgba(72,73,248,0.02)",
+                        border: d.highlight ? `1px solid rgba(72,73,248,0.2)` : "1px solid transparent",
+                      }}
+                    >
+                      <span className="text-xs sm:text-sm font-semibold text-slate-700 flex items-center gap-2">
+                        <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: d.highlight ? "#4849F8" : "rgba(72,73,248,0.25)" }} />
+                        {d.label}
+                      </span>
+                      <span className="text-xs sm:text-sm font-bold text-[#4849F8]">{d.date}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Registration Includes */}
+              <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+                <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
+                  <FaAward className="text-[#4849F8]" />
+                  Registration Includes
+                </h3>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2">
+                  {registrationIncludes.map((item, i) => (
+                    <li key={i} className="flex gap-2.5 text-xs sm:text-sm text-slate-600 leading-normal">
+                      <FaCheckCircle className="text-emerald-500 w-4 h-4 mt-0.5 flex-shrink-0" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {/* Registration Table (Right 7 Cols) */}
+            <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+              <div>
+                <h3 className="font-bold text-lg text-[#0b0f19] mb-1">Registration Categories & Fee Details</h3>
+                <p className="text-xs text-slate-400 mb-4">
+                  (Tentative and subject to revision based on publication and conference requirements)
+                </p>
+                
+                <div className="overflow-x-auto border border-slate-100 rounded-xl">
+                  <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                      <tr className="bg-slate-50 text-slate-600 font-semibold border-b border-slate-100">
+                        <th className="py-3 px-4">Category</th>
+                        <th className="py-3 px-4 text-center">Early Bird</th>
+                        <th className="py-3 px-4 text-center">Regular</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100 text-slate-700">
+                      {registrationFees.map((fee, idx) => (
+                        <tr key={idx} className="hover:bg-slate-50/50 transition-colors">
+                          <td className="py-3 px-4 font-medium text-slate-800">{fee.category}</td>
+                          <td className="py-3 px-4 text-center font-bold text-[#4849F8]">{fee.earlyBird}</td>
+                          <td className="py-3 px-4 text-center font-bold text-[#4849F8]">{fee.regular}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+
+                <p className="text-[11px] text-slate-400 leading-relaxed mt-4">
+                  <strong>*Member:</strong> Applicable to members of the professional society/technical partner associated with ICCMIS-2026. Eligible memberships will be notified in the final conference announcement.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </motion.div>
+
+        {/* ── Section 5: Review Process & Quality Assurance ── */}
+        <motion.div id="review-process" variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
+          <SectionHeading label="Quality" title="Review Process & Quality Assurance" />
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto items-stretch">
+            {/* Left: Review Policy & Criteria */}
+            <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6 justify-between" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+              <div className="space-y-4">
+                <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
+                  <FaFileAlt className="text-[#4849F8]" />
+                  Peer Review Policy
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
+                  ICCMIS-2026 follows a rigorous double-blind peer-review process to ensure publication quality and research integrity. Each submitted manuscript will be reviewed by at least two independent reviewers based on the following key metrics:
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-2">
+                  {[
+                    "Originality",
+                    "Technical Quality",
+                    "Research Contribution",
+                    "Clarity of Presentation",
+                    "Relevance to Conference Themes",
+                    "Practical Significance"
+                  ].map((criteria, i) => (
+                    <div key={i} className="flex items-center gap-2 text-xs sm:text-sm text-slate-600">
+                      <FaCheckCircle className="text-emerald-500 w-3.5 h-3.5 flex-shrink-0" />
+                      <span>{criteria}</span>
+                    </div>
+                  ))}
+                </div>
+                <p className="text-xs text-slate-500 leading-relaxed pt-2">
+                  The final acceptance decision will be made by the Technical Program Committee based on reviewer recommendations and conference quality standards.
+                </p>
+              </div>
+
+              {/* Expected Stats Grid */}
+              <div className="border-t border-slate-100 pt-6">
+                <h4 className="font-bold text-sm text-slate-800 mb-3 flex items-center gap-2">
+                  <FaChartBar className="text-[#4849F8]" />
+                  Expected Conference Statistics
+                </h4>
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                  {[
+                    { value: "250–350", label: "Paper Submissions" },
+                    { value: "80–120", label: "Accepted Papers" },
+                    { value: "30–35%", label: "Acceptance Rate" },
+                    { value: "20–30%", label: "International Participation" },
+                    { value: "60+", label: "Reviewers & TPC" },
+                    { value: "2", label: "Min Reviews per Paper" }
+                  ].map((stat, i) => (
+                    <div key={i} className="bg-slate-50 rounded-xl p-2.5 text-center border border-slate-100">
+                      <span className="block font-extrabold text-sm sm:text-base text-[#4849F8]">{stat.value}</span>
+                      <span className="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">{stat.label}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* Right: Quality Assurance Measures */}
+            <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
               <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
-                <FaFileAlt className="text-[#4849F8]" />
-                Peer Review Policy
+                <FaShieldAlt className="text-[#4849F8]" />
+                Quality Assurance Mechanism
               </h3>
-              <p className="text-sm text-slate-600 text-justify leading-relaxed">
-                ICCMIS-2026 follows a rigorous double-blind peer-review process to ensure publication quality and research integrity. Each submitted manuscript will be reviewed by at least two independent reviewers based on:
+              <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
+                ICCMIS-2026 is committed to maintaining high standards of academic quality, originality, and ethical publication practices. The conference executes the following verification filters:
               </p>
-              <ul className="space-y-2 ml-4">
-                {["Originality & novelty", "Technical rigor and methodology", "Research contribution and clarity", "Relevance to conference tracks", "Practical significance and applications"].map((li, i) => (
-                  <li key={i} className="flex items-center gap-2 text-xs sm:text-sm text-slate-500">
-                    <FaCheckCircle className="text-emerald-500 w-3.5 h-3.5 flex-shrink-0" />
-                    {li}
+              <ul className="space-y-3.5">
+                {qaMeasures.map((measure, i) => (
+                  <li key={i} className="flex gap-3 text-xs sm:text-sm text-slate-600 leading-normal">
+                    <span
+                      className="flex-shrink-0 h-6 w-6 rounded-lg flex items-center justify-center text-[11px] font-bold"
+                      style={{
+                        background: "rgba(72,73,248,0.07)",
+                        color: "#4849F8",
+                        border: "1px solid rgba(72,73,248,0.12)"
+                      }}
+                    >
+                      {i + 1}
+                    </span>
+                    <span>{measure}</span>
                   </li>
                 ))}
               </ul>
-              <p className="text-xs text-slate-500 italic">
-                *The final acceptance decision is made by the Technical Program Committee based on reviewer recommendations.
+              <p className="text-xs text-slate-500 italic mt-auto pt-4 border-t border-slate-100">
+                *Only high-quality papers meeting the conference review standards and ethical requirements will be considered for acceptance and presentation.
               </p>
             </div>
+          </div>
+        </motion.div>
 
-            {/* AI Policy Card */}
-            <div className="bg-white p-6 sm:p-8 space-y-4">
-              <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
-                <FaExclamationTriangle className="text-amber-500" />
-                AI-Generated Content Policy
-              </h3>
-              <p className="text-sm text-slate-600 text-justify leading-relaxed">
-                ICCMIS-2026 is committed to maintaining the highest standards of academic integrity. Submitted work must be written primarily through human intellectual contribution.
-              </p>
-              <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-2 text-xs sm:text-sm text-amber-800">
-                <p>&bull; <strong>Plagiarism Index:</strong> Must be below 15% (excluding references).</p>
-                <p>&bull; <strong>AI-generated Content:</strong> Must be 0% or negligible.</p>
-                <p>&bull; AI tools may only be used for language/grammar refinement. Fabricated data or generated technical content is strictly prohibited.</p>
+        {/* ── Section 6: AI-Generated Content Policy ── */}
+        <motion.div id="ai-policy" variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
+          <SectionHeading label="Policies" title="AI-Generated Content & Ethics Policy" />
+
+          <div 
+            className="bg-white rounded-2xl p-6 sm:p-8 space-y-8 max-w-7xl mx-auto"
+            style={{ border: "1px solid rgba(72,73,248,0.08)", boxShadow: "0 4px 24px rgba(72,73,248,0.04)" }}
+          >
+            {/* Header Info Banner */}
+            <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 flex flex-col sm:flex-row gap-4 items-start">
+              <FaExclamationTriangle className="text-amber-500 text-2xl flex-shrink-0 mt-0.5" />
+              <div>
+                <h4 className="font-bold text-amber-900 text-sm sm:text-base">Important Notice on Academic Integrity</h4>
+                <p className="text-xs sm:text-sm text-amber-800 leading-relaxed mt-1">
+                  ICCMIS-2026 is committed to maintaining the highest standards of academic integrity, originality, and ethical publication practices. Authors submitting manuscripts must ensure that the submitted work is entirely original and written primarily through human intellectual contribution.
+                </p>
               </div>
-              <p className="text-xs text-slate-500">
-                Manuscripts violating these limits may be rejected immediately without review and reported to respective institutions if necessary.
-              </p>
-            </div>
-          </div>
-        </motion.div>
-
-        {/* ── Section 5: Publication, Indexing & Ethics ── */}
-        <motion.div variants={fadeUp(0.1)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
-          <SectionHeading label="Standards" title="Publication, Indexing & Ethics" />
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto">
-            {/* Publication */}
-            <div className="bg-white p-6 space-y-3">
-              <h4 className="font-bold text-base text-[#0b0f19]">Springer Publication</h4>
-              <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
-                Accepted and presented papers will be proposed for publication in Springer Lecture Notes in Computer Science (LNNS or CCIS) series, subject to Springer approval, quality peer-review, and template compliance.
-              </p>
             </div>
 
-            {/* Indexing */}
-            <div className="bg-white p-6 space-y-3">
-              <h4 className="font-bold text-base text-[#0b0f19]">Indexing & Abstracting</h4>
-              <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
-                The proceedings are expected to be indexed in leading databases including <strong>Scopus, EI Compendex, DBLP, INSPEC, SCImago, and Google Scholar</strong>, subject to Springer indexing policies.
-              </p>
-            </div>
+            {/* AI Policy Columns Grid */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              
+              {/* Col 1: Usage Guidelines */}
+              <div className="space-y-4">
+                <h4 className="font-bold text-slate-800 border-b pb-2 text-sm uppercase tracking-wide flex items-center gap-2">
+                  <span className="h-3 w-1 bg-amber-500 rounded" />
+                  AI Usage Guidelines
+                </h4>
+                <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600">
+                  <li className="flex gap-2">
+                    <span className="text-amber-500 font-bold">•</span>
+                    <span>The manuscript must represent original research work carried out by the authors.</span>
+                  </li>
+                  <li className="flex gap-2">
+                    <span className="text-amber-500 font-bold">•</span>
+                    <span>AI-generated text or machine-written content should not constitute the main body of the manuscript.</span>
+                  </li>
+                  <li className="flex gap-2">
+                    <span className="text-amber-500 font-bold">•</span>
+                    <span>AI tools may only be used for limited grammar correction or language refinement.</span>
+                  </li>
+                  <li className="flex gap-2">
+                    <span className="text-amber-500 font-bold">•</span>
+                    <span>Fabricated references, manipulated data, and automatically generated technical content are strictly prohibited.</span>
+                  </li>
+                  <li className="flex gap-2">
+                    <span className="text-amber-500 font-bold">•</span>
+                    <span>Authors are fully responsible for the authenticity and originality of submitted work.</span>
+                  </li>
+                </ul>
+              </div>
 
-            {/* Ethics */}
-            <div className="bg-white p-6 space-y-3">
-              <h4 className="font-bold text-base text-[#0b0f19]">Publication Ethics</h4>
-              <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
-                The conference strictly prohibits plagiarism, duplicate submissions, fabrication of results, improper authorship, and ethical misconduct. Plagiarism detection tools will evaluate all submissions.
-              </p>
-            </div>
-          </div>
-        </motion.div>
+              {/* Col 2: Detection & Requirements */}
+              <div className="space-y-6">
+                <div>
+                  <h4 className="font-bold text-slate-800 border-b pb-2 text-sm uppercase tracking-wide flex items-center gap-2">
+                    <span className="h-3 w-1 bg-[#4849F8] rounded" />
+                    Similarity & Detection
+                  </h4>
+                  <ul className="space-y-2 text-xs sm:text-sm text-slate-600 mt-3">
+                    <li className="flex gap-2">
+                      <span className="text-slate-400">•</span>
+                      <span>All manuscripts undergo plagiarism checking & AI detection.</span>
+                    </li>
+                    <li className="flex gap-2">
+                      <span className="text-slate-400">•</span>
+                      <span><strong>Plagiarism Index:</strong> Must be below 15% (excluding references).</span>
+                    </li>
+                    <li className="flex gap-2">
+                      <span className="text-slate-400">•</span>
+                      <span><strong>AI Text Similarity:</strong> Must be 0% or negligible.</span>
+                    </li>
+                    <li className="flex gap-2">
+                      <span className="text-slate-400">•</span>
+                      <span>Substantial AI content leads to rejection without review.</span>
+                    </li>
+                  </ul>
+                </div>
 
-        {/* ── Section 6: Stats & Awards ── */}
-        <motion.div variants={fadeUp(0.1)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5 max-w-7xl mx-auto animate-fade-in">
-            {/* Expected Stats */}
-            <div className="bg-white p-6 sm:p-8 space-y-6">
-              <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
-                <FaChartBar className="text-[#4849F8]" />
-                Expected Conference Statistics
-              </h3>
-              <div className="grid grid-cols-2 gap-4">
-                {[
-                  { value: "250–350", label: "Paper Submissions" },
-                  { value: "80–120", label: "Accepted Papers" },
-                  { value: "30–35%", label: "Acceptance Rate" },
-                  { value: "20–30%", label: "International Participation" },
-                  { value: "60+", label: "Reviewers & TPC Members" },
-                  { value: "2", label: "Minimum Reviews per Paper" }
-                ].map((stat, i) => (
-                  <div key={i} className="bg-slate-50 border border-slate-100 rounded-xl p-3 text-center">
-                    <span className="block font-extrabold text-lg text-[#4849F8]">{stat.value}</span>
-                    <span className="text-[10px] sm:text-xs font-semibold text-slate-400 uppercase tracking-wide">{stat.label}</span>
+                <div>
+                  <h4 className="font-bold text-slate-800 border-b pb-2 text-sm uppercase tracking-wide flex items-center gap-2">
+                    <span className="h-3 w-1 bg-[#4849F8] rounded" />
+                    Ethical Declaration
+                  </h4>
+                  <p className="text-xs text-slate-500 mb-2 italic">By submitting, authors confirm that:</p>
+                  <ul className="space-y-1.5 text-xs text-slate-600">
+                    <li className="flex gap-2">
+                      <FaCheckCircle className="text-emerald-500 mt-0.5 flex-shrink-0" />
+                      <span>The manuscript represents original research work.</span>
+                    </li>
+                    <li className="flex gap-2">
+                      <FaCheckCircle className="text-emerald-500 mt-0.5 flex-shrink-0" />
+                      <span>No AI-based writing systems generated the text.</span>
+                    </li>
+                    <li className="flex gap-2">
+                      <FaCheckCircle className="text-emerald-500 mt-0.5 flex-shrink-0" />
+                      <span>All intellectual contributions belong to listed authors.</span>
+                    </li>
+                    <li className="flex gap-2">
+                      <FaCheckCircle className="text-emerald-500 mt-0.5 flex-shrink-0" />
+                      <span>All data, references, and results are authentic & verifiable.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              {/* Col 3: Consequences & Copyright */}
+              <div className="space-y-6">
+                <div>
+                  <h4 className="font-bold text-slate-800 border-b pb-2 text-sm uppercase tracking-wide flex items-center gap-2">
+                    <span className="h-3 w-1 bg-red-500 rounded" />
+                    Policy Violations
+                  </h4>
+                  <p className="text-xs text-slate-500 mb-2">If plagiarism, AI-generation, fabrication, or ethical misconduct is found, the paper may be:</p>
+                  <div className="bg-red-50 border border-red-100 rounded-xl p-3 space-y-1.5 text-xs text-red-800">
+                    <p>&bull; Rejected immediately</p>
+                    <p>&bull; Removed from proceedings</p>
+                    <p>&bull; Reported to respective institutions</p>
                   </div>
-                ))}
+                </div>
+
+                <div>
+                  <h4 className="font-bold text-slate-800 border-b pb-2 text-sm uppercase tracking-wide flex items-center gap-2">
+                    <span className="h-3 w-1 bg-[#4849F8] rounded" />
+                    Copyright & Consent
+                  </h4>
+                  <ul className="space-y-2 text-xs text-slate-600 mt-3">
+                    <li className="flex gap-2">
+                      <span className="text-slate-400">•</span>
+                      <span>Authors of accepted papers must submit the Springer copyright form and consent declaration.</span>
+                    </li>
+                    <li className="flex gap-2">
+                      <span className="text-slate-400">•</span>
+                      <span>Failure to comply with copyright requirements results in proceedings exclusion.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+
+            {/* Publication Ethics Footer Panel */}
+            <div className="border-t border-slate-100 pt-6">
+              <h4 className="font-bold text-slate-800 text-sm uppercase tracking-wide flex items-center gap-2 mb-3">
+                <FaGavel className="text-slate-600" />
+                Publication Ethics & Anti-Plagiarism Policy
+              </h4>
+              <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                ICCMIS-2026 strictly follows ethical standards in publication and peer review. The conference strictly prohibits plagiarism, duplicate submissions, fabrication of results, improper authorship, ethical misconduct, and AI-generated technical manuscripts. All papers will be evaluated using professional plagiarism detection and AI-content detection tools.
+              </p>
+            </div>
+
+          </div>
+        </motion.div>
+
+        {/* ── Section 7: Publication, Indexing & Awards ── */}
+        <motion.div id="publication-and-indexing" variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
+          <SectionHeading label="Standards" title="Publication, Indexing & Awards" />
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-7xl mx-auto">
+            {/* Box 1: Publication Details */}
+            <div 
+              className="bg-white p-6 rounded-2xl flex flex-col gap-3 justify-between font-sans" 
+              style={{ border: "1px solid rgba(72,73,248,0.08)" }}
+            >
+              <div>
+                <h4 className="font-bold text-base text-[#0b0f19] flex items-center gap-2 border-b pb-2 mb-3">
+                  <FaBookOpen className="text-[#4849F8] flex-shrink-0" />
+                  Publication Details
+                </h4>
+                <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
+                  Accepted and presented papers will be proposed for publication in <strong>Springer Lecture Notes in Computer Science (LNNS OR CCIS)</strong>, subject to Springer approval, peer-review quality, and compliance with publication standards.
+                </p>
               </div>
             </div>
 
-            {/* Best Paper Awards */}
-            <div className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white p-6 sm:p-8 flex flex-col justify-center space-y-5">
-              <h3 className="font-bold text-xl flex items-center gap-2">
-                <FaAward className="text-[#ABC4FF] w-6 h-6" />
-                Best Paper Awards
-              </h3>
-              <p className="text-sm text-white/90 leading-relaxed text-justify">
-                ICCMIS-2026 will recognize outstanding research contributions through the following awards based on originality, technical quality, innovation, and presentation effectiveness:
-              </p>
-              <ul className="space-y-2 text-sm text-white/80">
-                <li className="flex items-center gap-2">&bull; Best Research Paper Award</li>
-                <li className="flex items-center gap-2">&bull; Best Presentation Award</li>
-                <li className="flex items-center gap-2">&bull; Young Researcher Award</li>
-              </ul>
-              <p className="text-xs text-white/70 italic">
-                *Selected participants will receive certificates and recognition during the valedictory session.
-              </p>
+            {/* Box 2: Indexing & Abstracting */}
+            <div 
+              className="bg-white p-6 rounded-2xl flex flex-col gap-3 justify-between" 
+              style={{ border: "1px solid rgba(72,73,248,0.08)" }}
+            >
+              <div>
+                <h4 className="font-bold text-base text-[#0b0f19] flex items-center gap-2 border-b pb-2 mb-3">
+                  <FaShieldAlt className="text-[#4849F8] flex-shrink-0" />
+                  Indexing & Abstracting
+                </h4>
+                <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
+                  The proceedings are expected to be indexed in leading databases and abstracting services including <strong>Scopus, EI Compendex, DBLP, INSPEC, SCImago, and Google Scholar</strong>, subject to Springer indexing policies.
+                </p>
+              </div>
+            </div>
+
+            {/* Box 3: Best Paper Awards */}
+            <div 
+              className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white p-6 rounded-2xl flex flex-col gap-3 justify-between"
+            >
+              <div>
+                <h4 className="font-bold text-base text-white flex items-center gap-2 border-b border-white/20 pb-2 mb-3">
+                  <FaAward className="text-[#ABC4FF] flex-shrink-0" />
+                  Best Paper Awards
+                </h4>
+                <p className="text-xs sm:text-sm text-white/90 text-justify leading-relaxed mb-4">
+                  ICCMIS-2026 will recognize outstanding research contributions through prestigious awards during the valedictory session:
+                </p>
+                <ul className="space-y-2 text-xs sm:text-sm text-white/80">
+                  <li className="flex items-center gap-2">&bull; Best Research Paper Award</li>
+                  <li className="flex items-center gap-2">&bull; Best Presentation Award</li>
+                  <li className="flex items-center gap-2">&bull; Young Researcher Award</li>
+                </ul>
+              </div>
             </div>
           </div>
         </motion.div>
