@@ -107,7 +107,7 @@ export const Header = () => {
       <header
         className="sticky top-0 z-50 w-full transition-all duration-300 py-3 sm:py-4 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto"
       >
-        <div className="hidden lg:flex items-center justify-between border border-[#ABC4FF]/45 rounded-2xl bg-[#f0f4ff]/85 backdrop-blur-md overflow-hidden shadow-xl h-16">
+        <div className="hidden lg:flex items-center justify-between border border-[#ABC4FF]/45 rounded-2xl bg-[#f0f4ff]/85 backdrop-blur-sm overflow-hidden shadow-xl h-16">
           {/* Logo on the Left */}
           <div className="h-full flex items-center px-6 border-r border-[#ABC4FF]/30 bg-white/50">
             <a href="/" className="hover:scale-105 transition-transform duration-200 flex-shrink-0 flex items-center">
@@ -120,9 +120,8 @@ export const Header = () => {
             {navLinks.map((link, idx) => (
               <div
                 key={link.href}
-                className={`h-full flex items-center px-3 xl:px-4 hover:bg-[#ABC4FF]/10 transition-colors ${
-                  idx < navLinks.length - 1 ? "border-r border-[#ABC4FF]/15" : ""
-                }`}
+                className={`h-full flex items-center px-3 xl:px-4 hover:bg-[#ABC4FF]/10 transition-colors ${idx < navLinks.length - 1 ? "border-r border-[#ABC4FF]/15" : ""
+                  }`}
               >
                 <NavLink href={link.href}>{link.label}</NavLink>
               </div>
