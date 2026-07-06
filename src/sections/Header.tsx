@@ -11,9 +11,9 @@ const navLinks = [
   { label: "About", href: "/about" },
   { label: "Committees", href: "/committees" },
   { label: "Call for Paper", href: "/callforpaper" },
-  { label: "Special Sessions", href: "/call-for-special-session" },
+  // { label: "Special Sessions", href: "/call-for-special-session" },
   { label: "Speakers", href: "/speakers" },
-  { label: "Sponsorship", href: "/partners" },
+  // { label: "Sponsorship", href: "/partners" },
   { label: "Contact", href: "/contact" },
 ];
 
