@@ -144,7 +144,7 @@ const committeeData = {
     {
       id: 4,
       name: "Prof. (Dr.) Rekha Nair",
-      role: "Professor, Department of Applied Mathematics",
+      role: "Professor, Department of Applied Sciences",
       organization: "Poornima Institute of Engineering & Technology, India"
     }
   ],
