@@ -545,11 +545,6 @@ const committeeData = {
       name: "Dr. R. P. Sharma",
       organization: "Govt. Engineering College, Ajmer (Raj.)"
     },
-    {
-      id: 86,
-      name: "Dr Sarita Poonia",
-      organization: "Jaipur Engineering College and Research Centre (JECRC)"
-    }
   ],
   ethicsPublicationIntegrityCommittee: [
     { id: 87, name: "Mr Sharad Shrivastava" },
