@@ -14,45 +14,72 @@ interface Speaker {
   image: string;
 }
 
-const designationPool = [
-  "Distinguished Professor of Applied Mathematics",
-  "Professor of Computational Mathematics",
-  "Director, Intelligent Systems Research Center",
-  "Principal Scientist, AI & Optimization",
-  "Senior Research Fellow",
-];
-
-const institutionPool = [
-  "Indian Institute of Technology (IIT)",
-  "Renowned Technical University",
-  "National Institute of Technology (NIT)",
-  "Global Institute of Computational Sciences",
-  "State Research Laboratory",
-];
-
-const countryPool = [
-  "INDIA",
-  "USA",
-  "GERMANY",
-  "UK",
-  "JAPAN",
-  "CANADA",
-  "SINGAPORE",
-  "AUSTRALIA"
-];
-
-// Generate 15 placeholder speakers
-const speakers: Speaker[] = Array.from({ length: 15 }, (_, i) => {
-  const index = i + 1;
-  return {
-    id: `speaker-${index}`,
-    name: `Keynote Speaker ${index}`,
-    designation: designationPool[i % designationPool.length],
-    institution: institutionPool[i % institutionPool.length],
-    country: countryPool[i % countryPool.length],
+const speakers: Speaker[] = [
+  {
+    id: "speaker-1",
+    name: "Aled Williams",
+    designation: "Professor of Mathematics",
+    institution: "Royal Holloway, University of London",
+    country: "United Kingdom",
     image: defaultPhoto,
-  };
-});
+  },
+  {
+    id: "speaker-2",
+    name: "David Smith",
+    designation: "Professor of Applied Mathematics",
+    institution: "University of Birmingham",
+    country: "United Kingdom",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-3",
+    name: "Scott Armstrong",
+    designation: "Professor of Mathematics",
+    institution: "New York University",
+    country: "USA",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-4",
+    name: "Sylvia Serfaty",
+    designation: "Silver Professor of Mathematics",
+    institution: "New York University",
+    country: "USA",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-5",
+    name: "Dr. Murali Krishna Vemuri",
+    designation: "Professor of Mathematics",
+    institution: "IIT BHU",
+    country: "India",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-6",
+    name: "Prof. Mike Hinchey",
+    designation: "Chair",
+    institution: "IEEE UK and Ireland Section",
+    country: "United Kingdom",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-7",
+    name: "Prof. Zdzislaw Polkowski",
+    designation: "Professor & Rector's Representative for International Cooperation",
+    institution: "WSG University Bydgoszcz",
+    country: "Poland",
+    image: defaultPhoto,
+  },
+  {
+    id: "speaker-8",
+    name: "Shalini Jain",
+    designation: "Associate Professor",
+    institution: "University of Rajasthan",
+    country: "India",
+    image: defaultPhoto,
+  },
+];
 
 export const SpeakersSection = () => {
   const itemVariants = {
@@ -87,10 +114,10 @@ export const SpeakersSection = () => {
       <div className="container px-4 relative z-10 max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#0b0f19] mb-4">
-            Distinguished Keynote Speakers
+            Proposed Keynote Speakers
           </h2>
-          <p className="text-[#0b0f19]/60 text-sm sm:text-base max-w-2xl mx-auto">
-            Meet the global experts, researchers, and academic leaders sharing their insights at ICCMIS-2026.
+          <p className="text-[#0b0f19]/60 text-sm sm:text-base max-w-4xl mx-auto leading-relaxed">
+            ICCMIS-2026 will feature keynote talks by distinguished academicians, mathematicians, researchers, scientists, and industry experts from reputed international universities, research institutions, and organizations across the globe.
           </p>
           <div className="mx-auto mt-4 h-px w-16 bg-gradient-to-r from-[#ABC4FF] to-[#DDF344]" />
         </div>
@@ -137,6 +164,15 @@ export const SpeakersSection = () => {
                 </div>
               </motion.div>
             ))}
+          </div>
+        </div>
+
+        {/* Keynote Sessions Insights (Outro) */}
+        <div className="mt-16 text-center max-w-4xl mx-auto px-4">
+          <div className="p-6 sm:p-8 rounded-3xl bg-[#4849F8]/5 border border-[#4849F8]/10 shadow-lg backdrop-blur-sm">
+            <p className="text-[#0b0f19]/70 text-sm sm:text-base leading-relaxed">
+              The keynote sessions will provide valuable insights into emerging trends, innovative research directions, interdisciplinary applications, and future challenges in the fields of computational mathematics, intelligent systems, artificial intelligence, machine learning, optimization techniques, scientific computing, and advanced computational technologies.
+            </p>
           </div>
         </div>
       </div>
