@@ -33,9 +33,9 @@ const featureCards = [
   },
   {
     id: 4,
-    title: "Springer Publication",
+    title: "Scopus Proceedings",
     description:
-      "Accepted and presented papers will be proposed for publication in Springer Conference Proceedings Series.",
+      "Accepted and presented papers will be proposed for publication in Scopus Proceedings Series.",
     icon: "tube",
     color: "#DDF344",
   },
