@@ -21,7 +21,7 @@ const speakers: Speaker[] = [
     designation: "Professor of Mathematics",
     institution: "Royal Holloway, University of London",
     country: "United Kingdom",
-    image: defaultPhoto,
+    image: "/speakers/aled.jpeg",
   },
   {
     id: "speaker-2",
@@ -29,7 +29,7 @@ const speakers: Speaker[] = [
     designation: "Professor of Applied Mathematics",
     institution: "University of Birmingham",
     country: "United Kingdom",
-    image: defaultPhoto,
+    image: "/speakers/david.jpeg",
   },
   {
     id: "speaker-3",
@@ -37,7 +37,7 @@ const speakers: Speaker[] = [
     designation: "Professor of Mathematics",
     institution: "New York University",
     country: "USA",
-    image: defaultPhoto,
+    image: "/speakers/scott.jpg",
   },
   {
     id: "speaker-4",
@@ -45,7 +45,7 @@ const speakers: Speaker[] = [
     designation: "Silver Professor of Mathematics",
     institution: "New York University",
     country: "USA",
-    image: defaultPhoto,
+    image: "/speakers/sylvia.jpg",
   },
   {
     id: "speaker-5",
@@ -53,7 +53,7 @@ const speakers: Speaker[] = [
     designation: "Professor of Mathematics",
     institution: "IIT BHU",
     country: "India",
-    image: defaultPhoto,
+    image: "/speakers/murali.jpg",
   },
   {
     id: "speaker-6",
@@ -61,7 +61,7 @@ const speakers: Speaker[] = [
     designation: "Chair",
     institution: "IEEE UK and Ireland Section",
     country: "United Kingdom",
-    image: defaultPhoto,
+    image: "/speakers/mike.jpg",
   },
   {
     id: "speaker-7",
@@ -69,7 +69,7 @@ const speakers: Speaker[] = [
     designation: "Professor & Rector's Representative for International Cooperation",
     institution: "WSG University Bydgoszcz",
     country: "Poland",
-    image: defaultPhoto,
+    image: "/speakers/zdzislaw.jpg",
   },
   {
     id: "speaker-8",
@@ -77,7 +77,7 @@ const speakers: Speaker[] = [
     designation: "Associate Professor",
     institution: "University of Rajasthan",
     country: "India",
-    image: defaultPhoto,
+    image: "/speakers/shalini.jpg",
   },
 ];
 
