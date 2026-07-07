@@ -287,14 +287,20 @@ const committeeData = {
   publicationCommittee: [
     {
       id: 29,
-      name: "Dr. Rekha Rani Agarwal",
-      role: "Professor, Department of Applied Sciences",
+      name: "Prof. O.P. Sikhwal",
+      role: "Professor, Department of Mathematics",
       organization: "Poornima Institute of Engineering & Technology"
     },
     {
       id: 30,
-      name: "Dr Shalini Choudhary",
+      name: "Dr. Shikha Gautam",
       role: "Professor, Department of Computer Sciences",
+      organization: "Poornima Institute of Engineering & Technology"
+    },
+    {
+      id: 90,
+      name: "Dr Pooja rani",
+      role: "Assistant Professor, Department of Mathematics",
       organization: "Poornima Institute of Engineering & Technology"
     }
   ],
