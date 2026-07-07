@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const logoPath = "/assets/pics/logo-ici.png";
+const logoPath = "/assets/pics/logo.webp";
 
 const navLinks = [
   { label: "About", href: "/about" },
@@ -67,8 +67,8 @@ export const Footer = () => {
           <div className="bg-white/55 backdrop-blur-md p-6 sm:p-8 space-y-5 flex flex-col justify-between transition-all duration-300 hover:bg-white/70">
             <div>
               {/* Logo pill */}
-              <Link href="/" className="inline-flex bg-white/90 hover:bg-white px-3 py-2 rounded-xl border border-[#ABC4FF]/25 transition-all duration-200 hover:scale-[1.02] shadow-sm" style={{ minWidth: 140 }}>
-                <Image src={logoPath} alt="ICCMIS Logo" height={44} width={200} style={{ objectFit: "contain" }} />
+              <Link href="/" className="inline-flex bg-white/90 hover:bg-white px-4 py-2.5 rounded-xl border border-[#ABC4FF]/25 transition-all duration-200 hover:scale-[1.02] shadow-sm" style={{ minWidth: 200 }}>
+                <Image src={logoPath} alt="ICCMIS Logo" height={52} width={240} style={{ objectFit: "contain" }} />
               </Link>
 
               <p className="text-slate-600 text-[13px] leading-relaxed mt-4" style={{ textAlign: "justify" }}>
@@ -135,16 +135,16 @@ export const Footer = () => {
               <h3 className="text-xs font-bold tracking-[0.15em] uppercase text-[#4849F8]">
                 Organizers
               </h3>
-              <div className="grid grid-cols-2 gap-3">
+              <div className="flex flex-wrap gap-3">
                 <div
-                  className="rounded-xl p-3 flex items-center justify-center transition-all duration-200 hover:scale-[1.03] hover:shadow-md border border-[#ABC4FF]/25 bg-white/80"
+                  className="rounded-2xl p-4 flex items-center justify-center transition-all duration-200 hover:scale-[1.03] hover:shadow-md border border-[#ABC4FF]/25 bg-white/95 w-32 h-32 shadow-sm"
                 >
                   <Image
                     src="/assets/pics/piet.png"
                     alt="PIET Organizer"
-                    width={80}
-                    height={60}
-                    className="object-contain w-auto h-12"
+                    width={100}
+                    height={100}
+                    className="object-contain w-full h-full"
                   />
                 </div>
               </div>

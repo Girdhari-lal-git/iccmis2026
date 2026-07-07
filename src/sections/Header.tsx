@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import Image from "next/image";
 
 const arrowRightPath = "/assets/arrow-right.svg";
-const logoPath = "/assets/pics/logo-ici.png";
+const logoPath = "/assets/pics/logo.webp";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -111,7 +111,7 @@ export const Header = () => {
           {/* Logo on the Left */}
           <div className="h-full flex items-center px-6 border-r border-[#ABC4FF]/30 bg-white/50">
             <a href="/" className="hover:scale-105 transition-transform duration-200 flex-shrink-0 flex items-center">
-              <Image src={logoPath} alt="ICCMIS Logo" height={32} width={130} style={{ objectFit: "contain" }} priority />
+              <Image src={logoPath} alt="ICCMIS Logo" height={45} width={250} style={{ objectFit: "contain" }} priority />
             </a>
           </div>
 
@@ -153,10 +153,10 @@ export const Header = () => {
         <div className="flex lg:hidden items-center justify-between border border-[#ABC4FF]/45 rounded-2xl bg-[#f0f4ff]/85 backdrop-blur-md px-4 py-3 h-14 shadow-lg">
           <a
             href="/"
-            className="bg-white/95 hover:bg-white px-2 py-1 rounded-lg inline-flex items-center justify-center"
-            style={{ minWidth: 90 }}
+            className="bg-white/95 hover:bg-white px-3 py-1.5 rounded-lg inline-flex items-center justify-center"
+            style={{ minWidth: 120 }}
           >
-            <Image src={logoPath} alt="ICCMIS Logo" height={24} width={100} style={{ objectFit: "contain" }} priority />
+            <Image src={logoPath} alt="ICCMIS Logo" height={30} width={125} style={{ objectFit: "contain" }} priority />
           </a>
 
           <button
