@@ -170,7 +170,7 @@ export const Footer = () => {
         {/* ── Springer Footnote ── */}
         <div className="text-center mb-6 px-4">
           <p className="text-slate-600 text-[12px] sm:text-[13px] tracking-wide font-medium leading-relaxed max-w-4xl mx-auto">
-            Publication in Springer LNNS OR CCIS proceedings is subject to Springer approval and fulfilment of quality standards.
+            Accepted and presented papers will be published in <strong>Scopus Proceedings</strong>.
           </p>
         </div>
 
