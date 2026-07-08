@@ -6,14 +6,13 @@ import Image from "next/image";
 const logoPath = "/assets/pics/logo-ici.png";
 
 const carouselImages = [
-  { src: "/assets/copics/conf1.JPG", alt: "ICCMIS-2026 Conference" },
-  { src: "/assets/copics/conf2.JPG", alt: "ICCMIS-2026 Keynote" },
-  { src: "/assets/copics/conf3.JPG", alt: "ICCMIS-2026 Session" },
-  { src: "/assets/copics/conf4.JPG", alt: "ICCMIS-2026 Networking" },
-  { src: "/assets/copics/conf5.JPG", alt: "ICCMIS-2026 Panel" },
-  { src: "/assets/copics/conf6.JPG", alt: "ICCMIS-2026 Workshop" },
-  { src: "/assets/copics/conf7.JPG", alt: "ICCMIS-2026 Exhibition" },
-  { src: "/assets/copics/conf8.JPG", alt: "ICCMIS-2026 Awards" },
+  { src: "/assets/copics/piet0.JPG", alt: "ICCMIS-2026 Conference" },
+  { src: "/assets/copics/piet1.JPG", alt: "ICCMIS-2026 Keynote" },
+  { src: "/assets/copics/piet2.JPG", alt: "ICCMIS-2026 Session" },
+  { src: "/assets/copics/piet3.JPG", alt: "ICCMIS-2026 Networking" },
+  { src: "/assets/copics/piet4.JPG", alt: "ICCMIS-2026 Panel" },
+  { src: "/assets/copics/piet5.JPG", alt: "ICCMIS-2026 Workshop" },
+  
 ];
 
 // const stats = [
@@ -72,16 +71,16 @@ export const Hero = () => {
         <div
           className="absolute inset-0"
           style={{
-            background:
-              "linear-gradient(to top, rgba(11,15,25,0.96) 0%, rgba(11,15,25,0.75) 35%, rgba(0,0,0,0.35) 65%, rgba(0,0,0,0.20) 100%)",
-          }}
+    background:
+        "linear-gradient(135deg, rgba(5,32,74,.75), rgba(24,82,160,.55), rgba(0,0,0,.35))"
+}}
         />
         {/* Side vignette */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              "radial-gradient(ellipse at center, transparent 50%, rgba(5,7,12,0.6) 100%)",
+"radial-gradient(circle at center,transparent 15%,rgba(0,0,0,.18) 100%)"
           }}
         />
       </div>
@@ -106,11 +105,11 @@ export const Hero = () => {
               className="inline-flex items-center flex-wrap gap-2 mb-5 self-start"
             >
               <span
-                className="px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase"
+                className="px-6 py-1.5 rounded-full text-s font-semibold tracking-[0.18em] uppercase"
                 style={{
-                  background: "linear-gradient(135deg, rgba(171,196,255,0.3), rgba(221,243,68,0.3))",
-                  border: "1px solid rgba(171,196,255,0.4)",
-                  color: "#ABC4FF",
+                  background: "linear-gradient(135deg, rgba(94, 104, 127, 0.3), rgba(221,243,68,0.3))",
+                  border: "3px solid rgba(255, 203, 171, 0.4)",
+                  color: "white",
                 }}
               >
                 1st Edition · 30–31 October 2026
@@ -135,7 +134,7 @@ export const Hero = () => {
 
             {/* Full conference name — semantic h1 */}
             <motion.h1
-              variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
+              variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 2, y: 0, transition: { duration: 0.6 } } }}
               className="font-semibold leading-snug mb-4 text-left"
               style={{
                 fontSize: "clamp(1rem, 2vw, 1.25rem)",
@@ -163,8 +162,8 @@ export const Hero = () => {
                 href="/registration"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm tracking-tight transition-all duration-200 hover:scale-[1.04] hover:shadow-xl active:scale-95"
                 style={{
-                  background: "#ABC4FF",
-                  color: "white",
+                  background: "#bfe524",
+                  color: "black",
                   boxShadow: "0 4px 20px rgba(171,196,255,0.3)",
                 }}
               >
@@ -175,9 +174,9 @@ export const Hero = () => {
                 href="/callforpaper"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
                 style={{
-                  background: "rgba(255,255,255,0.08)",
+                  background: "#bfe524",
                   border: "1px solid rgba(255,255,255,0.22)",
-                  color: "rgba(255,255,255,0.85)",
+                  color: "Black",
                 }}
               >
                 Call for Papers
@@ -198,10 +197,15 @@ export const Hero = () => {
 
             <div className="pt-4 border-t border-white/10">
               <span className="text-[10px] text-white/40 uppercase tracking-widest block mb-2">Conference Mode</span>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs text-white/80">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#DDF344]" />
-                Hybrid (Physical + Virtual)
-              </div>
+             <div
+  className="inline-flex items-center gap-2 px-5 py-2 rounded-full
+             bg-[#DFE524] text-[#1B1B1B]
+             font-semibold text-s shadow-lg
+             border border-[#DFE524]"
+>
+    <span className="h-2 w-2 rounded-full bg-green-600 animate-pulse" />
+    Hybrid Mode (Physical + Virtual)
+</div>
             </div>
           </div>
 

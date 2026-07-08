@@ -61,24 +61,11 @@ export const Footer = () => {
       <div className="relative z-10 px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 pt-12 pb-6">
 
         {/* ── Main bento grid ── */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1.4fr] gap-[1px] bg-[#ABC4FF]/30 border border-[#ABC4FF]/40 rounded-3xl overflow-hidden shadow-lg mb-10 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[1px] bg-[#ABC4FF]/30 border border-[#ABC4FF]/40 rounded-3xl overflow-hidden shadow-lg mb-6 max-w-7xl mx-auto">
 
-          {/* Col 1 – Brand + acknowledgment */}
-          <div className="bg-white/55 backdrop-blur-md p-6 sm:p-8 space-y-5 flex flex-col justify-between transition-all duration-300 hover:bg-white/70">
-            <div>
-              {/* Logo pill */}
-              <Link href="/" className="inline-flex bg-white/90 hover:bg-white px-4 py-2.5 rounded-xl border border-[#ABC4FF]/25 transition-all duration-200 hover:scale-[1.02] shadow-sm" style={{ minWidth: 200 }}>
-                <Image src={logoPath} alt="ICCMIS Logo" height={52} width={240} style={{ objectFit: "contain" }} />
-              </Link>
-
-              <p className="text-slate-600 text-[13px] leading-relaxed mt-4" style={{ textAlign: "justify" }}>
-                The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
-              </p>
-            </div>
-          </div>
-
-          {/* Col 2 – Navigation */}
-          <div className="bg-white/55 backdrop-blur-md p-6 sm:p-8 space-y-4 transition-all duration-300 hover:bg-white/70">
+          
+          {/* Col 1 – Navigation */}
+          <div className="bg-white/55 backdrop-blur-md p-5 sm:p-6 space-y-4 transition-all duration-300 hover:bg-white/70">
             <h3 className="text-xs font-bold tracking-[0.15em] uppercase text-[#4849F8]">
               Navigation
             </h3>
@@ -96,8 +83,8 @@ export const Footer = () => {
             </nav>
           </div>
 
-          {/* Col 3 – Website */}
-          <div className="bg-white/55 backdrop-blur-md p-6 sm:p-8 space-y-4 transition-all duration-300 hover:bg-white/70">
+          {/* Col 2 – Website */}
+          <div className="bg-white/55 backdrop-blur-md p-5 sm:p-6 space-y-4 transition-all duration-300 hover:bg-white/70">
             <h3 className="text-xs font-bold tracking-[0.15em] uppercase text-[#4849F8]">
               Website
             </h3>
@@ -128,8 +115,8 @@ export const Footer = () => {
             </nav>
           </div>
 
-          {/* Col 4 – Organizers */}
-          <div className="bg-white/55 backdrop-blur-md p-6 sm:p-8 space-y-4 flex flex-col justify-between transition-all duration-300 hover:bg-white/70">
+          {/* Col 3 – Organizers */}
+          <div className="bg-white/55 backdrop-blur-md p-5 sm:p-6 space-y-4 flex flex-col justify-between transition-all duration-300 hover:bg-white/70">
             <div className="space-y-4">
               <h3 className="text-xs font-bold tracking-[0.15em] uppercase text-[#4849F8]">
                 Organizers
@@ -149,29 +136,66 @@ export const Footer = () => {
               </div>
             </div>
 
-            {/* Register CTA */}
-            <Link
-              href="/registration"
-              className="register-glow inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition-all duration-200 hover:scale-[1.04] w-full justify-center mt-4 shadow-sm"
-              style={{
-                background: "linear-gradient(135deg, #4849F8 0%, #7688fa 100%)",
-                color: "#ffffff",
-              }}
-            >
-              Register Now →
-            </Link>
+            
           </div>
+
+          {/* Col 4 – Register Now */}
+          <div className="bg-white/55 backdrop-blur-md p-5 sm:p-6 flex flex-col items-center justify-center text-center">
+
+    <h3 className="text-xs font-bold tracking-[0.15em] uppercase text-[#4849F8] mb-3">
+        Register Now
+    </h3>
+
+    <p className="text-sm text-slate-600 mb-5">
+        Join ICCMIS-2026 and present your research to an international audience.
+    </p>
+
+    <Link
+        href="/registration"
+        className="register-glow inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold w-full transition-all duration-200 hover:scale-[1.03]"
+        style={{
+            background:
+                "linear-gradient(135deg,#4849F8,#7688fa)",
+            color:"#fff"
+        }}
+    >
+        Register Now →
+    </Link>
+
+</div>
         </div>
+
+        
 
         {/* ── Divider ── */}
         <div className="h-px w-full mb-6" style={{ background: "linear-gradient(90deg, transparent, rgba(72,73,248,0.15), transparent)" }} />
+{/* Col 1 – Brand + acknowledgment */}
+   <div className="max-w-7xl mx-auto">
 
-        {/* ── Springer Footnote ── */}
-        <div className="text-center mb-6 px-4">
+    <div className="bg-white/55 backdrop-blur-md rounded-3xl border border-[#ABC4FF]/40 shadow-lg px-8 py-6 flex flex-col items-center">
+
+        <div className="text-center mb-2 px-4">
           <p className="text-slate-600 text-[12px] sm:text-[13px] tracking-wide font-medium leading-relaxed max-w-4xl mx-auto">
             Accepted and presented papers will be published in <strong>Scopus Proceedings</strong>.
           </p>
         </div>
+
+        <p
+            className="text-slate-600 text-[13px] leading-7 mt-5 max-w-5xl"
+            style={{ textAlign: "justify" }}
+        >
+            The Microsoft CMT service was used for managing the peer-reviewing process for this conference. 
+            This service was provided for free by Microsoft and they bore all expenses,
+             including costs for Azure cloud services as well as for software development and support
+        </p>
+
+    </div>
+
+</div>
+
+
+        {/* ── Springer Footnote ── */}
+        
 
         {/* ── Copyright bar ── */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
