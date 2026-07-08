@@ -72,8 +72,7 @@ export const Footer = () => {
               </Link>
 
               <p className="text-slate-600 text-[13px] leading-relaxed mt-4" style={{ textAlign: "justify" }}>
-                The Microsoft CMT service was used for managing the peer-reviewing process for this conference.
-                Provided for free by Microsoft — covering Azure cloud services, software development, and support.
+                The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
               </p>
             </div>
           </div>
