@@ -75,14 +75,42 @@ export const ContactInfoSection = () => (
           <p className="relative text-base text-[#0b0f19]/70 mb-4 font-medium">
             For all conference related inquiries:
           </p>
-          <div className="relative flex flex-col gap-2">
-            <a
-              href="mailto:iccmis2026@poornima.org"
-              className="text-lg text-[#0b0f19] hover:underline font-bold transition-all"
-            >
-              iccmis2026@poornima.org
-            </a>
-          </div>
+         <div className="relative flex flex-col gap-3">
+
+  {/* Email */}
+  <div>
+    <p className="text-sm text-gray-500 font-medium">Email</p>
+    <a
+      href="mailto:iccmis.2026@poornima.org"
+      className="text-lg text-[#0b0f19] hover:text-[#4849F8] hover:underline font-bold transition-all"
+    >
+      iccmis.2026@poornima.org
+    </a>
+  </div>
+
+  {/* Contact Person 1 */}
+  <div>
+    <p className="text-sm text-gray-500 font-medium">Conference Coordinator</p>
+    <a
+      href="tel:+918829090755"
+      className="text-base font-semibold text-[#0b0f19] hover:text-[#4849F8] transition-all"
+    >
+      Dr. Mahak Bhatia &nbsp; | &nbsp; +91 88290 90755
+    </a>
+  </div>
+
+  {/* Contact Person 2 */}
+  <div>
+    <p className="text-sm text-gray-500 font-medium">Organizing Secretary</p>
+    <a
+      href="tel:+919671511106"
+      className="text-base font-semibold text-[#0b0f19] hover:text-[#4849F8] transition-all"
+    >
+      Dr. Ashwini Kumar &nbsp; | &nbsp; +91 96715 11106
+    </a>
+  </div>
+
+</div>
         </motion.div>
 
         {/* Phone Card */}

@@ -152,17 +152,28 @@ const ContactInfoSection = () => (
 
           <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#1E3A5F] transition-colors duration-300">Conference Venue</h3>
 
-          <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#1E3A5F]/20 to-transparent mx-auto mb-6" />
-
           <p className="relative text-base text-[#090B26]/70 leading-relaxed font-medium">
-            Poornima Institute of Engineering & Technology
-            <br />
-            ISI-2, RIICO Institutional Area
-            <br />
-            Sitapura, Jaipur - 302022
-            <br />
-            Rajasthan, India
-          </p>
+  Poornima Institute of Engineering & Technology
+  <br />
+  ISI-2, RIICO Institutional Area
+  <br />
+  Sitapura, Jaipur - 302022
+  <br />
+  Rajasthan, India
+  <br />
+  <br />
+
+  <span className="font-semibold text-[#090B26]">
+    Website:
+  </span>{" "}
+  <a
+    href="https://www.poornimainstitute.edu.in"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-[#4849F8] hover:underline hover:text-[#1E3A5F] transition-colors duration-200 font-semibold"
+  >
+    www.poornimainstitute.edu.in
+  </a> </p>
         </motion.div>
 
         {/* Email Card */}
@@ -189,61 +200,45 @@ const ContactInfoSection = () => (
           <p className="relative text-base text-[#090B26]/70 mb-4 font-medium">
             For all conference related inquiries:
           </p>
-          <div className="relative flex flex-col gap-2">
-            <a
-              href="mailto:iccmis2026@poornima.org"
-              className="text-lg text-[#1E3A5F] hover:text-[#cbd5e1] font-bold transition-all"
-            >
-              iccmis2026@poornima.org
-            </a>
-          </div>
+         <div className="relative flex flex-col gap-3">
+
+  {/* Email */}
+  <div>
+    <p className="text-sm text-gray-500 font-medium">Email</p>
+    <a
+      href="mailto:iccmis.2026@poornima.org"
+      className="text-lg text-[#0b0f19] hover:text-[#4849F8] hover:underline font-bold transition-all"
+    >
+      iccmis.2026@poornima.org
+    </a>
+  </div>
+
+  {/* Contact Person 1 */}
+  <div>
+    <p className="text-sm text-gray-500 font-medium">Conference Coordinator</p>
+    <a
+      href="tel:+918829090755"
+      className="text-base font-semibold text-[#0b0f19] hover:text-[#4849F8] transition-all"
+    >
+      Dr. Mahak Bhatia &nbsp; | &nbsp; +91 88290 90755
+    </a>
+  </div>
+
+  {/* Contact Person 2 */}
+  <div>
+    <p className="text-sm text-gray-500 font-medium">Organizing Secretary</p>
+    <a
+      href="tel:+919671511106"
+      className="text-base font-semibold text-[#0b0f19] hover:text-[#4849F8] transition-all"
+    >
+      Dr. Ashwini Kumar &nbsp; | &nbsp; +91 96715 11106
+    </a>
+  </div>
+
+</div>
         </motion.div>
 
-        {/* Phone Card */}
-        {/* <motion.div
-          className="group relative bg-white p-8 text-center transition-all duration-300 hover:bg-slate-50/60 overflow-hidden"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.2, duration: 0.6 }} */}
-        {/* > */}
-        {/* Subtle gradient overlay on hover */}
-        {/* <div className="absolute inset-0 bg-gradient-to-br from-[#1E3A5F]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
-          
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#1E3A5F]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#1E3A5F]/10 group-hover:border-[#1E3A5F]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#1E3A5F] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(30,58,95,0.4)] transition-all duration-500">
-               <FaPhone className="w-8 h-8 text-white group-hover:text-[#cbd5e1] transition-colors duration-300" />
-            </div>
-          </div>
-          
-          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#1E3A5F] transition-colors duration-300">Phone Number</h3>
-          
-          <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#1E3A5F]/20 to-transparent mx-auto mb-6" />
- 
-          <p className="relative text-base text-[#090B26]/70 mb-4 font-medium">
-            Call us for immediate assistance:
-          </p>
-          <div className="relative flex flex-col gap-2">
-            <a
-              href="tel:+919785487195"
-              className="text-lg text-[#1E3A5F] hover:text-[#cbd5e1] font-bold transition-all"
-            >
-              +91-9785487195
-            </a>
-            <a
-              href="tel:+917908498707"
-              className="text-lg text-[#1E3A5F] hover:text-[#cbd5e1] font-bold transition-all"
-            >
-              +91-7908498707
-            </a>
-            <a
-              href="tel:+919887838292"
-              className="text-lg text-[#1E3A5F] hover:text-[#cbd5e1] font-bold transition-all"
-            >
-              +91-9887838292
-            </a>
-          </div> */}
-        {/* </motion.div> */}
+       
       </div>
     </div>
   </section>
