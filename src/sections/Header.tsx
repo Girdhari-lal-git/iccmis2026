@@ -55,12 +55,12 @@ export const Header = () => {
           href={href}
           onClick={onClick}
           className={`group flex items-center gap-2 px-3 py-2.5 rounded-lg text-sm font-semibold tracking-wide transition-all duration-200 ${active
-            ? "bg-[#ABC4FF]/20 text-[#0b0f19]"
-            : "text-[#0b0f19]/80 hover:bg-[#ABC4FF]/10 hover:text-[#0b0f19]"
+            ? "bg-[#0b0f19]/10 text-[#0b0f19]"
+            : "text-[#0b0f19]/80 hover:bg-[#0b0f19]/5 hover:text-[#0b0f19]"
             }`}
         >
           {active && (
-            <span className="h-1.5 w-1.5 rounded-full bg-[#4849F8] inline-block flex-shrink-0" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#0b0f19] inline-block flex-shrink-0" />
           )}
           {children}
         </a>
@@ -74,7 +74,7 @@ export const Header = () => {
       >
         {children}
         <span
-          className={`absolute -bottom-1 left-0 h-[2px] rounded-full bg-gradient-to-r from-[#4849F8] to-[#ABC4FF] transition-all duration-300 ${active ? "w-full" : "w-0 group-hover:w-full"
+          className={`absolute -bottom-1 left-0 h-[2px] rounded-full bg-[#0b0f19] transition-all duration-300 ${active ? "w-full" : "w-0 group-hover:w-full"
             }`}
         />
       </a>
@@ -96,7 +96,7 @@ export const Header = () => {
         .nav-animate { animation: slideDown 0.22s ease forwards; }
         .mobile-link-animate { animation: fadeInLeft 0.2s ease forwards; }
         .register-glow:hover {
-          box-shadow: 0 0 18px 2px rgba(171,196,255,0.35);
+          box-shadow: 0 0 18px 2px rgba(30,58,95,0.35);
         }
         .header-blur {
           backdrop-filter: blur(18px) saturate(180%);
@@ -107,9 +107,9 @@ export const Header = () => {
       <header
         className="sticky top-0 z-50 w-full transition-all duration-300 py-3 sm:py-4 px-4 sm:px-6 md:px-8 max-w-7xl mx-auto"
       >
-        <div className="hidden lg:flex items-center justify-between border border-[#ABC4FF]/45 rounded-2xl bg-[#f0f4ff]/85 backdrop-blur-sm overflow-hidden shadow-xl h-16">
+        <div className="hidden lg:flex items-center justify-between border border-[#0b0f19]/15 rounded-2xl bg-[#f8fafc]/85 backdrop-blur-sm overflow-hidden shadow-xl h-16">
           {/* Logo on the Left */}
-          <div className="h-full flex items-center px-6 border-r border-[#ABC4FF]/30 bg-white/50">
+          <div className="h-full flex items-center px-6 border-r border-[#0b0f19]/10 bg-white/50">
             <a href="/" className="hover:scale-105 transition-transform duration-200 flex-shrink-0 flex items-center">
               <Image src={logoPath} alt="ICCMIS Logo" height={45} width={250} style={{ objectFit: "contain" }} priority />
             </a>
@@ -120,7 +120,7 @@ export const Header = () => {
             {navLinks.map((link, idx) => (
               <div
                 key={link.href}
-                className={`h-full flex items-center px-3 xl:px-4 hover:bg-[#ABC4FF]/10 transition-colors ${idx < navLinks.length - 1 ? "border-r border-[#ABC4FF]/15" : ""
+                className={`h-full flex items-center px-3 xl:px-4 hover:bg-[#0b0f19]/5 transition-colors ${idx < navLinks.length - 1 ? "border-r border-[#0b0f19]/10" : ""
                   }`}
               >
                 <NavLink href={link.href}>{link.label}</NavLink>
@@ -129,12 +129,12 @@ export const Header = () => {
           </div>
 
           {/* Register CTA on the Right */}
-          <div className="h-full flex items-center border-l border-[#ABC4FF]/30 px-4 bg-white/50">
+          <div className="h-full flex items-center border-l border-[#0b0f19]/10 px-4 bg-white/50">
             <a
-              href="/registration"
+              href="/callforpaper"
               className="register-glow inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs xl:text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04]"
               style={{
-                background: "linear-gradient(135deg, #4849F8 0%, #7688fa 100%)",
+                background: "linear-gradient(135deg, #0b0f19 0%, #1e293b 100%)",
                 color: "#ffffff",
               }}
             >
@@ -150,7 +150,7 @@ export const Header = () => {
           </div>
         </div>
 
-        <div className="flex lg:hidden items-center justify-between border border-[#ABC4FF]/45 rounded-2xl bg-[#f0f4ff]/85 backdrop-blur-md px-4 py-3 h-14 shadow-lg">
+        <div className="flex lg:hidden items-center justify-between border border-[#0b0f19]/15 rounded-2xl bg-[#f8fafc]/85 backdrop-blur-md px-4 py-3 h-14 shadow-lg">
           <a
             href="/"
             className="bg-white/95 hover:bg-white px-3 py-1.5 rounded-lg inline-flex items-center justify-center"
@@ -161,7 +161,7 @@ export const Header = () => {
 
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="p-1.5 text-[#0b0f19] hover:bg-[#ABC4FF]/10 rounded-lg transition-colors"
+            className="p-1.5 text-[#0b0f19] hover:bg-[#0b0f19]/5 rounded-lg transition-colors"
             aria-label="Toggle menu"
           >
             {isMobileMenuOpen ? (
@@ -176,7 +176,7 @@ export const Header = () => {
           className={`lg:hidden overflow-hidden transition-all duration-300 ease-in-out mt-2 ${isMobileMenuOpen ? "max-h-[420px] opacity-100" : "max-h-0 opacity-0"
             }`}
         >
-          <nav className="p-4 border border-[#ABC4FF]/40 rounded-2xl bg-white/95 backdrop-blur-md flex flex-col gap-1 shadow-2xl">
+          <nav className="p-4 border border-[#0b0f19]/15 rounded-2xl bg-white/95 backdrop-blur-md flex flex-col gap-1 shadow-2xl">
             {navLinks.map((link, i) => (
               <div
                 key={link.href}
@@ -199,7 +199,7 @@ export const Header = () => {
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="register-glow w-full justify-center inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200"
                 style={{
-                  background: "linear-gradient(135deg, #4849F8 0%, #7688fa 100%)",
+                  background: "linear-gradient(135deg, #0b0f19 0%, #1e293b 100%)",
                   color: "#ffffff",
                 }}
               >

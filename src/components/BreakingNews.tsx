@@ -49,7 +49,7 @@ export const BreakingNews = () => {
 
   return (
     <>
-      <div className="bg-gradient-to-r from-[#4849F8] via-[#183EC2] to-[#2B4BC7] relative overflow-hidden">
+      <div className="bg-gradient-to-r from-[#0b0f19] via-[#161f30] to-[#1e293b] relative overflow-hidden">
         {/* Animated Background Pattern */}
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0 bg-white/10 animate-pulse"></div>
@@ -60,8 +60,8 @@ export const BreakingNews = () => {
             <div className="flex items-center py-2 sm:py-3">
               {/* Breaking News Label */}
               <div className="flex-shrink-0 mr-3 sm:mr-4">
-                <div className="bg-white text-[#4849F8] px-2 sm:px-3 py-1 rounded-md text-xs sm:text-sm font-bold flex items-center gap-1 shadow-lg">
-                  <div className="w-2 h-2 bg-[#4849F8] rounded-full animate-pulse"></div>
+                <div className="bg-white text-[#0b0f19] px-2 sm:px-3 py-1 rounded-md text-xs sm:text-sm font-bold flex items-center gap-1 shadow-lg">
+                  <div className="w-2 h-2 bg-[#0b0f19] rounded-full animate-pulse"></div>
                   <span className="hidden sm:inline">Notice</span>
                   <span className="sm:hidden">NEWS</span>
                 </div>

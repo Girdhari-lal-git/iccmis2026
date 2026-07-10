@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 import { FaCalendarAlt, FaFileAlt, FaCheckCircle, FaExclamationTriangle, FaAward, FaChartBar } from "react-icons/fa";
 
-const TEAL = "#ABC4FF";
+const TEAL = "#1E3A5F";
 const PURPLE = "#DDF344";
 
 const tracksData = [
@@ -91,9 +91,9 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
       <span
         className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-4"
         style={{
-          background: "linear-gradient(135deg, rgba(72,73,248,0.07), rgba(171,196,255,0.10))",
-          border: "1px solid rgba(72,73,248,0.18)",
-          color: "#4849F8",
+          background: "linear-gradient(135deg, rgba(11,15,25,0.05), rgba(171,196,255,0.06))",
+          border: "1px solid rgba(11,15,25,0.15)",
+          color: "#0b0f19",
         }}
       >
         {label}
@@ -102,7 +102,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         className="font-bold leading-tight mt-2"
         style={{
           fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-          background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
+          background: "linear-gradient(135deg, #0b0f19 30%, #1e293b 70%, #1E3A5F 100%)",
           WebkitBackgroundClip: "text",
           WebkitTextFillColor: "transparent",
           backgroundClip: "text",
@@ -116,7 +116,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
           {desc}
         </p>
       )}
-      <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
+      <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#0b0f19,#1E3A5F)" }} />
     </div>
   );
 }
@@ -172,7 +172,7 @@ export const CallForPaperContent = () => {
                 className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-100 shadow-sm flex flex-col hover:shadow-md transition-shadow"
               >
                 <h3 className="font-bold text-lg text-[#0b0f19] mb-4 border-b pb-3 flex items-center gap-2">
-                  <span className="h-4 w-1 bg-[#ABC4FF] rounded-full inline-block" />
+                  <span className="h-4 w-1 bg-[#1E3A5F] rounded-full inline-block" />
                   {track.title}
                 </h3>
                 <ul className="space-y-2.5 flex-grow">
@@ -385,9 +385,9 @@ export const CallForPaperContent = () => {
             </div>
 
             {/* Best Paper Awards */}
-            <div className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white rounded-2xl p-6 sm:p-8 shadow-md flex flex-col justify-center space-y-5">
+            <div className="bg-gradient-to-br from-[#1E3A5F] to-[#0b1e36] text-white rounded-2xl p-6 sm:p-8 shadow-md flex flex-col justify-center space-y-5">
               <h3 className="font-bold text-xl flex items-center gap-2">
-                <FaAward className="text-[#ABC4FF] w-6 h-6" />
+                <FaAward className="text-[#5B8DB8] w-6 h-6" />
                 Best Paper Awards
               </h3>
               <p className="text-sm text-white/90 leading-relaxed text-justify">

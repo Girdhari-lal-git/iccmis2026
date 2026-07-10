@@ -45,7 +45,7 @@ export const AboutAppliedSciencesDepartment = () => {
       <div className="relative z-10 w-full px-4 sm:px-8 md:px-12 lg:px-16 xl:px-24 py-16">
         <motion.div
           className="rounded-2xl p-7 md:p-10 flex flex-col lg:flex-row gap-12 lg:gap-16 max-w-7xl mx-auto items-start mb-12"
-          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+          style={{ background: "#ffffff", border: "1px solid rgba(30,58,95,0.09)", boxShadow: "0 4px 24px rgba(30,58,95,0.08)" }}
           variants={fadeInUpVariants}
           initial="hidden"
           whileInView="visible"
@@ -85,8 +85,8 @@ export const AboutAppliedSciencesDepartment = () => {
             <div
               className="rounded-2xl overflow-hidden w-full space-y-4"
               style={{
-                background: "rgba(72,73,248,0.02)",
-                border: "1px solid rgba(72,73,248,0.06)",
+                background: "rgba(30,58,95,0.02)",
+                border: "1px solid rgba(30,58,95,0.06)",
                 padding: "0.75rem",
               }}
             >
@@ -100,7 +100,7 @@ export const AboutAppliedSciencesDepartment = () => {
           {/* Research Areas Card */}
           <motion.div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(30,58,95,0.09)", boxShadow: "0 4px 24px rgba(30,58,95,0.08)" }}
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
@@ -109,11 +109,11 @@ export const AboutAppliedSciencesDepartment = () => {
             <h3 className="font-bold text-xl md:text-2xl" style={{ color: "#0b0f19" }}>
               Major Research Areas
             </h3>
-            <div className="h-px w-16 bg-[#ABC4FF] mb-6" />
+            <div className="h-px w-16 bg-[#1E3A5F] mb-6" />
             <ul className="grid grid-cols-1 gap-3.5">
               {researchAreas.map((ra, i) => (
                 <li key={i} className="flex gap-2.5 text-sm font-medium" style={{ color: "#090B26", opacity: 0.8 }}>
-                  <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#ABC4FF]" />
+                  <span className="h-2 w-2 rounded-full mt-1.5 flex-shrink-0 bg-[#1E3A5F]" />
                   {ra}
                 </li>
               ))}
@@ -123,7 +123,7 @@ export const AboutAppliedSciencesDepartment = () => {
           {/* Vision & Mission Card */}
           <motion.div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(30,58,95,0.09)", boxShadow: "0 4px 24px rgba(30,58,95,0.08)" }}
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"

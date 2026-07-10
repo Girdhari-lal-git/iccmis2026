@@ -92,7 +92,7 @@ export const ReportHero = () => {
         >
           {/* Conference Tag */}
           <motion.div 
-            className="px-4 py-1.5 bg-[#4849F8] text-white text-sm rounded-full mb-4 md:mb-6"
+            className="px-4 py-1.5 bg-[#0b0f19] text-white text-sm rounded-full mb-4 md:mb-6"
             variants={itemVariants}
           >
             Help Us Improve
@@ -103,7 +103,7 @@ export const ReportHero = () => {
             className="text-[#090B26] text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight max-w-5xl leading-tight px-4"
             variants={itemVariants}
           >
-            Report an <span className="text-[#4849F8]">Issue</span>
+            Report an <span className="text-[#0b0f19]">Issue</span>
           </motion.h1>
           
           {/* Description */}

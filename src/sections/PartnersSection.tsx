@@ -105,13 +105,13 @@ export const PartnersSection = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.05]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(72,73,248,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.5) 1px, transparent 1px)",
+            "linear-gradient(rgba(30,58,95,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(30,58,95,0.5) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
       {/* Glow blobs */}
       <div aria-hidden className="pointer-events-none absolute -top-20 left-1/3 h-64 w-64 rounded-full opacity-20"
-        style={{ background: "radial-gradient(circle, #c7e9fb, transparent 70%)" }} />
+        style={{ background: "radial-gradient(circle, #1a3050, transparent 70%)" }} />
       <div aria-hidden className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-15"
         style={{ background: "radial-gradient(circle, #ddd6fe, transparent 70%)" }} />
 
@@ -122,9 +122,9 @@ export const PartnersSection = () => {
           <span
             className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-4"
             style={{
-              background: "linear-gradient(135deg, rgba(72,73,248,0.07), rgba(171,196,255,0.10))",
-              border: "1px solid rgba(72,73,248,0.18)",
-              color: "#4849F8",
+              background: "linear-gradient(135deg, rgba(30,58,95,0.07), rgba(30,58,95,0.10))",
+              border: "1px solid rgba(30,58,95,0.18)",
+              color: "#1E3A5F",
             }}
           >
             Partners & Supporters
@@ -134,7 +134,7 @@ export const PartnersSection = () => {
             className="font-bold leading-tight mt-3"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
-              background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
+              background: "linear-gradient(135deg, #0b0f19 30%, #1e293b 70%, #1E3A5F 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -153,7 +153,7 @@ export const PartnersSection = () => {
 
           <div
             className="mx-auto mt-5 h-px w-20"
-            style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }}
+            style={{ background: "linear-gradient(90deg,#0b0f19,#1E3A5F)" }}
           />
         </div>
 
@@ -162,8 +162,8 @@ export const PartnersSection = () => {
           <div
             className="inline-flex rounded-xl p-1 gap-1"
             style={{
-              background: "rgba(72,73,248,0.06)",
-              border: "1px solid rgba(72,73,248,0.12)",
+              background: "rgba(11,15,25,0.06)",
+              border: "1px solid rgba(11,15,25,0.12)",
             }}
           >
             {tabs.map((tab) => {
@@ -174,21 +174,21 @@ export const PartnersSection = () => {
                   onClick={() => setActiveTab(tab.key)}
                   className="relative px-4 sm:px-5 py-2 text-xs sm:text-sm font-semibold rounded-lg transition-all duration-200 tracking-wide"
                   style={{
-                    color: isActive ? "#0b0f19" : "#0b0f19",
-                    opacity: isActive ? 1 : 0.5,
-                    background: isActive ? "#ffffff" : "transparent",
-                    boxShadow: isActive ? "0 1px 8px rgba(72,73,248,0.12)" : "none",
+                    color: isActive ? "#ffffff" : "#0b0f19",
+                    opacity: isActive ? 1 : 0.6,
+                    background: "transparent",
+                    boxShadow: "none",
                   }}
                 >
                   {isActive && (
                     <motion.span
                       layoutId="tab-pill"
                       className="absolute inset-0 rounded-lg"
-                      style={{ background: "#ffffff", boxShadow: "0 1px 8px rgba(72,73,248,0.12)" }}
+                      style={{ background: "#0b0f19", boxShadow: "0 1px 8px rgba(11,15,25,0.25)" }}
                       transition={{ type: "spring", stiffness: 380, damping: 32 }}
                     />
                   )}
-                  <span className="relative z-10">{tab.label}</span>
+                  <span className={`relative z-10 ${isActive ? "text-white" : ""}`}>{tab.label}</span>
                 </button>
               );
             })}
@@ -213,22 +213,22 @@ export const PartnersSection = () => {
                 className="group flex flex-col bg-white rounded-2xl overflow-hidden transition-all duration-200"
                 style={{
                   width: "clamp(240px, 28vw, 300px)",
-                  border: "1px solid rgba(72,73,248,0.09)",
-                  boxShadow: "0 2px 18px rgba(72,73,248,0.07)",
+                  border: "1px solid rgba(30,58,95,0.09)",
+                  boxShadow: "0 2px 18px rgba(30,58,95,0.07)",
                 }}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(171,196,255,0.45)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 6px 28px rgba(171,196,255,0.18)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(30,58,95,0.45)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 6px 28px rgba(30,58,95,0.18)";
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.09)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 18px rgba(72,73,248,0.07)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(30,58,95,0.09)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 18px rgba(30,58,95,0.07)";
                 }}
               >
                 {/* Logo area */}
                 <div
                   className="flex items-center justify-center p-8"
-                  style={{ background: "linear-gradient(135deg, #f8faff 0%, #eef2ff 100%)", minHeight: 160 }}
+                  style={{ background: "linear-gradient(135deg, #f8faff 0%, #e8edf5 100%)", minHeight: 160 }}
                 >
                   <Image
                     src={partner.logo}
@@ -243,7 +243,7 @@ export const PartnersSection = () => {
                 {/* Divider */}
                 <div
                   className="h-px w-full opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-                  style={{ background: "linear-gradient(90deg, transparent, #ABC4FF, transparent)" }}
+                  style={{ background: "linear-gradient(90deg, transparent, #0b0f19, transparent)" }}
                 />
 
                 {/* Content */}
@@ -266,12 +266,12 @@ export const PartnersSection = () => {
                     <span
                       className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-semibold tracking-wider uppercase"
                       style={{
-                        background: "rgba(72,73,248,0.06)",
-                        border: "1px solid rgba(72,73,248,0.12)",
-                        color: "#4849F8",
+                        background: "rgba(30,58,95,0.06)",
+                        border: "1px solid rgba(11,15,25,0.12)",
+                        color: "#0b0f19",
                       }}
                     >
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#0b0f19]" />
                       ICCMIS-2026
                     </span>
                   </div>

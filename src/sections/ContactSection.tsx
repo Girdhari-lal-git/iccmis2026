@@ -14,7 +14,7 @@ const contactItems = [
     ),
     label: "Email",
     lines: ["iccmis2026@poornima.org"],
-    accent: "#ABC4FF",
+    accent: "#0b0f19",
   },
   {
     icon: (
@@ -24,7 +24,7 @@ const contactItems = [
     ),
     label: "Phone",
     lines: ["+91-9785487195", "+91-7908498707", "+91-9887838292"],
-    accent: "#DDF344",
+    accent: "#0b0f19",
   },
   {
     icon: (
@@ -39,7 +39,7 @@ const contactItems = [
       "ISI-2, RIICO Institutional Area, Sitapura,",
       "Jaipur-302022, Rajasthan, INDIA",
     ],
-    accent: "#ABC4FF",
+    accent: "#0b0f19",
   },
 ];
 
@@ -63,7 +63,7 @@ export const ContactSection = () => {
         aria-hidden
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(rgba(11,15,25,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(11,15,25,0.3) 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
@@ -72,7 +72,7 @@ export const ContactSection = () => {
       <div
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/4 h-72 w-72 rounded-full opacity-[0.18]"
-        style={{ background: "radial-gradient(circle, #c7e9fb, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #1a3050, transparent 70%)" }}
       />
       <div
         aria-hidden
@@ -94,17 +94,17 @@ export const ContactSection = () => {
           <span
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(72,73,248,0.06), rgba(171,196,255,0.08))",
-              border: "1px solid rgba(72,73,248,0.18)",
-              color: "#4849F8",
+              background: "linear-gradient(135deg, rgba(11,15,25,0.05), rgba(30,58,95,0.1))",
+              border: "1px solid rgba(11,15,25,0.15)",
+              color: "#0b0f19",
             }}
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-[#ABC4FF] animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#0b0f19] animate-pulse" />
             Get In Touch
           </span>
 
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
+            <span className="text-[#0b0f19]">
               Contact Us
             </span>
           </h2>
@@ -118,7 +118,7 @@ export const ContactSection = () => {
           {/* Gradient divider */}
           <div
             className="mx-auto mt-6 h-px w-24"
-            style={{ background: "linear-gradient(90deg, #ABC4FF, #DDF344)" }}
+            style={{ background: "linear-gradient(90deg, #0b0f19, #1E3A5F)" }}
           />
         </motion.div>
 
@@ -139,16 +139,16 @@ export const ContactSection = () => {
                 className="group flex items-start gap-4 p-5 rounded-2xl transition-all duration-200"
                 style={{
                   background: "#ffffff",
-                  border: "1px solid rgba(72,73,248,0.10)",
-                  boxShadow: "0 2px 16px rgba(72,73,248,0.07)",
+                  border: "1px solid rgba(11,15,25,0.1)",
+                  boxShadow: "0 2px 16px rgba(11,15,25,0.05)",
                 }}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = `1px solid ${item.accent}50`;
-                  (e.currentTarget as HTMLElement).style.boxShadow = `0 4px 20px ${item.accent}20`;
+                  (e.currentTarget as HTMLElement).style.border = `1px solid ${item.accent}35`;
+                  (e.currentTarget as HTMLElement).style.boxShadow = `0 4px 20px rgba(11,15,25,0.1)`;
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.10)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(72,73,248,0.07)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(11,15,25,0.1)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 2px 16px rgba(11,15,25,0.05)";
                 }}
               >
                 {/* Icon bubble */}
@@ -191,9 +191,9 @@ export const ContactSection = () => {
                 href="/contact"
                 className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
                 style={{
-                  background: "#ABC4FF",
+                  background: "#1E3A5F",
                   color: "white",
-                  boxShadow: "0 4px 18px rgba(171,196,255,0.25)",
+                  boxShadow: "0 4px 18px rgba(30,58,95,0.3)",
                 }}
               >
                 Contact Page
@@ -207,13 +207,13 @@ export const ContactSection = () => {
                 className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
                 style={{
                   background: "#ffffff",
-                  border: "1px solid rgba(72,73,248,0.15)",
+                  border: "1px solid rgba(30,58,95,0.15)",
                   color: "#0b0f19",
-                  boxShadow: "0 2px 10px rgba(72,73,248,0.05)",
+                  boxShadow: "0 2px 10px rgba(30,58,95,0.05)",
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.background = "#f8faff";
-                  e.currentTarget.style.borderColor = "rgba(171,196,255,0.3)";
+                  e.currentTarget.style.borderColor = "rgba(30,58,95,0.3)";
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.background = "#ffffff";
@@ -243,7 +243,7 @@ export const ContactSection = () => {
                 boxShadow: "0 2px 10px rgba(72,73,248,0.05)",
               }}
             >
-              <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#ABC4FF" }} />
+              <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#1E3A5F" }} />
               <span className="text-xs font-medium" style={{ color: "#0b0f19", opacity: 0.8 }}>
                 Poornima Institute · Jaipur, Rajasthan
               </span>

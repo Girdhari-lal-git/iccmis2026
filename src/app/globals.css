@@ -24,11 +24,11 @@
   }
 
   .section-title {
-    @apply text-center text-3xl sm:text-4xl md:text-[60px] md:leading-[1.2] font-bold tracking-tighter bg-gradient-to-b from-black to-[#4849F8] text-transparent bg-clip-text px-4;
+    @apply text-center text-3xl sm:text-4xl md:text-[60px] md:leading-[1.2] font-bold tracking-tighter text-black px-4;
   }
 
   .section-des {
-    @apply text-center text-lg sm:text-xl md:text-[24px] leading-[1.6] sm:leading-[36px] tracking-tight text-[#090B26] px-4;
+    @apply text-center text-lg sm:text-xl md:text-[24px] leading-[1.6] sm:leading-[36px] tracking-tight text-black px-4;
   }
 
   .section-heading {
@@ -38,4 +38,52 @@
   .card {
     @apply p-6 sm:p-8 md:p-10 rounded-2xl md:rounded-3xl border border-[#F1F1F1] shadow-[0_7px_14px_#EAEAEA] w-full max-w-xs mx-auto;
   }
+}
+
+@layer base {
+  body {
+    color: #000000;
+  }
+
+  h1, h2, h3, h4, h5, h6, p, li, span, a, label, input, textarea, select {
+    color: #000000;
+  }
+}
+
+@layer utilities {
+  /* Override specific slate, gray, neutral, and dark blue text color utilities to be black */
+  .text-slate-900,
+  .text-slate-800,
+  .text-slate-700,
+  .text-slate-600,
+  .text-slate-500,
+  .text-slate-400,
+  .text-gray-900,
+  .text-gray-800,
+  .text-gray-700,
+  .text-gray-600,
+  .text-gray-500,
+  .text-neutral-900,
+  .text-neutral-800,
+  .text-neutral-700,
+  .text-neutral-600,
+  .text-neutral-500,
+  .text-[#090B26],
+  .text-[#0b0f19],
+  .text-brand-dark {
+    --tw-text-opacity: 1 !important;
+    color: #000000 !important;
+  }
+}
+
+/* Specific inline style color overrides for light background elements */
+[style*="color:#090B26"],
+[style*="color: #090B26"],
+[style*="color:#0b0f19"],
+[style*="color: #0b0f19"],
+[style*="color:#4849F8"],
+[style*="color: #4849F8"],
+[style*="color: rgb(9, 11, 38)"],
+[style*="color: rgb(11, 15, 25)"] {
+  color: #000000 !important;
 }

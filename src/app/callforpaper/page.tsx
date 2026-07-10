@@ -11,7 +11,9 @@ import {
   FaBookOpen,
   FaShieldAlt,
   FaInfoCircle,
-  FaGavel
+  FaGavel,
+  FaTrophy,
+  FaMedal
 } from "react-icons/fa";
 
 // CallForPaperHero Component
@@ -21,7 +23,7 @@ const CallForPaperHero = () => {
       className="relative w-full flex items-center justify-center overflow-hidden"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #4849F8 0%, #7688fa 50%, #ABC4FF 100%)",
+        background: "linear-gradient(135deg, #0b0f19 0%, #161f30 50%, #1e293b 100%)",
       }}
     >
       {/* Grid texture */}
@@ -30,7 +32,7 @@ const CallForPaperHero = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
+            "linear-gradient(rgba(255,255,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,1) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -38,19 +40,19 @@ const CallForPaperHero = () => {
       {/* Glow blobs */}
       <div
         aria-hidden
-        className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.12]"
-        style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }}
+        className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.06]"
+        style={{ background: "radial-gradient(circle, #1E3A5F, transparent 70%)" }}
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.10]"
-        style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }}
+        className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.05]"
+        style={{ background: "radial-gradient(circle, #1E3A5F, transparent 70%)" }}
       />
 
       {/* Top accent line — matches navbar */}
       <div
         className="absolute top-0 left-0 right-0 h-[2px]"
-        style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.5), transparent)" }}
+        style={{ background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.2), rgba(255,255,255,0.1), transparent)" }}
       />
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 py-20 sm:py-28">
@@ -65,22 +67,22 @@ const CallForPaperHero = () => {
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase"
             style={{
-              background: "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))",
-              border: "1px solid rgba(171,196,255,0.4)",
-              color: "#ABC4FF",
+              background: "linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.1))",
+              border: "1px solid rgba(255,255,255,0.15)",
+              color: "#cbd5e1",
             }}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#cbd5e1]" />
             ICCMIS-2026 · 30–31 October 2026, Jaipur
           </motion.span>
 
           {/* Heading */}
           <motion.h1
             variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
-            className="font-bold leading-tight"
+            className="font-bold leading-tight text-white"
             style={{
               fontSize: "clamp(2.2rem, 6vw, 4.5rem)",
-              background: "linear-gradient(135deg, #ffffff 35%, #ABC4FF 65%, #DDF344 100%)",
+              background: "linear-gradient(135deg, #ffffff 60%, #cbd5e1 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -109,7 +111,7 @@ const CallForPaperHero = () => {
               href="https://cmt3.research.microsoft.com/ICCMIS2026/Submission/Index"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] hover:shadow-xl active:scale-95 bg-white text-[#4849F8]"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] hover:shadow-xl active:scale-95 bg-white text-[#1E3A5F]"
               style={{
                 boxShadow: "0 4px 20px rgba(255,255,255,0.2)",
               }}
@@ -137,9 +139,9 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
       <span
         className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-4"
         style={{
-          background: "linear-gradient(135deg, rgba(72,73,248,0.07), rgba(171,196,255,0.10))",
-          border: "1px solid rgba(72,73,248,0.18)",
-          color: "#4849F8",
+          background: "linear-gradient(135deg, rgba(30,58,95,0.07), rgba(91,141,184,0.10))",
+          border: "1px solid rgba(30,58,95,0.18)",
+          color: "#1E3A5F",
         }}
       >
         {label}
@@ -148,7 +150,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
         className="font-bold leading-tight mt-2"
         style={{
           fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-          background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
+          background: "linear-gradient(135deg, #1E3A5F 30%, #3a6b94 70%, #5B8DB8 100%)",
           WebkitBackgroundClip: "text",
           WebkitTextFillColor: "transparent",
           backgroundClip: "text",
@@ -162,7 +164,7 @@ function SectionHeading({ label, title, desc }: { label: string; title: string; 
           {desc}
         </p>
       )}
-      <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
+      <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#1E3A5F,#DDF344)" }} />
     </div>
   );
 }
@@ -286,7 +288,7 @@ const CallForPaperContent = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.045]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(72,73,248,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.5) 1px, transparent 1px)",
+            "linear-gradient(rgba(30,58,95,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(30,58,95,0.5) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -299,7 +301,7 @@ const CallForPaperContent = () => {
 
           <div
             className="rounded-2xl p-7 md:p-10 space-y-6"
-            style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+            style={{ background: "#ffffff", border: "1px solid rgba(30,58,95,0.09)", boxShadow: "0 4px 24px rgba(30,58,95,0.08)" }}
           >
             <p className="text-sm md:text-base leading-relaxed text-justify text-slate-700">
               ICCMIS-2026 invites original, unpublished, and high-quality research papers from academicians, researchers, mathematicians, scientists, industry professionals, and students.
@@ -307,7 +309,7 @@ const CallForPaperContent = () => {
             <p className="text-sm md:text-base leading-relaxed text-justify text-slate-700">
               Authors are encouraged to submit innovative research contributions, theoretical developments, mathematical models, computational methodologies, algorithmic innovations, experimental analyses, practical implementations, and review articles related to conference themes.
             </p>
-            <p className="text-sm md:text-base leading-relaxed text-justify text-slate-700 font-semibold text-slate-900 border-l-4 border-[#4849F8] pl-4">
+            <p className="text-sm md:text-base leading-relaxed text-justify text-slate-700 font-semibold text-slate-900 border-l-4 border-[#1E3A5F] pl-4">
               All submitted papers must represent original work and should not be under consideration elsewhere.
             </p>
           </div>
@@ -326,16 +328,16 @@ const CallForPaperContent = () => {
               <div
                 key={idx}
                 className="bg-white p-6 sm:p-8 flex flex-col rounded-2xl transition-all duration-300 hover:shadow-lg"
-                style={{ border: "1px solid rgba(72,73,248,0.08)" }}
+                style={{ border: "1px solid rgba(30,58,95,0.08)" }}
               >
                 <h3 className="font-bold text-lg text-[#0b0f19] mb-4 border-b pb-3 flex items-center gap-2">
-                  <span className="h-4 w-1 bg-[#ABC4FF] rounded-full inline-block" />
+                  <span className="h-4 w-1 bg-[#1E3A5F] rounded-full inline-block" />
                   {track.title}
                 </h3>
                 <ul className="space-y-2.5 flex-grow">
                   {track.items.map((item, itemIdx) => (
                     <li key={itemIdx} className="flex gap-2 text-xs sm:text-sm text-slate-600 leading-normal">
-                      <span className="h-1.5 w-1.5 rounded-full mt-1.5 bg-[#ABC4FF] flex-shrink-0" />
+                      <span className="h-1.5 w-1.5 rounded-full mt-1.5 bg-[#1E3A5F] flex-shrink-0" />
                       {item}
                     </li>
                   ))}
@@ -351,10 +353,10 @@ const CallForPaperContent = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto">
             {/* Left Card: Guidelines List */}
-            <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+            <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(30,58,95,0.08)" }}>
               <div>
                 <h3 className="font-bold text-lg mb-3 text-[#0b0f19] flex items-center gap-2">
-                  <FaFileAlt className="text-[#4849F8]" />
+                  <FaFileAlt className="text-[#1E3A5F]" />
                   Manuscript Preparation
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-500 mb-4 italic">
@@ -379,7 +381,7 @@ const CallForPaperContent = () => {
 
               <div className="border-t border-slate-100 pt-6">
                 <h3 className="font-bold text-lg mb-3 text-[#0b0f19] flex items-center gap-2">
-                  <FaShieldAlt className="text-[#4849F8]" />
+                  <FaShieldAlt className="text-[#1E3A5F]" />
                   Submission Process
                 </h3>
                 <ul className="space-y-3">
@@ -389,7 +391,7 @@ const CallForPaperContent = () => {
                     "At least one author of each accepted paper must register and present the paper."
                   ].map((bullet, i) => (
                     <li key={i} className="flex gap-3 text-xs sm:text-sm text-slate-600 leading-normal">
-                      <FaCheckCircle className="text-[#4849F8] w-4 h-4 mt-0.5 flex-shrink-0" />
+                      <FaCheckCircle className="text-[#1E3A5F] w-4 h-4 mt-0.5 flex-shrink-0" />
                       <span>{bullet}</span>
                     </li>
                   ))}
@@ -402,7 +404,7 @@ const CallForPaperContent = () => {
               {/* Submission Portal Card */}
               <div
                 className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4"
-                style={{ border: "1px solid rgba(72,73,248,0.08)", boxShadow: "0 4px 20px rgba(72,73,248,0.02)" }}
+                style={{ border: "1px solid rgba(30,58,95,0.08)", boxShadow: "0 4px 20px rgba(30,58,95,0.02)" }}
               >
                 <h3 className="font-bold text-lg text-[#0b0f19]">Paper Submission Portal</h3>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -413,7 +415,7 @@ const CallForPaperContent = () => {
                   href="https://cmt3.research.microsoft.com/ICCMIS2026/Submission/Index"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.02] hover:shadow-md bg-[#4849F8] text-white w-full"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.02] hover:shadow-md bg-[#1E3A5F] text-white w-full"
                 >
                   Microsoft CMT Submission System
                   <FaExternalLinkAlt className="text-xs" />
@@ -472,35 +474,54 @@ const CallForPaperContent = () => {
             {/* Dates & Inclusion (Left 5 Cols) */}
             <div className="lg:col-span-5 flex flex-col gap-6">
               {/* Important Dates Box */}
-              <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
-                <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
-                  <FaCalendarAlt className="text-[#4849F8]" />
+              <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6 hover:shadow-lg transition-shadow duration-300" style={{ border: "1px solid rgba(30,58,95,0.08)" }}>
+                <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2 pb-3 border-b border-slate-100">
+                  <FaCalendarAlt className="text-[#1E3A5F]" />
                   Important Dates
                 </h3>
-                <div className="space-y-3">
+                <div className="space-y-3.5">
                   {importantDates.map((d, i) => (
                     <div
                       key={i}
-                      className="flex items-center justify-between gap-4 py-2 px-3 rounded-lg border border-transparent"
+                      className="group flex items-center justify-between gap-4 py-3 px-4 rounded-xl border transition-all duration-200"
                       style={{
-                        background: d.highlight ? `rgba(72,73,248,0.07)` : "rgba(72,73,248,0.02)",
-                        border: d.highlight ? `1px solid rgba(72,73,248,0.2)` : "1px solid transparent",
+                        background: d.highlight ? `linear-gradient(135deg, rgba(30,58,95,0.06), rgba(221,243,68,0.06))` : "#ffffff",
+                        borderColor: d.highlight ? `rgba(30,58,95,0.25)` : "rgba(30,58,95,0.08)",
+                        boxShadow: d.highlight ? "0 4px 12px rgba(30,58,95,0.04)" : "none"
                       }}
                     >
-                      <span className="text-xs sm:text-sm font-semibold text-slate-700 flex items-center gap-2">
-                        <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: d.highlight ? "#4849F8" : "rgba(72,73,248,0.25)" }} />
-                        {d.label}
+                      <div className="flex items-center gap-3">
+                        <div 
+                          className="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 transition-colors"
+                          style={{
+                            background: d.highlight ? "rgba(30,58,95,0.1)" : "rgba(30,58,95,0.03)",
+                            color: d.highlight ? "#1E3A5F" : "#5B8DB8"
+                          }}
+                        >
+                          <span className="text-xs font-bold font-mono">0{i+1}</span>
+                        </div>
+                        <span className="text-xs sm:text-sm font-semibold text-slate-700">
+                          {d.label}
+                        </span>
+                      </div>
+                      <span 
+                        className="text-xs sm:text-sm font-extrabold px-3 py-1 rounded-full text-right"
+                        style={{ 
+                          background: d.highlight ? "#1E3A5F" : "rgba(30,58,95,0.05)",
+                          color: d.highlight ? "#ffffff" : "#1E3A5F"
+                        }}
+                      >
+                        {d.date}
                       </span>
-                      <span className="text-xs sm:text-sm font-bold text-[#4849F8]">{d.date}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
               {/* Registration Includes */}
-              <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+              <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-4" style={{ border: "1px solid rgba(30,58,95,0.08)" }}>
                 <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
-                  <FaAward className="text-[#4849F8]" />
+                  <FaAward className="text-[#1E3A5F]" />
                   Registration Includes
                 </h3>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2">
@@ -515,28 +536,41 @@ const CallForPaperContent = () => {
             </div>
 
             {/* Registration Table (Right 7 Cols) */}
-            <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+            <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6 hover:shadow-lg transition-shadow duration-300" style={{ border: "1px solid rgba(30,58,95,0.08)" }}>
               <div>
-                <h3 className="font-bold text-lg text-[#0b0f19] mb-1">Registration Categories & Fee Details</h3>
-                <p className="text-xs text-slate-400 mb-4">
+                <h3 className="font-bold text-lg text-[#0b0f19] mb-1 flex items-center gap-2 pb-3 border-b border-slate-100">
+                  <span className="p-1.5 rounded-lg bg-[#1E3A5F]/5 text-[#1E3A5F]"><FaAward className="w-4 h-4" /></span>
+                  Registration Categories & Fee Details
+                </h3>
+                <p className="text-xs text-slate-400 mt-2 mb-4">
                   (Tentative and subject to revision based on publication and conference requirements)
                 </p>
 
                 <div className="overflow-x-auto border border-slate-100 rounded-xl">
                   <table className="w-full text-left border-collapse text-xs sm:text-sm">
                     <thead>
-                      <tr className="bg-slate-50 text-slate-600 font-semibold border-b border-slate-100">
-                        <th className="py-3 px-4">Category</th>
-                        <th className="py-3 px-4 text-center">Early Bird</th>
-                        <th className="py-3 px-4 text-center">Regular</th>
+                      <tr className="bg-slate-50/75 text-slate-600 font-semibold border-b border-slate-100">
+                        <th className="py-4 px-4 font-bold tracking-tight">Category</th>
+                        <th className="py-4 px-4 text-center font-bold tracking-tight">Early Bird</th>
+                        <th className="py-4 px-4 text-center font-bold tracking-tight">Regular</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-slate-100 text-slate-700">
                       {registrationFees.map((fee, idx) => (
-                        <tr key={idx} className="hover:bg-slate-50/50 transition-colors">
-                          <td className="py-3 px-4 font-medium text-slate-800">{fee.category}</td>
-                          <td className="py-3 px-4 text-center font-bold text-[#4849F8]">{fee.earlyBird}</td>
-                          <td className="py-3 px-4 text-center font-bold text-[#4849F8]">{fee.regular}</td>
+                        <tr key={idx} className="hover:bg-slate-50/80 transition-colors group">
+                          <td className="py-3.5 px-4 font-semibold text-slate-800 group-hover:text-[#1E3A5F] transition-colors leading-relaxed">
+                            {fee.category}
+                          </td>
+                          <td className="py-3.5 px-4 text-center">
+                            <span className="inline-block font-extrabold text-xs sm:text-sm px-3 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-100/50">
+                              {fee.earlyBird}
+                            </span>
+                          </td>
+                          <td className="py-3.5 px-4 text-center">
+                            <span className="inline-block font-extrabold text-xs sm:text-sm px-3 py-1 rounded-lg bg-[#1E3A5F]/5 text-[#1E3A5F] border border-slate-100">
+                              {fee.regular}
+                            </span>
+                          </td>
                         </tr>
                       ))}
                     </tbody>
@@ -558,10 +592,10 @@ const CallForPaperContent = () => {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-7xl mx-auto items-stretch">
             {/* Left: Review Policy & Criteria */}
-            <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6 justify-between" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+            <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6 justify-between" style={{ border: "1px solid rgba(30,58,95,0.08)" }}>
               <div className="space-y-4">
                 <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
-                  <FaFileAlt className="text-[#4849F8]" />
+                  <FaFileAlt className="text-[#1E3A5F]" />
                   Peer Review Policy
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
@@ -590,7 +624,7 @@ const CallForPaperContent = () => {
               {/* Expected Stats Grid */}
               <div className="border-t border-slate-100 pt-6">
                 <h4 className="font-bold text-sm text-slate-800 mb-3 flex items-center gap-2">
-                  <FaChartBar className="text-[#4849F8]" />
+                  <FaChartBar className="text-[#1E3A5F]" />
                   Expected Conference Statistics
                 </h4>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
@@ -603,7 +637,7 @@ const CallForPaperContent = () => {
                     { value: "2", label: "Min Reviews per Paper" }
                   ].map((stat, i) => (
                     <div key={i} className="bg-slate-50 rounded-xl p-2.5 text-center border border-slate-100">
-                      <span className="block font-extrabold text-sm sm:text-base text-[#4849F8]">{stat.value}</span>
+                      <span className="block font-extrabold text-sm sm:text-base text-[#1E3A5F]">{stat.value}</span>
                       <span className="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">{stat.label}</span>
                     </div>
                   ))}
@@ -612,9 +646,9 @@ const CallForPaperContent = () => {
             </div>
 
             {/* Right: Quality Assurance Measures */}
-            <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(72,73,248,0.08)" }}>
+            <div className="bg-white p-6 sm:p-8 rounded-2xl flex flex-col gap-6" style={{ border: "1px solid rgba(30,58,95,0.08)" }}>
               <h3 className="font-bold text-lg text-[#0b0f19] flex items-center gap-2">
-                <FaShieldAlt className="text-[#4849F8]" />
+                <FaShieldAlt className="text-[#1E3A5F]" />
                 Quality Assurance Mechanism
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
@@ -626,9 +660,9 @@ const CallForPaperContent = () => {
                     <span
                       className="flex-shrink-0 h-6 w-6 rounded-lg flex items-center justify-center text-[11px] font-bold"
                       style={{
-                        background: "rgba(72,73,248,0.07)",
-                        color: "#4849F8",
-                        border: "1px solid rgba(72,73,248,0.12)"
+                        background: "rgba(30,58,95,0.07)",
+                        color: "#1E3A5F",
+                        border: "1px solid rgba(30,58,95,0.12)"
                       }}
                     >
                       {i + 1}
@@ -650,7 +684,7 @@ const CallForPaperContent = () => {
 
           <div
             className="bg-white rounded-2xl p-6 sm:p-8 space-y-8 max-w-7xl mx-auto"
-            style={{ border: "1px solid rgba(72,73,248,0.08)", boxShadow: "0 4px 24px rgba(72,73,248,0.04)" }}
+            style={{ border: "1px solid rgba(30,58,95,0.08)", boxShadow: "0 4px 24px rgba(30,58,95,0.04)" }}
           >
             {/* Header Info Banner */}
             <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 flex flex-col sm:flex-row gap-4 items-start">
@@ -700,7 +734,7 @@ const CallForPaperContent = () => {
               <div className="space-y-6">
                 <div>
                   <h4 className="font-bold text-slate-800 border-b pb-2 text-sm uppercase tracking-wide flex items-center gap-2">
-                    <span className="h-3 w-1 bg-[#4849F8] rounded" />
+                    <span className="h-3 w-1 bg-[#1E3A5F] rounded" />
                     Similarity & Detection
                   </h4>
                   <ul className="space-y-2 text-xs sm:text-sm text-slate-600 mt-3">
@@ -725,7 +759,7 @@ const CallForPaperContent = () => {
 
                 <div>
                   <h4 className="font-bold text-slate-800 border-b pb-2 text-sm uppercase tracking-wide flex items-center gap-2">
-                    <span className="h-3 w-1 bg-[#4849F8] rounded" />
+                    <span className="h-3 w-1 bg-[#1E3A5F] rounded" />
                     Ethical Declaration
                   </h4>
                   <p className="text-xs text-slate-500 mb-2 italic">By submitting, authors confirm that:</p>
@@ -767,7 +801,7 @@ const CallForPaperContent = () => {
 
                 <div>
                   <h4 className="font-bold text-slate-800 border-b pb-2 text-sm uppercase tracking-wide flex items-center gap-2">
-                    <span className="h-3 w-1 bg-[#4849F8] rounded" />
+                    <span className="h-3 w-1 bg-[#1E3A5F] rounded" />
                     Copyright & Consent
                   </h4>
                   <ul className="space-y-2 text-xs text-slate-600 mt-3">
@@ -807,11 +841,11 @@ const CallForPaperContent = () => {
             {/* Box 1: Publication Details */}
             <div
               className="bg-white p-6 rounded-2xl flex flex-col gap-3 justify-between font-sans"
-              style={{ border: "1px solid rgba(72,73,248,0.08)" }}
+              style={{ border: "1px solid rgba(30,58,95,0.08)" }}
             >
               <div>
                 <h4 className="font-bold text-base text-[#0b0f19] flex items-center gap-2 border-b pb-2 mb-3">
-                  <FaBookOpen className="text-[#4849F8] flex-shrink-0" />
+                  <FaBookOpen className="text-[#1E3A5F] flex-shrink-0" />
                   Publication Details
                 </h4>
                 <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
@@ -823,11 +857,11 @@ const CallForPaperContent = () => {
             {/* Box 2: Indexing & Abstracting */}
             <div
               className="bg-white p-6 rounded-2xl flex flex-col gap-3 justify-between"
-              style={{ border: "1px solid rgba(72,73,248,0.08)" }}
+              style={{ border: "1px solid rgba(30,58,95,0.08)" }}
             >
               <div>
                 <h4 className="font-bold text-base text-[#0b0f19] flex items-center gap-2 border-b pb-2 mb-3">
-                  <FaShieldAlt className="text-[#4849F8] flex-shrink-0" />
+                  <FaShieldAlt className="text-[#1E3A5F] flex-shrink-0" />
                   Indexing & Abstracting
                 </h4>
                 <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
@@ -839,21 +873,54 @@ const CallForPaperContent = () => {
 
             {/* Box 3: Best Paper Awards */}
             <div
-              className="bg-gradient-to-br from-[#4849F8] to-[#183EC2] text-white p-6 rounded-2xl flex flex-col gap-3 justify-between"
+              className="bg-gradient-to-br from-[#1E3A5F] via-[#172d4a] to-[#0b1e36] p-6 rounded-2xl flex flex-col gap-4 justify-between relative overflow-hidden group hover:shadow-2xl hover:shadow-[#1E3A5F]/20 transition-all duration-300"
+              style={{ border: "1px solid rgba(255, 255, 255, 0.1)" }}
             >
+              {/* Decorative background glow */}
+              <div 
+                className="absolute -right-10 -top-10 w-28 h-28 rounded-full bg-[#DDF344] opacity-[0.08] blur-xl pointer-events-none group-hover:scale-150 transition-transform duration-500" 
+              />
+              
               <div>
-                <h4 className="font-bold text-base text-white flex items-center gap-2 border-b border-white/20 pb-2 mb-3">
-                  <FaAward className="text-[#ABC4FF] flex-shrink-0" />
-                  Best Paper Awards
+                <h4 
+                  className="font-bold text-base flex items-center gap-2 border-b border-white/10 pb-3 mb-4"
+                  style={{ color: "#ffffff" }}
+                >
+                  <FaTrophy className="text-[#DDF344] flex-shrink-0 w-5 h-5 animate-pulse" />
+                  <span style={{ color: "#ffffff" }}>Best Paper Awards</span>
                 </h4>
-                <p className="text-xs sm:text-sm text-white/90 text-justify leading-relaxed mb-4">
+                
+                <p 
+                  className="text-xs sm:text-sm text-justify leading-relaxed mb-5"
+                  style={{ color: "rgba(255, 255, 255, 0.85)" }}
+                >
                   ICCMIS-2026 will recognize outstanding research contributions through prestigious awards during the valedictory session:
                 </p>
-                <ul className="space-y-2 text-xs sm:text-sm text-white/80">
-                  <li className="flex items-center gap-2">&bull; Best Research Paper Award</li>
-                  <li className="flex items-center gap-2">&bull; Best Presentation Award</li>
-                  <li className="flex items-center gap-2">&bull; Young Researcher Award</li>
-                </ul>
+
+                <div className="space-y-3">
+                  {[
+                    { label: "Best Research Paper Award", desc: "Recognizing outstanding technical contribution and methodology.", color: "#DDF344" },
+                    { label: "Best Presentation Award", desc: "For excellent communication, structure, and slide presentation.", color: "#5B8DB8" },
+                    { label: "Young Researcher Award", desc: "Encouraging young scholars under 35 with promising research.", color: "#34d399" }
+                  ].map((award, idx) => (
+                    <div 
+                      key={idx}
+                      className="flex items-start gap-3 p-3 rounded-xl bg-white/[0.04] border border-white/[0.08] hover:bg-white/[0.08] hover:border-white/[0.15] transition-all duration-200"
+                    >
+                      <div className="mt-0.5 p-1.5 rounded-lg bg-white/[0.06] flex items-center justify-center flex-shrink-0">
+                        <FaMedal style={{ color: award.color }} className="w-4 h-4" />
+                      </div>
+                      <div>
+                        <span className="block font-bold text-sm tracking-tight" style={{ color: "#ffffff" }}>
+                          {award.label}
+                        </span>
+                        <span className="block text-[11px] mt-0.5 leading-normal" style={{ color: "rgba(255, 255, 255, 0.6)" }}>
+                          {award.desc}
+                        </span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </div>

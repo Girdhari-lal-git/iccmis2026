@@ -25,7 +25,7 @@ const CommitteesHero = () => {
       className="relative w-full flex flex-col items-center justify-center overflow-hidden"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #4849F8 0%, #7688fa 50%, #ABC4FF 100%)",
+        background: "linear-gradient(135deg, #0b0f19 0%, #161f30 50%, #1e293b 100%)",
       }}
     >
       {/* Grid texture */}
@@ -34,7 +34,7 @@ const CommitteesHero = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
+            "linear-gradient(rgba(255,255,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,1) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -42,19 +42,19 @@ const CommitteesHero = () => {
       {/* Glow blobs */}
       <div
         aria-hidden
-        className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.12]"
-        style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }}
+        className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.06]"
+        style={{ background: "radial-gradient(circle, #1E3A5F, transparent 70%)" }}
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.10]"
-        style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }}
+        className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.05]"
+        style={{ background: "radial-gradient(circle, #1E3A5F, transparent 70%)" }}
       />
 
       {/* Top accent line */}
       <div
         className="absolute top-0 left-0 right-0 h-[2px]"
-        style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.5), transparent)" }}
+        style={{ background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.2), rgba(255,255,255,0.1), transparent)" }}
       />
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 py-20 sm:py-28">
@@ -69,22 +69,22 @@ const CommitteesHero = () => {
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))",
-              border: "1px solid rgba(171,196,255,0.4)",
-              color: "#ABC4FF",
+              background: "linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.1))",
+              border: "1px solid rgba(255,255,255,0.15)",
+              color: "#cbd5e1",
             }}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#cbd5e1]" />
             ICCMIS-2026 · 30–31 October 2026, Jaipur
           </motion.div>
 
           {/* Main Heading */}
           <motion.h1
             variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
-            className="font-bold leading-tight mb-5"
+            className="font-bold leading-tight mb-5 text-white"
             style={{
               fontSize: "clamp(2.2rem, 6vw, 4.5rem)",
-              background: "linear-gradient(135deg, #ffffff 35%, #ABC4FF 65%, #DDF344 100%)",
+              background: "linear-gradient(135deg, #ffffff 60%, #cbd5e1 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -307,7 +307,7 @@ const committeeData = {
   socialMediaCommittee: [
     { id: 31, name: "Prof. Krati Bhoomia" },
     { id: 32, name: "Ms. Charul Bapna" },
-    { id: 33, name: "Ms Dhwani Gangwal" },
+    { id: 33, name: "Ms Dhwani Gangal" },
     { id: 34, name: "Mr Himanshu Giria" },
     { id: 35, name: "Mr Shiv Prakash" },
     { id: 36, name: "Mr Vishnu Prakash" }
@@ -576,8 +576,8 @@ const CommitteesSection = () => {
     }),
     hover: {
       y: -5,
-      boxShadow: "0 20px 40px -10px rgba(72,73,248, 0.08)",
-      borderColor: "rgba(72,73,248, 0.1)",
+      boxShadow: "0 20px 40px -10px rgba(30, 58, 95, 0.08)",
+      borderColor: "rgba(30, 58, 95, 0.1)",
       transition: {
         type: "spring",
         stiffness: 300,
@@ -602,7 +602,7 @@ const CommitteesSection = () => {
         )}
         <h3 className="font-bold text-lg md:text-xl tracking-tight text-[#090B26] leading-tight text-center">{member.name}</h3>
         {member.role && (
-          <p className="text-sm md:text-base text-[#4849F8] font-semibold text-center">{member.role}</p>
+          <p className="text-sm md:text-base text-[#1E3A5F] font-semibold text-center">{member.role}</p>
         )}
         {member.organization && (
           <p className="text-sm md:text-base text-[#090B26]/80 leading-relaxed font-medium text-center">{member.organization}</p>
@@ -651,8 +651,8 @@ const CommitteesSection = () => {
 
     return (
       <div className="mb-20 relative z-10 w-full">
-        <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#4849F8]/10 w-full px-4">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0b0f19] to-[#4849F8]">
+        <h3 className="text-2xl md:text-3xl font-bold text-center tracking-tight mb-10 pb-4 border-b border-[#1E3A5F]/10 w-full px-4">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0b0f19] to-[#1E3A5F]">
             {title}
           </span>
         </h3>
@@ -677,7 +677,7 @@ const CommitteesSection = () => {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#1E3A5F 1px, transparent 1px), linear-gradient(90deg, #1E3A5F 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />

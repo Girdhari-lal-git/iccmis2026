@@ -84,7 +84,7 @@ export const AboutIntro = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.045]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(72,73,248,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.5) 1px, transparent 1px)",
+            "linear-gradient(rgba(30,58,95,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(30,58,95,0.5) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -95,7 +95,7 @@ export const AboutIntro = () => {
             className="font-bold leading-tight mt-2"
             style={{
               fontSize: "clamp(1.8rem, 3.5vw, 2.6rem)",
-              background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
+              background: "linear-gradient(135deg, #1E3A5F 30%, #3a6b94 70%, #5B8DB8 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -107,12 +107,12 @@ export const AboutIntro = () => {
           <p className="mt-3 mx-auto text-base" style={{ color: "#0b0f19", opacity: 0.6, maxWidth: "40rem", lineHeight: 1.75 }}>
             1st International Conference on Computational Mathematics and Intelligent Systems
           </p>
-          <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#ABC4FF,#DDF344)" }} />
+          <div className="mx-auto mt-4 h-px w-16" style={{ background: "linear-gradient(90deg,#1E3A5F,#DDF344)" }} />
         </div>
 
         <motion.div
           className="max-w-4xl mx-auto rounded-2xl p-7 md:p-10 space-y-7"
-          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+          style={{ background: "#ffffff", border: "1px solid rgba(30,58,95,0.09)", boxShadow: "0 4px 24px rgba(30,58,95,0.08)" }}
           variants={fadeInUpVariants}
           initial="hidden"
           whileInView="visible"
@@ -136,7 +136,7 @@ export const AboutIntro = () => {
         {/* Objectives Section */}
         <motion.div
           className="max-w-4xl mx-auto rounded-2xl p-7 md:p-10 space-y-6"
-          style={{ background: "#ffffff", border: "1px solid rgba(72,73,248,0.09)", boxShadow: "0 4px 24px rgba(72,73,248,0.08)" }}
+          style={{ background: "#ffffff", border: "1px solid rgba(30,58,95,0.09)", boxShadow: "0 4px 24px rgba(30,58,95,0.08)" }}
           variants={fadeInUpVariants}
           initial="hidden"
           whileInView="visible"
@@ -148,7 +148,7 @@ export const AboutIntro = () => {
           <ul className="space-y-4">
             {objectives.map((obj, i) => (
               <li key={i} className="flex gap-3 text-sm md:text-base text-justify" style={{ color: "#0b0f19", opacity: 0.8 }}>
-                <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#ABC4FF]" />
+                <span className="h-2 w-2 rounded-full mt-2 flex-shrink-0 bg-[#1E3A5F]" />
                 {obj}
               </li>
             ))}
@@ -164,8 +164,8 @@ export const AboutIntro = () => {
                 className="flex flex-col items-center justify-center p-8 text-center rounded-3xl transition-all duration-200"
                 style={{
                   background: "#ffffff",
-                  border: "1px solid rgba(72,73,248,0.09)",
-                  boxShadow: "0 4px 24px rgba(72,73,248,0.08)",
+                  border: "1px solid rgba(30,58,95,0.09)",
+                  boxShadow: "0 4px 24px rgba(30,58,95,0.08)",
                 }}
                 variants={cardVariants}
                 initial="hidden"
@@ -174,17 +174,17 @@ export const AboutIntro = () => {
                 viewport={{ once: true, amount: 0.2 }}
                 custom={index}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(171,196,255,0.5)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(171,196,255,0.15)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(30,58,95,0.5)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(30,58,95,0.15)";
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(72,73,248,0.09)";
-                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(72,73,248,0.08)";
+                  (e.currentTarget as HTMLElement).style.border = "1px solid rgba(30,58,95,0.09)";
+                  (e.currentTarget as HTMLElement).style.boxShadow = "0 4px 24px rgba(30,58,95,0.08)";
                 }}
               >
                 <div
                   className="text-5xl md:text-6xl font-bold mb-3"
-                  style={{ color: index % 2 === 0 ? "#ABC4FF" : "#DDF344" }}
+                  style={{ color: index % 2 === 0 ? "#1E3A5F" : "#DDF344" }}
                 >
                   {stat.number}
                 </div>

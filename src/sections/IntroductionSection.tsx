@@ -13,7 +13,7 @@ const featureCards = [
     description:
       "Advancing research in numerical methods, scientific computing, optimization, and mathematical modelling.",
     icon: "cog",
-    color: "#ABC4FF",
+    color: "#1E3A5F",
   },
   {
     id: 2,
@@ -29,13 +29,13 @@ const featureCards = [
     description:
       "Uniting mathematicians, computer scientists, and industry experts to address complex multidisciplinary problems.",
     icon: "spring",
-    color: "#ABC4FF",
+    color: "#1E3A5F",
   },
   {
     id: 4,
-    title: "Scopus Proceedings",
+    title: "Scopus Indexing",
     description:
-      "Accepted and presented papers will be proposed for publication in Scopus Proceedings Series.",
+      "Accepted and presented papers will be proposed for publication in Scopus Indexing.",
     icon: "tube",
     color: "#DDF344",
   },
@@ -74,7 +74,7 @@ export const IntroductionSection = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.06]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(72,73,248,0.4) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.4) 1px, transparent 1px)",
+            "linear-gradient(rgba(11,15,25,0.2) 1px, transparent 1px), linear-gradient(90deg, rgba(11,15,25,0.2) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -83,7 +83,7 @@ export const IntroductionSection = () => {
       <div
         aria-hidden
         className="pointer-events-none absolute top-0 left-1/4 h-72 w-72 rounded-full opacity-[0.18]"
-        style={{ background: "radial-gradient(circle, #c7e9fb, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #1a3050, transparent 70%)" }}
       />
       <div
         aria-hidden
@@ -105,9 +105,9 @@ export const IntroductionSection = () => {
           <span
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(72,73,248,0.06), rgba(171,196,255,0.08))",
-              border: "1px solid rgba(72,73,248,0.18)",
-              color: "#4849F8",
+              background: "linear-gradient(135deg, rgba(11,15,25,0.05), rgba(30,58,95,0.1))",
+              border: "1px solid rgba(11,15,25,0.15)",
+              color: "#0b0f19",
             }}
           >
             About the Conference
@@ -117,7 +117,7 @@ export const IntroductionSection = () => {
             className="font-bold leading-tight mt-3"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
-              background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
+              background: "linear-gradient(135deg, #0b0f19 30%, #1e293b 70%, #1E3A5F 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -137,7 +137,7 @@ export const IntroductionSection = () => {
           {/* Gradient rule */}
           <div
             className="mx-auto mt-6 h-px w-24"
-            style={{ background: "linear-gradient(90deg, #ABC4FF, #DDF344)" }}
+            style={{ background: "linear-gradient(90deg, #0b0f19, #1E3A5F)" }}
           />
         </motion.div>
 
@@ -182,11 +182,11 @@ export const IntroductionSection = () => {
             <div>
               <Link
                 href="/about"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] active:scale-95 text-white"
                 style={{
-                  background: "#ABC4FF",
+                  background: "linear-gradient(135deg, #0b0f19 0%, #1e293b 100%)",
                   color: "white",
-                  boxShadow: "0 4px 18px rgba(171,196,255,0.25)",
+                  boxShadow: "0 4px 18px rgba(11,15,25,0.3)",
                 }}
               >
                 Learn More
@@ -226,10 +226,10 @@ export const IntroductionSection = () => {
               style={{
                 background: "rgba(255,255,255,0.85)",
                 backdropFilter: "blur(8px)",
-                border: "1px solid rgba(72,73,248,0.15)",
+                border: "1px solid rgba(30,58,95,0.15)",
               }}
             >
-              <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#ABC4FF" }} />
+              <span className="h-1.5 w-1.5 rounded-full flex-shrink-0" style={{ background: "#1E3A5F" }} />
               <span className="text-xs font-semibold" style={{ color: "#0b0f19" }}>
                 ICCMIS-2026 · PIET Jaipur, India
               </span>

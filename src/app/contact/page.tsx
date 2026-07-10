@@ -24,7 +24,7 @@ const ContactHero = () => {
       className="relative w-full flex flex-col items-center justify-center overflow-hidden"
       style={{
         minHeight: "52vh",
-        background: "linear-gradient(135deg, #4849F8 0%, #7688fa 50%, #ABC4FF 100%)",
+        background: "linear-gradient(135deg, #0b0f19 0%, #161f30 50%, #1e293b 100%)",
       }}
     >
       {/* Grid texture */}
@@ -33,7 +33,7 @@ const ContactHero = () => {
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(171,196,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(171,196,255,1) 1px, transparent 1px)",
+            "linear-gradient(rgba(255,255,255,1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,1) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -41,19 +41,19 @@ const ContactHero = () => {
       {/* Glow blobs */}
       <div
         aria-hidden
-        className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.12]"
-        style={{ background: "radial-gradient(circle, #ABC4FF, transparent 70%)" }}
+        className="pointer-events-none absolute top-0 left-1/4 h-64 w-64 rounded-full opacity-[0.06]"
+        style={{ background: "radial-gradient(circle, #1E3A5F, transparent 70%)" }}
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.10]"
-        style={{ background: "radial-gradient(circle, #DDF344, transparent 70%)" }}
+        className="pointer-events-none absolute bottom-0 right-1/4 h-52 w-52 rounded-full opacity-[0.05]"
+        style={{ background: "radial-gradient(circle, #1E3A5F, transparent 70%)" }}
       />
 
       {/* Top accent line */}
       <div
         className="absolute top-0 left-0 right-0 h-[2px]"
-        style={{ background: "linear-gradient(90deg, transparent, rgba(171,196,255,0.6), rgba(221,243,68,0.5), transparent)" }}
+        style={{ background: "linear-gradient(90deg, transparent, rgba(255,255,255,0.2), rgba(255,255,255,0.1), transparent)" }}
       />
 
       <div className="relative z-10 flex flex-col items-center text-center px-4 py-20 sm:py-28">
@@ -68,22 +68,22 @@ const ContactHero = () => {
             variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0, transition: { duration: 0.5 } } }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-5"
             style={{
-              background: "linear-gradient(135deg, rgba(171,196,255,0.18), rgba(221,243,68,0.18))",
-              border: "1px solid rgba(171,196,255,0.4)",
-              color: "#ABC4FF",
+              background: "linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.1))",
+              border: "1px solid rgba(255,255,255,0.15)",
+              color: "#cbd5e1",
             }}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-[#ABC4FF]" />
+            <span className="h-1.5 w-1.5 rounded-full bg-[#cbd5e1]" />
             ICCMIS-2026 · 30–31 October 2026, Jaipur
           </motion.div>
 
           {/* Main Heading */}
           <motion.h1
             variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6 } } }}
-            className="font-bold leading-tight mb-5"
+            className="font-bold leading-tight mb-5 text-white"
             style={{
               fontSize: "clamp(2.2rem, 6vw, 4.5rem)",
-              background: "linear-gradient(135deg, #ffffff 35%, #ABC4FF 65%, #DDF344 100%)",
+              background: "linear-gradient(135deg, #ffffff 60%, #cbd5e1 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -100,7 +100,7 @@ const ContactHero = () => {
             className="italic text-base sm:text-lg"
             style={{ color: "rgba(255,255,255,0.5)", maxWidth: "34rem", lineHeight: 1.7 }}
           >
-            &ldquo;Have questions about ICCMIS-2026? We&apos;re here to help! Reach out to us for information about 
+            &ldquo;Have questions about ICCMIS-2026? We&apos;re here to help! Reach out to us for information about
             submissions, registration, or general conference inquiries.&rdquo;
           </motion.p>
         </motion.div>
@@ -126,13 +126,13 @@ const ContactInfoSection = () => (
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
       style={{
-        backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
+        backgroundImage: "linear-gradient(#1E3A5F 1px, transparent 1px), linear-gradient(90deg, #1E3A5F 1px, transparent 1px)",
         backgroundSize: "32px 32px"
       }}
     />
 
     <div className="container px-4 relative z-10 mx-auto max-w-7xl">
-      <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5">
+      <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-[1px] bg-brand-neon/15 border border-brand-neon/15 rounded-3xl overflow-hidden shadow-xl shadow-brand-neon/5">
         {/* Location Card */}
         <motion.div
           className="group relative bg-white p-8 text-center transition-all duration-300 hover:bg-slate-50/60 overflow-hidden"
@@ -142,18 +142,18 @@ const ContactInfoSection = () => (
           transition={{ delay: 0, duration: 0.6 }}
         >
           {/* Subtle gradient overlay on hover */}
-          <div className="absolute inset-0 bg-gradient-to-br from-[#ABC4FF]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
-          
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
-               <FaMapMarkerAlt className="w-8 h-8 text-white group-hover:text-[#ABC4FF] transition-colors duration-300" />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#1E3A5F]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+
+          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#1E3A5F]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#1E3A5F]/10 group-hover:border-[#1E3A5F]/30 group-hover:scale-110 transition-all duration-500">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#1E3A5F] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(30,58,95,0.4)] transition-all duration-500">
+              <FaMapMarkerAlt className="w-8 h-8 text-white group-hover:text-[#cbd5e1] transition-colors duration-300" />
             </div>
           </div>
-          
-          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#4849F8] transition-colors duration-300">Conference Venue</h3>
-          
-          <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#4849F8]/20 to-transparent mx-auto mb-6" />
-          
+
+          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#1E3A5F] transition-colors duration-300">Conference Venue</h3>
+
+          <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#1E3A5F]/20 to-transparent mx-auto mb-6" />
+
           <p className="relative text-base text-[#090B26]/70 leading-relaxed font-medium">
             Poornima Institute of Engineering & Technology
             <br />
@@ -174,17 +174,17 @@ const ContactInfoSection = () => (
           transition={{ delay: 0.1, duration: 0.6 }}
         >
           {/* Subtle gradient overlay on hover */}
-          <div className="absolute inset-0 bg-gradient-to-br from-[#ABC4FF]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
-          
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
-               <FaEnvelope className="w-8 h-8 text-white group-hover:text-[#ABC4FF] transition-colors duration-300" />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#1E3A5F]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+
+          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#1E3A5F]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#1E3A5F]/10 group-hover:border-[#1E3A5F]/30 group-hover:scale-110 transition-all duration-500">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#1E3A5F] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(30,58,95,0.4)] transition-all duration-500">
+              <FaEnvelope className="w-8 h-8 text-white group-hover:text-[#cbd5e1] transition-colors duration-300" />
             </div>
           </div>
-          
-          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#4849F8] transition-colors duration-300">Email Address</h3>
-          
-          <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#4849F8]/20 to-transparent mx-auto mb-6" />
+
+          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#1E3A5F] transition-colors duration-300">Email Address</h3>
+
+          <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#1E3A5F]/20 to-transparent mx-auto mb-6" />
 
           <p className="relative text-base text-[#090B26]/70 mb-4 font-medium">
             For all conference related inquiries:
@@ -192,7 +192,7 @@ const ContactInfoSection = () => (
           <div className="relative flex flex-col gap-2">
             <a
               href="mailto:iccmis2026@poornima.org"
-              className="text-lg text-[#4849F8] hover:text-[#ABC4FF] font-bold transition-all"
+              className="text-lg text-[#1E3A5F] hover:text-[#cbd5e1] font-bold transition-all"
             >
               iccmis2026@poornima.org
             </a>
@@ -200,50 +200,50 @@ const ContactInfoSection = () => (
         </motion.div>
 
         {/* Phone Card */}
-        <motion.div
+        {/* <motion.div
           className="group relative bg-white p-8 text-center transition-all duration-300 hover:bg-slate-50/60 overflow-hidden"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ delay: 0.2, duration: 0.6 }}
-        >
-          {/* Subtle gradient overlay on hover */}
-          <div className="absolute inset-0 bg-gradient-to-br from-[#ABC4FF]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+          transition={{ delay: 0.2, duration: 0.6 }} */}
+        {/* > */}
+        {/* Subtle gradient overlay on hover */}
+        {/* <div className="absolute inset-0 bg-gradient-to-br from-[#1E3A5F]/5 to-[#DDF344]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
           
-          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#4849F8]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#4849F8]/10 group-hover:border-[#ABC4FF]/30 group-hover:scale-110 transition-all duration-500">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#4849F8] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(171,196,255,0.4)] transition-all duration-500">
-               <FaPhone className="w-8 h-8 text-white group-hover:text-[#ABC4FF] transition-colors duration-300" />
+          <div className="relative w-24 h-24 mx-auto mb-8 rounded-full bg-gradient-to-br from-[#1E3A5F]/5 to-[#0b0f19]/5 flex items-center justify-center border border-[#1E3A5F]/10 group-hover:border-[#1E3A5F]/30 group-hover:scale-110 transition-all duration-500">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#1E3A5F] to-[#0b0f19] flex items-center justify-center shadow-lg group-hover:shadow-[0_0_20px_rgba(30,58,95,0.4)] transition-all duration-500">
+               <FaPhone className="w-8 h-8 text-white group-hover:text-[#cbd5e1] transition-colors duration-300" />
             </div>
           </div>
           
-          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#4849F8] transition-colors duration-300">Phone Number</h3>
+          <h3 className="relative text-2xl font-bold text-[#090B26] mb-4 tracking-tight group-hover:text-[#1E3A5F] transition-colors duration-300">Phone Number</h3>
           
-          <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#4849F8]/20 to-transparent mx-auto mb-6" />
-
+          <div className="relative h-px w-12 bg-gradient-to-r from-transparent via-[#1E3A5F]/20 to-transparent mx-auto mb-6" />
+ 
           <p className="relative text-base text-[#090B26]/70 mb-4 font-medium">
             Call us for immediate assistance:
           </p>
           <div className="relative flex flex-col gap-2">
             <a
               href="tel:+919785487195"
-              className="text-lg text-[#4849F8] hover:text-[#ABC4FF] font-bold transition-all"
+              className="text-lg text-[#1E3A5F] hover:text-[#cbd5e1] font-bold transition-all"
             >
               +91-9785487195
             </a>
             <a
               href="tel:+917908498707"
-              className="text-lg text-[#4849F8] hover:text-[#ABC4FF] font-bold transition-all"
+              className="text-lg text-[#1E3A5F] hover:text-[#cbd5e1] font-bold transition-all"
             >
               +91-7908498707
             </a>
             <a
               href="tel:+919887838292"
-              className="text-lg text-[#4849F8] hover:text-[#ABC4FF] font-bold transition-all"
+              className="text-lg text-[#1E3A5F] hover:text-[#cbd5e1] font-bold transition-all"
             >
               +91-9887838292
             </a>
-          </div>
-        </motion.div>
+          </div> */}
+        {/* </motion.div> */}
       </div>
     </div>
   </section>
@@ -260,7 +260,7 @@ const MapSection = () => (
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
       style={{
-        backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
+        backgroundImage: "linear-gradient(#1E3A5F 1px, transparent 1px), linear-gradient(90deg, #1E3A5F 1px, transparent 1px)",
         backgroundSize: "32px 32px"
       }}
     />
@@ -268,7 +268,7 @@ const MapSection = () => (
     <div className="container px-4 relative z-10 mx-auto max-w-7xl">
       <div className="max-w-4xl mx-auto text-center mb-16 px-4">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1E3A5F] to-[#0b0f19]">
             Find Us
           </span>
         </h2>
@@ -335,7 +335,7 @@ const FAQSection = () => (
       aria-hidden="true"
       className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
       style={{
-        backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
+        backgroundImage: "linear-gradient(#1E3A5F 1px, transparent 1px), linear-gradient(90deg, #1E3A5F 1px, transparent 1px)",
         backgroundSize: "32px 32px"
       }}
     />
@@ -343,7 +343,7 @@ const FAQSection = () => (
     <div className="container px-4 relative z-10 max-w-6xl mx-auto">
       <div className="max-w-4xl mx-auto text-center mb-16 px-4">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-6">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#4849F8] to-[#0b0f19]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1E3A5F] to-[#0b0f19]">
             Frequently Asked Questions
           </span>
         </h2>
@@ -356,16 +356,15 @@ const FAQSection = () => (
         {faqs.map((faq, index) => (
           <motion.div
             key={index}
-            className={`group bg-white p-8 transition-all duration-300 hover:bg-slate-50/60 flex flex-col justify-start ${
-              index === faqs.length - 1 && faqs.length % 2 !== 0 ? "lg:col-span-2" : ""
-            }`}
+            className={`group bg-white p-8 transition-all duration-300 hover:bg-slate-50/60 flex flex-col justify-start ${index === faqs.length - 1 && faqs.length % 2 !== 0 ? "lg:col-span-2" : ""
+              }`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.1 }}
             transition={{ delay: (index % 3) * 0.1, duration: 0.6 }}
           >
             <div className="flex items-start mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-[#4849F8] to-[#183EC2] rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
+              <div className="w-10 h-10 bg-gradient-to-br from-[#1E3A5F] to-[#0b1e36] rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
                 <FaQuestionCircle className="w-5 h-5 text-white" />
               </div>
               <h3 className="text-lg font-bold text-[#090B26]">{faq.question}</h3>

@@ -16,8 +16,8 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          neon: "#4849F8",
-          light: "#ABC4FF",
+          neon: "#000000",
+          light: "#1E3A5F",
           lime: "#DDF344",
           icy: "#FDFEFF",
           cream: "#FDFDF6",

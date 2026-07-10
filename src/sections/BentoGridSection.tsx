@@ -6,7 +6,7 @@ import { GiArtificialIntelligence } from "react-icons/gi";
 import { FaRobot, FaCalculator, FaNetworkWired } from "react-icons/fa";
 
 // Alternate teal / purple accent per card
-const TEAL = "#ABC4FF";
+const TEAL = "#1E3A5F";
 const PURPLE = "#DDF344";
 
 const features = [
@@ -61,7 +61,7 @@ export function BentoGridSection() {
         className="pointer-events-none absolute inset-0 opacity-[0.05]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(72,73,248,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(72,73,248,0.5) 1px, transparent 1px)",
+            "linear-gradient(rgba(11,15,25,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(11,15,25,0.3) 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -69,7 +69,7 @@ export function BentoGridSection() {
       <div
         aria-hidden
         className="pointer-events-none absolute -top-16 right-1/3 h-64 w-64 rounded-full opacity-20"
-        style={{ background: "radial-gradient(circle, #c7e9fb, transparent 70%)" }}
+        style={{ background: "radial-gradient(circle, #1a3050, transparent 70%)" }}
       />
       <div
         aria-hidden
@@ -90,9 +90,9 @@ export function BentoGridSection() {
           <span
             className="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase mb-4"
             style={{
-              background: "linear-gradient(135deg, rgba(72,73,248,0.07), rgba(171,196,255,0.1))",
-              border: "1px solid rgba(72,73,248,0.18)",
-              color: "#4849F8",
+              background: "linear-gradient(135deg, rgba(11,15,25,0.05), rgba(30,58,95,0.1))",
+              border: "1px solid rgba(11,15,25,0.15)",
+              color: "#0b0f19",
             }}
           >
             Conference Tracks
@@ -102,7 +102,7 @@ export function BentoGridSection() {
             className="font-bold leading-tight mt-3"
             style={{
               fontSize: "clamp(2rem, 4vw, 3rem)",
-              background: "linear-gradient(135deg, #4849F8 30%, #7688fa 70%, #ABC4FF 100%)",
+              background: "linear-gradient(135deg, #0b0f19 30%, #1e293b 70%, #1E3A5F 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -121,7 +121,7 @@ export function BentoGridSection() {
 
           <div
             className="mx-auto mt-5 h-px w-20"
-            style={{ background: "linear-gradient(90deg, #ABC4FF, #DDF344)" }}
+            style={{ background: "linear-gradient(90deg, #0b0f19, #1E3A5F)" }}
           />
         </motion.div>
 
@@ -198,11 +198,11 @@ export function BentoGridSection() {
         >
           <Link
             href="/callforpaper"
-            className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] hover:shadow-lg active:scale-95"
+            className="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl text-sm font-semibold tracking-tight transition-all duration-200 hover:scale-[1.04] hover:shadow-lg active:scale-95 text-white"
             style={{
-              background: "#ABC4FF",
+              background: "linear-gradient(135deg, #0b0f19 0%, #1e293b 100%)",
               color: "white",
-              boxShadow: "0 4px 18px rgba(171,196,255,0.25)",
+              boxShadow: "0 4px 18px rgba(11,15,25,0.3)",
             }}
           >
             View Call for Papers

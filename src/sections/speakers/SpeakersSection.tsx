@@ -106,7 +106,7 @@ export const SpeakersSection = () => {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
         style={{
-          backgroundImage: "linear-gradient(#4849F8 1px, transparent 1px), linear-gradient(90deg, #4849F8 1px, transparent 1px)",
+          backgroundImage: "linear-gradient(#1E3A5F 1px, transparent 1px), linear-gradient(90deg, #1E3A5F 1px, transparent 1px)",
           backgroundSize: "32px 32px"
         }}
       />
@@ -119,7 +119,7 @@ export const SpeakersSection = () => {
           <p className="text-[#0b0f19]/60 text-sm sm:text-base max-w-4xl mx-auto leading-relaxed">
             ICCMIS-2026 will feature keynote talks by distinguished academicians, mathematicians, researchers, scientists, and industry experts from reputed international universities, research institutions, and organizations across the globe.
           </p>
-          <div className="mx-auto mt-4 h-px w-16 bg-gradient-to-r from-[#ABC4FF] to-[#DDF344]" />
+          <div className="mx-auto mt-4 h-px w-16 bg-gradient-to-r from-[#0b0f19] to-[#1E3A5F]" />
         </div>
 
         <div className="px-4">
@@ -132,10 +132,10 @@ export const SpeakersSection = () => {
                 whileInView="visible"
                 viewport={{ once: true, amount: 0.1 }}
                 custom={index}
-                className="group p-6 rounded-2xl border border-[#4849F8]/5 bg-white transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(72,73,248,0.08)] hover:-translate-y-2 hover:border-[#4849F8]/15 flex flex-col h-full items-center text-center"
+                className="group p-6 rounded-2xl border border-[#1E3A5F]/5 bg-white transition-all duration-300 hover:shadow-[0_20px_40px_-10px_rgba(30,58,95,0.08)] hover:-translate-y-2 hover:border-[#1E3A5F]/15 flex flex-col h-full items-center text-center"
               >
                 {/* Speaker Image */}
-                <div className="w-28 h-28 mb-5 rounded-full overflow-hidden shadow-md border-4 border-[#4849F8]/5 group-hover:border-[#4849F8]/20 transition-colors duration-300 relative flex-shrink-0">
+                <div className="w-28 h-28 mb-5 rounded-full overflow-hidden shadow-md border-4 border-[#1E3A5F]/5 group-hover:border-[#1E3A5F]/20 transition-colors duration-300 relative flex-shrink-0">
                   <Image
                     src={speaker.image}
                     alt={`${speaker.name} photo`}
@@ -147,10 +147,10 @@ export const SpeakersSection = () => {
 
                 {/* Speaker Details */}
                 <div className="flex-grow flex flex-col w-full">
-                  <h3 className="font-bold text-lg tracking-tight text-[#0b0f19] mb-1.5 group-hover:text-[#4849F8] transition-colors line-clamp-1">
+                  <h3 className="font-bold text-lg tracking-tight text-[#0b0f19] mb-1.5 group-hover:text-[#1E3A5F] transition-colors line-clamp-1">
                     {speaker.name}
                   </h3>
-                  <p className="text-xs text-[#4849F8] font-bold mb-3 line-clamp-2 min-h-[2rem] flex items-center justify-center">
+                  <p className="text-xs text-[#1E3A5F] font-bold mb-3 line-clamp-2 min-h-[2rem] flex items-center justify-center">
                     {speaker.designation}
                   </p>
                   <div className="mt-auto pt-3 border-t border-slate-100 w-full">
@@ -169,7 +169,7 @@ export const SpeakersSection = () => {
 
         {/* Keynote Sessions Insights (Outro) */}
         <div className="mt-16 text-center max-w-4xl mx-auto px-4">
-          <div className="p-6 sm:p-8 rounded-3xl bg-[#4849F8]/5 border border-[#4849F8]/10 shadow-lg backdrop-blur-sm">
+          <div className="p-6 sm:p-8 rounded-3xl bg-[#1E3A5F]/5 border border-[#1E3A5F]/10 shadow-lg backdrop-blur-sm">
             <p className="text-[#0b0f19]/70 text-sm sm:text-base leading-relaxed">
               The keynote sessions will provide valuable insights into emerging trends, innovative research directions, interdisciplinary applications, and future challenges in the fields of computational mathematics, intelligent systems, artificial intelligence, machine learning, optimization techniques, scientific computing, and advanced computational technologies.
             </p>
