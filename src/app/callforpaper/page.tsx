@@ -239,13 +239,11 @@ const importantDates = [
 ];
 
 const registrationFees = [
-  { category: "Faculty (Non-Member)", earlyBird: "INR 8,000", regular: "INR 9,000" },
-  { category: "Faculty (Member*)", earlyBird: "INR 7,000", regular: "INR 8,000" },
-  { category: "Faculty (Non-Member) with International Co-Author", earlyBird: "INR 7,000", regular: "INR 8,000" },
-  { category: "Faculty (Member*) with International Co-Author", earlyBird: "INR 6,500", regular: "INR 7,500" },
-  { category: "International Author (Non-Member)", earlyBird: "USD 120", regular: "USD 150" },
-  { category: "International Author (Member*)", earlyBird: "USD 100", regular: "USD 120" },
-  { category: "Corporate / Industry Professional", earlyBird: "INR 8,500", regular: "INR 9,500" },
+ 
+  { category: "Faculty", earlyBird: "INR 8,000", regular: "INR 9,000" },
+  { category: "Faculty with International Co-Author", earlyBird: "INR 7,000", regular: "INR 8,000" },
+  { category: "International Author", earlyBird: "USD 120", regular: "USD 150" },
+  { category: "Industry Professional", earlyBird: "INR 8,500", regular: "INR 9,500" },
   { category: "Ph.D. Scholar", earlyBird: "INR 6,500", regular: "INR 7,500" },
   { category: "PG / UG Student", earlyBird: "INR 4,500", regular: "INR 5,500" },
   { category: "Attendee", earlyBird: "INR 1,500", regular: "INR 2,000" },
@@ -297,7 +295,7 @@ const CallForPaperContent = () => {
 
         {/* ── Section 1: Intro & Invitation ── */}
         <motion.div id="call-for-papers" variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }}>
-          <SectionHeading label="Introduction" title="Call for Papers Invitation" />
+          <SectionHeading label="" title="Call for Papers" />
 
           <div
             className="rounded-2xl p-7 md:p-10 space-y-6"
@@ -577,9 +575,7 @@ const CallForPaperContent = () => {
                   </table>
                 </div>
 
-                <p className="text-[11px] text-slate-400 leading-relaxed mt-4">
-                  <strong>*Member:</strong> Applicable to members of the professional society/technical partner associated with ICCMIS-2026. Eligible memberships will be notified in the final conference announcement.
-                </p>
+                
               </div>
             </div>
 

@@ -85,7 +85,7 @@ const RegistrationHero = () => {
         />
       </motion.div>
 
-      <div className="container py-16 sm:py-20 md:py-24 mx-auto">
+      <div className="container py-4 sm:py-3 md:py-6 mx-auto">
         <motion.div 
           className="flex flex-col items-center justify-center text-center"
           variants={containerVariants}
@@ -154,7 +154,7 @@ const RegistrationContent = () => {
   };
 
   return (
-    <section className="py-12 sm:py-16 md:py-20 bg-white">
+    <section className="py-3 sm:py-4 md:py-4 bg-white">
       <div className="container px-4 max-w-4xl mx-auto">
         <motion.div
           className="max-w-4xl mx-auto"
@@ -359,29 +359,44 @@ const RegistrationFees = () => {
 
   const registrationData = [
     {
-      category: "Academician / PhD Scholar",
-      earlyBird: "INR 7,500 / USD 200",
-      regular: "INR 8,500 / USD 250"
+      category: "Faculty",
+      earlyBird: "INR 8000",
+      regular: "INR 9000"
     },
     {
-      category: "UG / PG Student",
-      earlyBird: "INR 6,500 / USD 150",
-      regular: "INR 7,500 / USD 200"
+      category: "Faculty with International Co-Author",
+      earlyBird: "INR 7000",
+      regular: "INR 8000"
+    },
+    {
+      category: "International Author",
+      earlyBird: "USD 120",
+      regular: "USD 150"
     },
     {
       category: "Industry Professional",
-      earlyBird: "INR 9,000 / USD 250",
-      regular: "INR 10,000 / USD 300"
+      earlyBird: "INR 8500",
+      regular: "INR 9,500"
+    },
+     {
+      category: "Ph.D. Scholar",
+      earlyBird: "INR 6500",
+      regular: "INR 7500"
     },
     {
-      category: "Co-Author / Listener Only",
-      earlyBird: "INR 4,000 / USD 100",
-      regular: "INR 4,000 / USD 100"
+      category: "UG./PG. Scholar",
+      earlyBird: "INR 4500",
+      regular: "INR 5500"
+    },
+    {
+      category: "Attendee",
+      earlyBird: "INR 1500",
+      regular: "INR 2000"
     }
   ];
 
   return (
-    <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-gradient-to-b from-white to-[#FDFDF6]">
+    <section className="py-3 sm:py-4 md:py-4 lg:py-5 bg-gradient-to-b from-white to-[#FDFDF6]">
       <div className="container px-4 max-w-6xl mx-auto">
         <motion.div
           className="max-w-6xl mx-auto"
@@ -490,12 +505,12 @@ const AccountDetails = () => {
   const accountDetails = [
     {
       label: "Account Name",
-      value: "POORNIMA INSTITUTE PART TWO",
+      value: "POORNIMA INSTITUTE PART THREE",
       icon: FaUniversity
     },
     {
       label: "Account Number",
-      value: "50200067728688",
+      value: "50200067730771",
       icon: FaCreditCard
     },
     {
@@ -508,15 +523,11 @@ const AccountDetails = () => {
       value: "HDFC0003873",
       icon: FaCreditCard
     },
-    {
-      label: "SWIFT Code",
-      value: "HDFCINBBXXX",
-      icon: FaGlobe
-    }
+   
   ];
 
   return (
-    <section className="py-16 sm:py-20 md:py-24 bg-white">
+    <section className="py-3 sm:py-4 md:py-4  bg-white">
       <div className="container mx-auto px-4">
         <motion.div
           className="max-w-4xl mx-auto"
@@ -596,7 +607,7 @@ const AccountDetails = () => {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a 
-                    href="mailto:iccmis2026@poornima.org"
+                    href="mailto:iccmis.2026@poornima.org"
                     className="bg-emerald-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-emerald-700 transition-colors text-center"
                   >
                     Email Support
@@ -621,9 +632,11 @@ export default function RegistrationPage() {
   return (
     <div>
       <RegistrationHero />
-      <RegistrationContent />
       <RegistrationFees />
       <AccountDetails />
+      <RegistrationContent />
+     
+      
     </div>
   );
 }

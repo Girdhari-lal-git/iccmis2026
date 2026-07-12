@@ -215,7 +215,7 @@ const ContactInfoSection = () => (
 
   {/* Contact Person 1 */}
   <div>
-    <p className="text-sm text-gray-500 font-medium">Conference Coordinator</p>
+    <p className="text-sm text-gray-500 font-medium">Conference Conveners</p>
     <a
       href="tel:+918829090755"
       className="text-base font-semibold text-[#0b0f19] hover:text-[#4849F8] transition-all"
@@ -226,8 +226,7 @@ const ContactInfoSection = () => (
 
   {/* Contact Person 2 */}
   <div>
-    <p className="text-sm text-gray-500 font-medium">Organizing Secretary</p>
-    <a
+       <a
       href="tel:+919671511106"
       className="text-base font-semibold text-[#0b0f19] hover:text-[#4849F8] transition-all"
     >
