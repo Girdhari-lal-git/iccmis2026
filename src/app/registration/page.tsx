@@ -188,7 +188,7 @@ const RegistrationContent = () => {
                 <div>
                   <p className="font-semibold text-[#090B26] mb-1">3) Submission Portal</p>
                   <a 
-                    href="https://cmt3.research.microsoft.com/"
+                    href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FICCMIS2026"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-xs sm:text-sm text-[#4849F8] font-bold hover:underline"
@@ -238,7 +238,7 @@ const RegistrationContent = () => {
                 </a>
                 
                 <a
-                  href="https://cmt3.research.microsoft.com/"
+                  href="https://cmt3.research.microsoft.com/User/Login?ReturnUrl=%2FICCMIS2026"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-black text-white px-4 sm:px-6 py-3 rounded-lg font-medium inline-flex items-center justify-center tracking-tight hover:bg-black/90 transition-colors text-xs sm:text-sm"
