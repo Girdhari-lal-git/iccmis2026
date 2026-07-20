@@ -209,7 +209,7 @@ const ContactInfoSection = () => (
       href="mailto:iccmis.2026@poornima.org"
       className="text-lg text-[#0b0f19] hover:text-[#4849F8] hover:underline font-bold transition-all"
     >
-      iccmis.2026@poornima.org
+      iccmis@poornima.org
     </a>
   </div>
 
