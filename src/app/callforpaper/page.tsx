@@ -269,6 +269,23 @@ const qaMeasures = [
   "Final technical approval by the Technical Program Committee"
 ];
 
+const publications = [
+  {
+    title: "Journal of Computational Management and Information Systems",
+    publisher: "Taru Publications",
+    description:
+      "Selected ICCMIS 2026 papers will be considered for publication in a Special Issue.",
+    link: "https://tarupublications.com/journals/jcmiss/"
+  },
+
+  // Future journals
+  // {
+  //   title:"Springer Book Series",
+  //   publisher:"Springer Nature",
+  //   description:"Selected papers...",
+  //   link:"..."
+  // }
+];
 const CallForPaperContent = () => {
   const fadeUp = (delay = 0) => ({
     hidden: { opacity: 0, y: 20 },
@@ -358,16 +375,19 @@ const CallForPaperContent = () => {
                   Manuscript Preparation
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-500 mb-4 italic">
-                  Authors must submit original and unpublished manuscripts written in English.
+                  Authors are invited to submit original and unpublished research papers relevant to the conference themes.
                 </p>
                 <ul className="space-y-3">
                   {[
                     // "Papers must follow Springer formatting guidelines.",
                     // "Manuscripts should be prepared using Springer MS Word or LaTeX templates.",
-                    "Recommended paper length: 10–12 pages.",
-                    "Similarity index must be below 15% (excluding references).",
-                    "AI-generated content similarity must be 0% or negligible.",
-                    "Papers must clearly state objectives, methodology, results, and conclusions."
+                    "Manuscripts must be prepared using the official conference template available on the conference website.",
+                    "Papers should be up to six (6) pages, including figures, tables, and references. (Refer IEEE manuscript template)",
+                    "The abstract should not exceed 200 words.",
+                    "Submitted papers must not be under consideration for publication elsewhere.",
+                  "The similarity index must not exceed 10% (excluding references), and all papers will undergo plagiarism screening.",
+                  "The full article must be submitted as a MS Word file in DOC or DOCX format.",
+                  "Before submitting your paper, please ensure that the English used is clear, concise and coherent.",
                   ].map((bullet, i) => (
                     <li key={i} className="flex gap-3 text-xs sm:text-sm text-slate-600 leading-normal">
                       <FaCheckCircle className="text-emerald-500 w-4 h-4 mt-0.5 flex-shrink-0" />
@@ -377,24 +397,7 @@ const CallForPaperContent = () => {
                 </ul>
               </div>
 
-              <div className="border-t border-slate-100 pt-6">
-                <h3 className="font-bold text-lg mb-3 text-[#0b0f19] flex items-center gap-2">
-                  <FaShieldAlt className="text-[#1E3A5F]" />
-                  Submission Process
-                </h3>
-                <ul className="space-y-3">
-                  {[
-                    "Papers must be submitted through the online submission portal.",
-                    "All submissions will undergo a rigorous double-blind peer-review process.",
-                    "At least one author of each accepted paper must register and present the paper."
-                  ].map((bullet, i) => (
-                    <li key={i} className="flex gap-3 text-xs sm:text-sm text-slate-600 leading-normal">
-                      <FaCheckCircle className="text-[#1E3A5F] w-4 h-4 mt-0.5 flex-shrink-0" />
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              
             </div>
 
             {/* Right Card: Portals & Templates */}
@@ -426,6 +429,24 @@ const CallForPaperContent = () => {
                   </p>
                 </div>
               </div>
+
+              <div className="border-t border-slate-100 pt-6">
+                <h3 className="font-bold text-lg mb-3 text-[#0b0f19] flex items-center gap-2">
+                  <FaShieldAlt className="text-[#1E3A5F]" />
+                  Important Note:
+                </h3>
+                <ul className="space-y-3">
+                  {[
+                    "At least one author must register for the paper to be included in the conference. Only registered or presentation authors will be allowed to present papers and will be given the conference certificates. Nobody will be allowed to make more than two presentations during the conference. This is done to ensure diversity and inclusivity of more active participants in the conference. NO PAPER TO HAVE MORE THAN SIX AUTHORS."
+                  ].map((bullet, i) => (
+                    <li key={i} className="flex gap-3 text-xs sm:text-sm text-slate-600 leading-normal">
+                      <FaCheckCircle className="text-[#1E3A5F] w-4 h-4 mt-0.5 flex-shrink-0" />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
 
               {/* Springer LNCS Templates Card */}
               {/* <div
@@ -459,7 +480,7 @@ const CallForPaperContent = () => {
                   </a>
                 </div>
               </div> */}
-            </div>
+            
           </div>
         </motion.div>
 
@@ -833,8 +854,10 @@ const CallForPaperContent = () => {
         <motion.div id="publication-and-indexing" variants={fadeUp(0)} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }}>
           <SectionHeading label="Standards" title="Publication, Indexing & Awards" />
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-7xl mx-auto">
-            {/* Box 1: Publication Details */}
+         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+            {/* Box 1: Publication Details + Indexing */}
+            {/* Publications + Indexing */}
+<div className="lg:col-span-2">
             <div
               className="bg-white p-6 rounded-2xl flex flex-col gap-3 justify-between font-sans"
               style={{ border: "1px solid rgba(30,58,95,0.08)" }}
@@ -844,9 +867,40 @@ const CallForPaperContent = () => {
                   <FaBookOpen className="text-[#1E3A5F] flex-shrink-0" />
                   Publication Details
                 </h4>
-                <p className="text-xs sm:text-sm text-slate-600 text-justify leading-relaxed">
-                  {/* Accepted and presented papers will be proposed for publication in <strong>Springer Lecture Notes in Computer Science (LNNS OR CCIS)</strong>, subject to Springer approval, peer-review quality, and compliance with publication standards. */}
-                </p>
+                <section className="bg-white rounded-2xl shadow-lg border p-8">
+  <div className="space-y-5">
+
+    {publications.map((pub,index)=>(
+        <div
+            key={index}
+            className="border rounded-xl p-5 hover:shadow-lg transition"
+        >
+
+            <h4 className="font-semibold text-lg text-[#1E3A5F]">
+                {pub.title}
+            </h4>
+
+            <p className="text-sm text-gray-500 mb-2">
+                {pub.publisher}
+            </p>
+
+            <p className="text-sm text-gray-700 leading-relaxed">
+                {pub.description}
+            </p>
+
+            <a
+                href={pub.link}
+                target="_blank"
+                className="inline-flex items-center mt-3 text-blue-600 font-medium hover:underline"
+            >
+                View Journal →
+            </a>
+
+        </div>
+    ))}
+
+</div>
+</section>
               </div>
             </div>
 
@@ -866,8 +920,11 @@ const CallForPaperContent = () => {
                 </p>
               </div>
             </div>
+            </div>
 
             {/* Box 3: Best Paper Awards */}
+            {/* Awards */}
+<div className="lg:col-span-1">
             <div
               className="bg-gradient-to-br from-[#1E3A5F] via-[#172d4a] to-[#0b1e36] p-6 rounded-2xl flex flex-col gap-4 justify-between relative overflow-hidden group hover:shadow-2xl hover:shadow-[#1E3A5F]/20 transition-all duration-300"
               style={{ border: "1px solid rgba(255, 255, 255, 0.1)" }}
@@ -918,6 +975,7 @@ const CallForPaperContent = () => {
                   ))}
                 </div>
               </div>
+            </div>
             </div>
           </div>
         </motion.div>
