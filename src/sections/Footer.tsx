@@ -174,11 +174,24 @@ export const Footer = () => {
 
     <div className="bg-white/55 backdrop-blur-md rounded-3xl border border-[#ABC4FF]/40 shadow-lg px-8 py-6 flex flex-col items-center">
 
-        <div className="text-center mb-2 px-4">
-          <p className="text-slate-600 text-[12px] sm:text-[13px] tracking-wide font-medium leading-relaxed max-w-4xl mx-auto">
-            Accepted and presented papers will be published in <strong>Scopus Proceedings</strong>.
-          </p>
-        </div>
+       <div className="flex flex-col items-center justify-center mb-2 px-4">
+
+    <div className="flex items-center justify-center gap-4">
+
+        <p className="text-slate-600 text-[12px] sm:text-[13px] tracking-wide font-medium leading-relaxed">
+            Accepted and presented papers will be published in{" "}
+            <strong>Scopus Proceedings</strong>.
+        </p>
+
+        <img
+            src="/assets/pics/crc-press-logo.png"
+            alt="Taylor & Francis"
+            className="h-8 sm:h-9 w-auto object-contain"
+        />
+
+    </div>
+
+</div>
 
         <p
             className="text-slate-600 text-[13px] leading-7 mt-5 max-w-5xl"
