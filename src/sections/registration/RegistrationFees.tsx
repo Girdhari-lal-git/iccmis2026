@@ -33,8 +33,8 @@ export const RegistrationFees = () => {
     },
     {
       category: "UG / PG Student",
-      earlyBird: "INR 6,500 / USD 150",
-      regular: "INR 7,500 / USD 200"
+      earlyBird: "INR 6,000 / USD 150",
+      regular: "INR 6,500 / USD 200"
     },
     {
       category: "Industry Professional",
