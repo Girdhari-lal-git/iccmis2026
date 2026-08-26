@@ -180,7 +180,7 @@ export const Footer = () => {
 
         <p className="text-slate-600 text-[12px] sm:text-[13px] tracking-wide font-medium leading-relaxed">
             Accepted and presented papers will be published in{" "}
-            <strong>Scopus Proceedings</strong>.
+            <strong>Scopus Proceedings</strong>. <strong className="text-red-800 font-bold">*</strong>
         </p>
 
         <img
@@ -188,7 +188,10 @@ export const Footer = () => {
             alt="Taylor & Francis"
             className="h-8 sm:h-9 w-auto object-contain"
         />
-
+<p className="text-slate-600 text-[12px] sm:text-[13px] tracking-wide font-medium leading-relaxed">
+            {" "}
+           <strong className="text-red-800 font-bold">*</strong>
+        </p>
     </div>
 
 </div>
