@@ -385,8 +385,8 @@ const RegistrationFees = () => {
     },
     {
       category: "UG./PG. Scholar",
-      earlyBird: "INR 4500",
-      regular: "INR 5500"
+      earlyBird: "INR 6,000",
+      regular: "INR 6,500"
     },
     {
       category: "Attendee",
