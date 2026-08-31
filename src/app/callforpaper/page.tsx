@@ -245,7 +245,7 @@ const registrationFees = [
   { category: "International Author", earlyBird: "USD 120", regular: "USD 150" },
   { category: "Industry Professional", earlyBird: "INR 8,500", regular: "INR 9,500" },
   { category: "Ph.D. Scholar", earlyBird: "INR 6,500", regular: "INR 7,500" },
-  { category: "PG / UG Student", earlyBird: "INR 4,500", regular: "INR 5,500" },
+  { category: "PG / UG Student", earlyBird: "INR 6,000", regular: "INR 6,500" },
   { category: "Attendee", earlyBird: "INR 1,500", regular: "INR 2,000" },
 ];
 
