@@ -264,7 +264,7 @@ const RegistrationContent = () => {
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-[#F1F1F1]/50">
                   <span className="font-medium">Paper Submission Deadline:</span>
-                  <span className="text-[#4849F8] font-semibold">01 September, 2026</span>
+                  <span className="text-[#4849F8] font-semibold">20 September, 2026</span>
                 </div>
                 <div className="flex justify-between items-center py-2 border-b border-[#F1F1F1]/50">
                   <span className="font-medium">Acceptance Notification:</span>

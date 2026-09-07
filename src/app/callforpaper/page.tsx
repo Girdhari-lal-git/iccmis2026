@@ -231,7 +231,7 @@ const tracksData = [
 
 const importantDates = [
   { label: "Paper Submission Opens", date: "15 July 2026" },
-  { label: "Paper Submission Deadline", date: "01 September 2026" },
+  { label: "Paper Submission Deadline", date: "20 September 2026" },
   { label: "Acceptance Notification", date: "30 September 2026" },
   { label: "Camera Ready Submission", date: "10 October 2026" },
   { label: "Registration Deadline", date: "15 October 2026" },
