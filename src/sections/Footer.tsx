@@ -176,22 +176,32 @@ export const Footer = () => {
 
        <div className="flex flex-col items-center justify-center mb-2 px-4">
 
-    <div className="flex items-center justify-center gap-4">
+    <div className="flex flex-col items-center justify-center gap-2 text-center">
 
         <p className="text-slate-600 text-[12px] sm:text-[13px] tracking-wide font-medium leading-relaxed">
-            Accepted and presented papers will be published in{" "}
-            <strong>Scopus Proceedings</strong>. <strong className="text-red-800 font-bold">*</strong>
+            Only selected papers will be published in{" "}
+            <strong>Scopus indexed Proceedings</strong>.
         </p>
 
-        <img
-            src="/assets/pics/crc-press-logo.png"
-            alt="Taylor & Francis"
-            className="h-8 sm:h-9 w-auto object-contain"
-        />
-<p className="text-slate-600 text-[12px] sm:text-[13px] tracking-wide font-medium leading-relaxed">
-            {" "}
-           <strong className="text-red-800 font-bold">*</strong>
-        </p>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-2 text-[12px] sm:text-[13px] text-slate-700">
+            <a
+                href="https://link.springer.com/series/15560"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium underline decoration-[#4849F8] underline-offset-4 transition-colors hover:text-[#4849F8]"
+            >
+                Springer STEAM-H (Book Proceeding )
+            </a>
+            <span className="hidden sm:inline text-slate-400">|</span>
+            <a
+                href="https://tarupublications.com/journals/jim"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium underline decoration-[#4849F8] underline-offset-4 transition-colors hover:text-[#4849F8]"
+            >
+                Journal of Interdisciplinary Mathematics (Journal)
+            </a>
+        </div>
     </div>
 
 </div>
