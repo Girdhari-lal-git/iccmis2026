@@ -157,7 +157,7 @@ const committeeData = {
     },
     {
       id: 6,
-      name: "Dr Ashwini Kumar",
+      name: "Dr A Jangra",
       role: "Associate Professor, Department of Computer Science",
       organization: "Poornima Institute of Engineering & Technology"
     }

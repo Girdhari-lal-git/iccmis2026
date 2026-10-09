@@ -230,7 +230,7 @@ const ContactInfoSection = () => (
       href="tel:+919671511106"
       className="text-base font-semibold text-[#0b0f19] hover:text-[#4849F8] transition-all"
     >
-      Dr. Ashwini Kumar &nbsp; | &nbsp; +91 96715 11106
+      Dr. A Jangra &nbsp; | &nbsp; +91 96715 11106
     </a>
   </div>
 
